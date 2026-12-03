@@ -4,10 +4,12 @@ UnityとC#で個人開発した3Dゲーム『SpaceCasino』のポートフォリ
 
 ## Windows（64ビット）で遊ぶ
 
-1. [GitHub Releases](https://github.com/Konb1n1Ten1n/SpaceCasino-Demo/releases/tag/portfolio-demo-v0.7.9)から `SpaceCasino-Demo-Windows-x64.zip` をダウンロードします。
+1. [GitHub Releases](https://github.com/Konb1n1Ten1n/SpaceCasino-Demo/releases/latest)の「Assets」から `SpaceCasino-Demo-Windows-x64.zip` をダウンロードします。
 2. ZIPの中身をすべて展開し、展開先の `SpaceCasino.exe` を起動します。
 
-オフラインのシングルプレイ用です。セーブ先はSteamで配布している体験版と分けています。
+オフラインのシングルプレイ用です。セーブ先はSteamで配布している体験版と分けています。GitHubで配布するWindows版には、ゲーム内ラジオの曲を含め元の効果音とBGMを収録しています。
+
+公開Unityプロジェクトは再配布可能な差し替え音源を使っています。
 
 ## Unityで開く
 
@@ -22,6 +24,6 @@ Gitをインストールし、コマンドラインで `git` を実行できる�
 - UI、カメラ、セーブデータの実装
 - 一部の3Dモデル、VFX、シェーダーの制作
 
-ソースの公開にあたり光の演出を作り直し、一部の効果音、BGM、背景素材を差し替えました。[第三者素材の表記](Assets/StreamingAssets/ThirdPartyNotices/)
+公開にあたり光の演出を作り直し、背景素材の一部も差し替えました。[第三者素材の表記](Assets/StreamingAssets/ThirdPartyNotices/)
 
 [Steamの体験版](https://store.steampowered.com/app/4966680/?l=japanese)
