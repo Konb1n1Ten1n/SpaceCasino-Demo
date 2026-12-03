@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: ChinchiroRuleRoleShigoroFormat
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: ChinchiroRuleRoleShigoroFormat
+  translations:
+  - language: 0
+    text: "{0} [4,5,6] {1}\u500D\uFF0F\u89AA\u306F\u5373\u52DD\u3061"
+  - language: 1
+    text: '{0} [4,5,6] x{1} / dealer wins instantly'
+  - language: 2
+    text: "{0} [4,5,6] {1}\u500D\uFF0F\u5E84\u5BB6\u5219\u7ACB\u5373\u83B7\u80DC"
+  - language: 3
+    text: "{0} [4,5,6] x{1} / \u0431\u0430\u043D\u043A\u0438\u0440 \u043F\u043E\u0431\u0435\u0436\u0434\u0430\u0435\u0442
+      \u0441\u0440\u0430\u0437\u0443"
+  - language: 4
+    text: "{0} [4,5,6] {1}\uBC30 / \uB51C\uB7EC\uBA74 \uC989\uC2DC \uC2B9\uB9AC"

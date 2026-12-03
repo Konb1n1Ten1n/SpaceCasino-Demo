@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: NPC_MINE_RABBIT_S1_25
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: NPC_MINE_RABBIT_S1_25
+  translations:
+  - language: 0
+    text: "\u75B2\u308C\u3066\u306A\u3044\u3088\u3002\u307B\u3093\u3068\u3060\u3088\uFF01"
+  - language: 1
+    text: "I\u2019m not tired. Really"
+  - language: 2
+    text: "\u6211\u4E0D\u7D2F\u54E6\u3002\u771F\u7684\u5566"
+  - language: 3
+    text: "\u042F \u043D\u0435 \u0443\u0441\u0442\u0430\u043B. \u041F\u0440\u0430\u0432\u0434\u0430"
+  - language: 4
+    text: "\uD53C\uACE4\uD558\uC9C0 \uC54A\uC544. \uC815\uB9D0\uC774\uC57C"

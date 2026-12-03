@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b48cb0e6fb6f47e59d2530c614bd14aa, type: 3}
+  m_Name: PlayCard_Pandango
+  m_EditorClassIdentifier: SpaceCasino.Runtime::NPCCharaSO
+  _name: Pandango
+  _prefab: {fileID: 8339694277766771643, guid: fb920206fdb5de24daf08a0609487e7a, type: 3}
+  _strength: 2
+  _initialChips: 1000

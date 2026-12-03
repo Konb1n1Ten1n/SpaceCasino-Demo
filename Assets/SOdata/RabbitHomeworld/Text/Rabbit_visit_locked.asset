@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Rabbit_visit_locked
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Rabbit_visit_locked
+  translations:
+  - language: 0
+    text: "\u68EE\uFF08\u7DD1\u5316\u6BB5\u968E3\uFF09\u3067\u89E3\u653E"
+  - language: 1
+    text: Unlocks at Forest (greening stage 3)
+  - language: 2
+    text: "\u8FBE\u5230\u68EE\u6797\uFF08\u7EFF\u5316\u9636\u6BB53\uFF09\u540E\u5F00\u653E"
+  - language: 3
+    text: "\u041E\u0442\u043A\u0440\u043E\u0435\u0442\u0441\u044F \u043D\u0430 \u044D\u0442\u0430\u043F\u0435
+      \xAB\u041B\u0435\u0441\xBB (\u043E\u0437\u0435\u043B\u0435\u043D\u0435\u043D\u0438\u0435
+      3)"
+  - language: 4
+    text: "\uC232(\uB179\uD654 3\uB2E8\uACC4)\uC5D0\uC11C \uAC1C\uBC29"

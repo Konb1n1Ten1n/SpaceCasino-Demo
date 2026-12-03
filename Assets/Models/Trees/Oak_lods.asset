@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e927627221206e04dba83232f13d1949, type: 3}
+  m_Name: Oak_lods
+  m_EditorClassIdentifier: Unity.AutoLOD.Editor::Unity.AutoLOD.LODData
+  overrideDefaults: 0
+  importSettings:
+    generateOnImport: 1
+    meshSimplifier: Unity.AutoLOD.QuadricMeshSimplifier, Unity.AutoLOD.Editor, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+    batcher: 
+    maxLODGenerated: 1
+    initialLODMaxPolyCount: 500000
+  lod0:
+  - {fileID: 8950484029949865408, guid: 21cd57a67edf2a34ab2b7b880a7ed10e, type: 3}
+  - {fileID: 7115730715547793782, guid: 21cd57a67edf2a34ab2b7b880a7ed10e, type: 3}
+  lod1:
+  - {fileID: -3423321795207724081, guid: 21cd57a67edf2a34ab2b7b880a7ed10e, type: 3}
+  - {fileID: -8586062267290587249, guid: 21cd57a67edf2a34ab2b7b880a7ed10e, type: 3}
+  lod2: []
+  lod3: []
+  lod4: []
+  lod5: []
+  lod6: []
+  lod7: []

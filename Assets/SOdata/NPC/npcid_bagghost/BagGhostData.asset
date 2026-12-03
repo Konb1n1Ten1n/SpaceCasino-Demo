@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70363aa1898b56442bde545268c7c89d, type: 3}
+  m_Name: BagGhostData
+  m_EditorClassIdentifier: SpaceCasino.Runtime::NpcDataSO
+  NpcId: npcid_bagghost
+  NameJP: "\u888B\u304A\u3070\u3051"
+  NameEN: Bag Ghost
+  NameCN: "\u888B\u5B50\u5E7D\u7075"
+  NameRU: "\u041F\u0440\u0438\u0437\u0440\u0430\u043A-\u043F\u0430\u043A\u0435\u0442"
+  NameKO: "\uBD09\uC9C0 \uC720\uB839"
+  NpcPrefab: {fileID: 849388467580524364, guid: 2dfee06d3edcde0438838d195acd8e95, type: 3}
+  MoveSpeed: 0.42666668
+  Condition: {fileID: 11400000, guid: cccd54641795bdd4ba5e8eeb5f3e0943, type: 2}
+  DialogueCsv: {fileID: 4900000, guid: 2730094553066874cb8623c9dd383f68, type: 3}
+  AnimParamIsWalk: isWalk
+  AnimParamIsTiredWalk: isTiredWalk
+  AnimParamIsTired: isTired
+  AnimParamHappy: Happy
+  AnimParamCapture: Capture
+  MiningIcon: {fileID: 21300000, guid: 295010396b3194049a7137875dba10d3, type: 3}
+  CrimeTextData: {fileID: 11400000, guid: 6aa46c99cd37f334e88e3a5bc93d729e, type: 2}
+  MinChip: 40
+  MaxChip: 50
+  MinDurationSec: 100
+  MaxDurationSec: 120
+  MinLifespanHour: 48
+  MaxLifespanHour: 56
+  MinLifespanMin: 0
+  MaxLifespanMin: 59
+  MinLifespanSec: 0
+  MaxLifespanSec: 59
+  MiningDialogueJP: "\u5C11\u3057\u4F11\u3093\u3067\u3082\u3044\u3044\uFF1F \u3075\u308F\u3075\u308F\u3059\u308B\u529B\u304C\u5F31\u304F\u306A\u3063\u3066\u304D\u305F\u3088\u3002"
+  MiningDialogueEN: May I rest a little? I'm running out of float.
+  MiningDialogueCN: 
+  MiningDialogueRU: 
+  MiningDialogueKO: 

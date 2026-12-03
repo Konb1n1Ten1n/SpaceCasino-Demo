@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: SaveSlot_PlayTimeFormat
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: SaveSlot_PlayTimeFormat
+  translations:
+  - language: 0
+    text: "プレイ時間 {0}時間{1}分"
+  - language: 1
+    text: "Play time {0}h {1}m"
+  - language: 2
+    text: "游戏时间 {0}小时{1}分"
+  - language: 3
+    text: "Время игры {0} ч {1} мин"
+  - language: 4
+    text: "플레이 시간 {0}시간 {1}분"

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: BOD_night_flower
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 76
+  BuildObjPrefab: {fileID: 715253455254431684, guid: 24bc092505eacc44b8c135088a86a86b, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 50044fe4c0e553b479f79b3e3ecb0021, type: 3}
+  BuildObjNameText: {fileID: 11400000, guid: 7826d352b4d51c6499079420e9477866, type: 2}
+  BuildObjDescriptionText: {fileID: 11400000, guid: 9ea54944c5d8f464bad0776dde850160, type: 2}
+  Rarity: 2
+  Price: 480
+  PlaceArea: 0
+  GreenPointCategory: 1
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3

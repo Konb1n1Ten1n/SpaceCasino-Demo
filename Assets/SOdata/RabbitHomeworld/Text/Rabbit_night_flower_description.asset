@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Rabbit_night_flower_description
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Rabbit_night_flower_description
+  translations:
+  - language: 0
+    text: "\u9752\u7DD1\u306B\u307B\u306E\u304B\u306B\u5149\u308B\u82B1\u3068\u3001\u571F\u8272\u306E\u9262\u3002\u5EAD\u306E\u5C0F\u3055\u306A\u706F\u308A\u3002"
+  - language: 1
+    text: Softly glowing teal flowers in an earthen pot. A little light for the garden.
+  - language: 2
+    text: "\u9752\u7EFF\u8272\u5FAE\u5149\u82B1\u914D\u9676\u571F\u82B1\u76C6\uFF0C\u662F\u5EAD\u9662\u91CC\u7684\u5C0F\u5C0F\u5149\u4EAE\u3002"
+  - language: 3
+    text: "\u0426\u0432\u0435\u0442\u044B \u0441 \u043C\u044F\u0433\u043A\u0438\u043C
+      \u0431\u0438\u0440\u044E\u0437\u043E\u0432\u044B\u043C \u0441\u0432\u0435\u0447\u0435\u043D\u0438\u0435\u043C
+      \u0432 \u0433\u043B\u0438\u043D\u044F\u043D\u043E\u043C \u0433\u043E\u0440\u0448\u043A\u0435.
+      \u041C\u0430\u043B\u0435\u043D\u044C\u043A\u0438\u0439 \u043E\u0433\u043E\u043D\u0451\u043A
+      \u0434\u043B\u044F \u0441\u0430\u0434\u0430."
+  - language: 4
+    text: "\uCCAD\uB85D\uBE5B\uC73C\uB85C \uC740\uC740\uD558\uAC8C \uBE5B\uB098\uB294
+      \uAF43\uACFC \uD759\uBE5B \uD654\uBD84. \uC815\uC6D0\uC758 \uC791\uC740 \uBD88\uBE5B\uC774\uC5D0\uC694."

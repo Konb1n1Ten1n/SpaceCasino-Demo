@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: ChinchiroRuleNoHandDrawText
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: ChinchiroRuleNoHandDrawText
+  translations:
+  - language: 0
+    text: "\u89AA\u5B50\u3068\u3082\u76EE\u306A\u3057\u306F\u5F15\u304D\u5206\u3051\u3067\u3082\u8CED\u3051\u91D1\u306F\u6CA1\u53CE"
+  - language: 1
+    text: If neither has a hand it is a draw but the bet is forfeited
+  - language: 2
+    text: "\u53CC\u65B9\u90FD\u65E0\u724C\u578B\u65F6\u867D\u4E3A\u5E73\u5C40 \u4F46\u4E0B\u6CE8\u88AB\u6CA1\u6536"
+  - language: 3
+    text: "\u0415\u0441\u043B\u0438 \u043D\u0438 \u0443 \u043A\u043E\u0433\u043E
+      \u043D\u0435\u0442 \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u0438
+      \u2014 \u043D\u0438\u0447\u044C\u044F \u043D\u043E \u0441\u0442\u0430\u0432\u043A\u0430
+      \u0441\u0433\u043E\u0440\u0430\u0435\u0442"
+  - language: 4
+    text: "\uB458 \uB2E4 \uC870\uD569\uC774 \uC5C6\uC73C\uBA74 \uBB34\uC2B9\uBD80\uB77C\uB3C4
+      \uBCA0\uD305\uC740 \uBAB0\uC218"

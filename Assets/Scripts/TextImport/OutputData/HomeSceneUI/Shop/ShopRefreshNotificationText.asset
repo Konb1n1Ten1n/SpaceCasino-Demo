@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: ShopRefreshNotificationText
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: ShopRefreshNotificationText
+  translations:
+  - language: 0
+    text: "\u30B7\u30E7\u30C3\u30D7\u304C\u66F4\u65B0\u3055\u308C\u307E\u3057\u305F"
+  - language: 1
+    text: The store has been updated
+  - language: 2
+    text: "\u5546\u5E97\u5DF2\u66F4\u65B0"
+  - language: 3
+    text: "\u041C\u0430\u0433\u0430\u0437\u0438\u043D \u043E\u0431\u043D\u043E\u0432\u043B\u0451\u043D"
+  - language: 4
+    text: "\uC0C1\uC810\uC774 \uC5C5\uB370\uC774\uD2B8\uB418\uC5C8\uC2B5\uB2C8\uB2E4"

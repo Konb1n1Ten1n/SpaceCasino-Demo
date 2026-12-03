@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: ChinchiroRuleBetLimitDealerText
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: ChinchiroRuleBetLimitDealerText
+  translations:
+  - language: 0
+    text: "\u3042\u306A\u305F\u306F\u89AA\uFF08\u8CED\u3051\u307E\u305B\u3093\u304C
+      \u5B50\u3078\u306E\u652F\u6255\u3044\u304C\u3042\u308A\u307E\u3059\uFF09"
+  - language: 1
+    text: You are the dealer (no bet but you pay the players)
+  - language: 2
+    text: "\u4F60\u662F\u5E84\u5BB6\uFF08\u4E0D\u4E0B\u6CE8 \u4F46\u9700\u8981\u8D54\u4ED8\u95F2\u5BB6\uFF09"
+  - language: 3
+    text: "\u0412\u044B \u0431\u0430\u043D\u043A\u0438\u0440 (\u0431\u0435\u0437
+      \u0441\u0442\u0430\u0432\u043A\u0438 \u043D\u043E \u0441 \u0432\u044B\u043F\u043B\u0430\u0442\u0430\u043C\u0438
+      \u0438\u0433\u0440\u043E\u043A\u0430\u043C)"
+  - language: 4
+    text: "\uB2F9\uC2E0\uC774 \uB51C\uB7EC\uC785\uB2C8\uB2E4 (\uBCA0\uD305\uC740
+      \uC5C6\uC9C0\uB9CC \uD50C\uB808\uC774\uC5B4\uC5D0\uAC8C \uC9C0\uBD88\uD569\uB2C8\uB2E4)"

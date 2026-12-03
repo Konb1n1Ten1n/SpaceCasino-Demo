@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Rabbit_resident_voice
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Rabbit_resident_voice
+  translations:
+  - language: 0
+    text: "\u4F4F\u6C11\u3068\u306E\u4F1A\u8A71"
+  - language: 1
+    text: Conversation with a resident
+  - language: 2
+    text: "\u4E0E\u5C45\u6C11\u4EA4\u8C08"
+  - language: 3
+    text: "\u0420\u0430\u0437\u0433\u043E\u0432\u043E\u0440 \u0441 \u0436\u0438\u0442\u0435\u043B\u0435\u043C"
+  - language: 4
+    text: "\uC8FC\uBBFC\uACFC\uC758 \uB300\uD654"

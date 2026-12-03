@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: mat_CasinoPlanet_OuterSea
+  m_Shader: {fileID: 4800000, guid: 7d5cf29eee355db4680aed7f7a204fcb, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _EMISSION
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AmbientStrength: 1.25
+    - _AmpModulation: 0.45
+    - _BlockAspect: 2
+    - _BlockGroutDarken: 0.55
+    - _BlockGroutWidth: 0.045
+    - _BlockScale: 1.2
+    - _BlockStrength: 0
+    - _BlockValueJitter: 0.18
+    - _BreathAmount: 0.2
+    - _BreathSpeed: 0.5
+    - _ChiselScale: 0.35
+    - _ChiselStrength: 0.3
+    - _CrestFoamSoftness: 0.287
+    - _CrestFoamThreshold: 0.631
+    - _DepthBands: 5.71
+    - _DepthFadeDistance: 4.33
+    - _DetailSlope: 0.25
+    - _DetailSpeed: 2
+    - _DetailWavelength: 6
+    - _EmissionIntensity: 0.25
+    - _FadeDepth: 1
+    - _FadeShoreDistance: 14.4
+    - _FlowFalloff: 1
+    - _FlowIntensity: 0.8
+    - _FlowLatitudeMix: 1
+    - _FlowSpeed: 0.05
+    - _FlowTiling: 3
+    - _FlowWidth: 0.6
+    - _FresnelMin: 0.04
+    - _FresnelPower: 4
+    - _GerstnerQ: 0.6
+    - _GlintSoftness: 0.076
+    - _GlintThreshold: 1
+    - _MidThreshold: 0.65
+    - _ModSpeedA: 0.11
+    - _ModSpeedB: -0.07
+    - _ModWavelengthA: 151
+    - _ModWavelengthB: 37
+    - _ReflectionStrength: 0.75
+    - _RimIntensity: 0.1
+    - _RimPower: 2.5
+    - _RingWobble: 3
+    - _ShadeSoftness: 0.06
+    - _ShadeThreshold: 0.35
+    - _ShoreFoamDepth: 0.8
+    - _ShoreFoamDistance: 4
+    - _ShoreFoamSoftness: 0.5
+    - _ShoreFoamWaveInfluence: 0.185
+    - _ShoreFoamWidth: 4.88
+    - _SkyReflectionMip: 1
+    - _SpecSmoothness: 0.01
+    - _SpecThreshold: 0.985
+    - _SsrEdgeFade: 0.15
+    - _SsrMaxDistance: 45
+    - _SsrSteps: 24
+    - _SsrThickness: 1.5
+    - _SsrUvFlipY: 0
+    - _StrataScale: 1.5
+    - _StrataSharpness: 2
+    - _StrataStrength: 0
+    - _SwellAmplitude: 0.9
+    - _SwellSpeed: 4.8
+    - _SwellWavelength: 28
+    - _WaveAmplitude: 0.55
+    - _WaveChop: 0.6
+    - _WaveScale: 0.45
+    - _WaveShallowFade: 1.5
+    - _WaveSpeed: 3.2
+    - _WaveWavelength: 12
+    m_Colors:
+    - _BaseColor: {r: 0.047058824, g: 0.1882353, b: 0.21960784, a: 1}
+    - _DeepColor: {r: 0.039215688, g: 0.14901961, b: 0.1882353, a: 1}
+    - _EmissionColor: {r: 0.05490196, g: 0.2901961, b: 0.32156864, a: 1}
+    - _FoamColor: {r: 0.9098039, g: 0.96862745, b: 0.98039216, a: 1}
+    - _GlintColor: {r: 1, g: 0.9411765, b: 0.78431374, a: 1}
+    - _MidColor: {r: 0.030588234, g: 0.122352935, b: 0.14274509, a: 1}
+    - _RimColor: {r: 0.11764706, g: 0.3529412, b: 0.39215687, a: 1}
+    - _ShadowColor: {r: 0.023529412, g: 0.101960786, b: 0.13333334, a: 1}
+    - _ShallowColor: {r: 0.24313726, g: 0.6117647, b: 0.5882353, a: 1}
+    - _SpecColor: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

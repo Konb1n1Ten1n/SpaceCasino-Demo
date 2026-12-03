@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: mat_CasinoPlanet_PortalBase
+  m_Shader: {fileID: 4800000, guid: abe890189fef1724b870640dae482181, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _EMISSION
+  m_InvalidKeywords: []
+  m_LightmapFlags: 1
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AmbientFloor: 0.5
+    - _BlockAspect: 1
+    - _BlockGroutDarken: 0.5
+    - _BlockGroutWidth: 0.04
+    - _BlockScale: 2
+    - _BlockStrength: 0.5
+    - _BlockValueJitter: 0.1
+    - _BreathAmount: 0.12
+    - _BreathSpeed: 0.9
+    - _ChiselScale: 26
+    - _ChiselStrength: 0.1
+    - _EmissionIntensity: 0.6
+    - _FlowFalloff: 1.5
+    - _FlowIntensity: 1.2
+    - _FlowLatitudeMix: 0
+    - _FlowSpeed: 0.12
+    - _FlowTiling: 6
+    - _FlowWidth: 0.35
+    - _MidThreshold: 0.65
+    - _RimIntensity: 0.1
+    - _RimPower: 2.5
+    - _ShadeSoftness: 0.05
+    - _ShadeThreshold: 0.35
+    - _SpecSmoothness: 0.01
+    - _SpecThreshold: 0.985
+    - _StrataScale: 1.5
+    - _StrataSharpness: 2
+    - _StrataStrength: 0
+    m_Colors:
+    - _BaseColor: {r: 0.101960786, g: 0.1254902, b: 0.3137255, a: 1}
+    - _EmissionColor: {r: 0.2901961, g: 0.36078432, b: 1, a: 1}
+    - _MidColor: {r: 0.06627451, g: 0.08156863, b: 0.20392157, a: 1}
+    - _RimColor: {r: 0.2901961, g: 0.36078432, b: 1, a: 1}
+    - _ShadowColor: {r: 0.035686273, g: 0.04392157, b: 0.10980392, a: 1}
+    - _SpecColor: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

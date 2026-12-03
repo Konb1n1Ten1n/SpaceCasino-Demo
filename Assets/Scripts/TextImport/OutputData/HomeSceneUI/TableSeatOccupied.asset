@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: TableSeatOccupied
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: TableSeatOccupied
+  translations:
+  - language: 0
+    text: "\u3053\u306E\u5353\u306F\u4F7F\u7528\u4E2D\u3067\u3059"
+  - language: 1
+    text: This table is in use
+  - language: 2
+    text: "\u6B64\u684C\u6B63\u5728\u4F7F\u7528\u4E2D"
+  - language: 3
+    text: "\u042D\u0442\u043E\u0442 \u0441\u0442\u043E\u043B \u0437\u0430\u043D\u044F\u0442"
+  - language: 4
+    text: "\uC774 \uD14C\uC774\uBE14\uC740 \uC0AC\uC6A9 \uC911\uC785\uB2C8\uB2E4"

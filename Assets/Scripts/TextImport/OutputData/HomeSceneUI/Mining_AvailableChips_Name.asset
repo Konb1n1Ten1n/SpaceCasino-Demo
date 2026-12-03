@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Mining_AvailableChips_Name
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: Mining_AvailableChips_Name
+  translations:
+  - language: 0
+    text: "\u7372\u5F97\u53EF\u80FD\u30C1\u30C3\u30D7"
+  - language: 1
+    text: Chips that can be earned
+  - language: 2
+    text: "\u53EF\u8D5A\u53D6\u7684\u7B79\u7801"
+  - language: 3
+    text: "\u0424\u0438\u0448\u043A\u0438, \u043A\u043E\u0442\u043E\u0440\u044B\u0435
+      \u043C\u043E\u0436\u043D\u043E \u0437\u0430\u0440\u0430\u0431\u043E\u0442\u0430\u0442\u044C"
+  - language: 4
+    text: "\uD68D\uB4DD \uAC00\uB2A5\uD55C \uCE69"

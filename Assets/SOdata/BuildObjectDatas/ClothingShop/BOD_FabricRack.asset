@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: BOD_FabricRack
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 56
+  BuildObjPrefab: {fileID: 2110671715218194025, guid: d6ee4510a78fb424da50306a7b746e28, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 3d682aad24ee8ce40a047a5a3acd01cd, type: 3}
+  BuildObjNameText: {fileID: 11400000, guid: 652961fc6b0ed5f43838ec6c4d8a0846, type: 2}
+  BuildObjDescriptionText: {fileID: 11400000, guid: 95a2b88c5769733449d93ed7015e5493, type: 2}
+  Rarity: 1
+  Price: 900
+  PlaceArea: 2
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 0
+  MinStock: 1
+  MaxStock: 3

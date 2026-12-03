@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: BOD_Bench
+  m_EditorClassIdentifier: Assembly-CSharp::BuildObjectData
+  DataIndex: 1
+  BuildObjPrefab: {fileID: 8965536736811490525, guid: 883adcf7454654c4c9f65dc143f11a9f, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 6399ab81cc2755f46bf74c6d4bc1e785, type: 3}
+  BuildObjNameText: {fileID: 11400000, guid: d46e3102099d822419dec881cf8dea9f, type: 2}
+  BuildObjDescriptionText: {fileID: 11400000, guid: db881547b40ca514190c4b3950cb58c3, type: 2}
+  Rarity: 1
+  Price: 400
+  PlaceArea: 2
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 0
+  MinStock: 1
+  MaxStock: 3

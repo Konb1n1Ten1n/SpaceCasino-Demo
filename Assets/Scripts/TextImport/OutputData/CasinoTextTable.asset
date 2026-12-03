@@ -1,0 +1,166 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 036118e1c0bc7ac4989ae13165878365, type: 3}
+  m_Name: CasinoTextTable
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.CasinoTextTableSO
+  PreflopPhaseText: {fileID: 11400000, guid: b45a1689a901c2545973820c0cd48514, type: 2}
+  PreflopDescText: {fileID: 11400000, guid: a58c519b837a45741b8e253e7bd22114, type: 2}
+  FlopPhaseText: {fileID: 11400000, guid: 0f175543c34f8d546a18159de79e2103, type: 2}
+  FlopDescText: {fileID: 11400000, guid: ff9b0c7c9598fa249a38209a7bc1d3c5, type: 2}
+  TurnPhaseText: {fileID: 11400000, guid: 7c95f6aeb49a39545bc03351b96fdeaf, type: 2}
+  TurnDescText: {fileID: 11400000, guid: d3ae63688270e2149b58aeeb157973ba, type: 2}
+  RiverPhaseText: {fileID: 11400000, guid: 26d20a1f09033fd4d85819bc0ee83e4a, type: 2}
+  RiverDescText: {fileID: 11400000, guid: f7000d48ac0111f41907e29450463055, type: 2}
+  ShowdownPhaseText: {fileID: 11400000, guid: 919bc148dec92de4581605e888771b40, type: 2}
+  ShowdownDescText: {fileID: 11400000, guid: 183390e851f29974e85306e600f65a5d, type: 2}
+  FoldTooltip: {fileID: 11400000, guid: 7c75afaa4d55bb5479524915e58c311f, type: 2}
+  CheckTooltip: {fileID: 11400000, guid: 48f8962f42c20414ea83fb1983a86b08, type: 2}
+  BetTooltip: {fileID: 11400000, guid: 98ad8a1374de38545adab780ad476f9b, type: 2}
+  CallTooltip: {fileID: 11400000, guid: ce6d142628edc624fba233ff74ad606f, type: 2}
+  RaiseTooltip: {fileID: 11400000, guid: 6053acf773a5940429c9455ddbc86d85, type: 2}
+  BaccaratPlayerTooltip: {fileID: 11400000, guid: 7cbe74960bd5f534185f1df376b9fc44, type: 2}
+  BaccaratBankerTooltip: {fileID: 11400000, guid: e97887f6963f2664995f0fd1eb45b701, type: 2}
+  BaccaratTieTooltip: {fileID: 11400000, guid: 47dc003ea745e794895a4bb655053953, type: 2}
+  BaccaratPlayerPairTooltip: {fileID: 11400000, guid: 8bf62de54856b0d418ad19ecaf355ee0, type: 2}
+  BaccaratBankerPairTooltip: {fileID: 11400000, guid: 8bf62de54856b0d418ad19ecaf355ee0, type: 2}
+  BlackjackHitTooltip: {fileID: 11400000, guid: 5225322d0e27c6642a5f5f359a93d408, type: 2}
+  BlackjackStandTooltip: {fileID: 11400000, guid: a87b202a96b797d448fdddee9f1af6d9, type: 2}
+  BlackjackDoubleTooltip: {fileID: 11400000, guid: 158b585e29115e341ac0b2cce888585e, type: 2}
+  BlackjackSplitTooltip: {fileID: 11400000, guid: 6a00b8ddf97d47a4e8e7feca0e0a4183, type: 2}
+  BlackjackSurrenderTooltip: {fileID: 11400000, guid: 4cc6f3c7ef3e55d41b2db4be06cbba55, type: 2}
+  BlackjackInsuranceTooltip: {fileID: 11400000, guid: 6849a37ec93da5d4f830ab830a2989f8, type: 2}
+  ChinchiroSkipLabel: {fileID: 11400000, guid: 5afb8da642bb63f45a8221a8870707b6, type: 2}
+  ChinchiroFastForwardLabel: {fileID: 11400000, guid: a9c4eb175be892b4dafd31ebee1188eb, type: 2}
+  ChinchiroRoleListLabel: {fileID: 11400000, guid: 21ae5b2ad3ecf594da8ac86256a87de9, type: 2}
+  ChinchiroCancelLabel: {fileID: 11400000, guid: 6e23608fd31813541a5700483b467fd5, type: 2}
+  ChinchiroNextLabel: {fileID: 11400000, guid: 0869cec45f056d941a877820eca0a4cc, type: 2}
+  ChinchiroEndLabel: {fileID: 11400000, guid: adb45ec2c770c6941a5b106d3c1fd3dd, type: 2}
+  ChinchiroDealerNoticeLabel: {fileID: 11400000, guid: 385bc6e35b6c3f8499e986a4468b8037, type: 2}
+  ChinchiroNoBetNoticeLabel: {fileID: 11400000, guid: 116add9b528118f43af2814cead80cbf, type: 2}
+  ChinchiroNoBetDealerShortNoticeLabel: {fileID: 11400000, guid: 5eb79e8752512ba43b405c4d426e026e, type: 2}
+  DemoLockedGameNoticeLabel: {fileID: 11400000, guid: 38a88d058a9dd3c4db05b93e125dae47, type: 2}
+  DemoChipCapNoticeLabel: {fileID: 11400000, guid: e255c6f99c7876c4ea800a06617a46d8, type: 2}
+  DemoGrowthCapNoticeLabel: {fileID: 11400000, guid: a09c72ccff08f4c499f089c0faaf23b3, type: 2}
+  ChinchiroDecisionLabel: {fileID: 11400000, guid: d76304d1bbddb29498d1f1b75dcde9b3, type: 2}
+  ChinchiroRollPromptLabel: {fileID: 11400000, guid: dc1839d0cca91c84e94fbd3e285f70f6, type: 2}
+  ChinchiroRerollPromptFormat: {fileID: 11400000, guid: 208c5d51b6515554cb8c034cfd61d692, type: 2}
+  ChinchiroClickToRollLabel: {fileID: 11400000, guid: b39ce818df8ddb34aa19820702ed44de, type: 2}
+  ChinchiroRoleNamePinzoro: {fileID: 11400000, guid: 1f5fd3397ad2fb240bb21234c38bfa07, type: 2}
+  ChinchiroRoleNameArashi: {fileID: 11400000, guid: 1a313d212c2176e45ac6a308ce33819f, type: 2}
+  ChinchiroRoleNameShigoro: {fileID: 11400000, guid: 7a6a6e2c872b7564798ca7b296d3eb0e, type: 2}
+  ChinchiroRoleNameDemeFormat: {fileID: 11400000, guid: c88fb26c6ce72694784781605053816d, type: 2}
+  ChinchiroRoleNameHifumi: {fileID: 11400000, guid: f193f88350bbb3a4d9a4ce1c6441d2af, type: 2}
+  ChinchiroRoleNameNone: {fileID: 11400000, guid: b28738301ab7f8b4ea96ff1e538d35f3, type: 2}
+  ChinchiroRuleRolePinzoroFormat: {fileID: 11400000, guid: 7f18eda7cb3b88f47acad35274750e20, type: 2}
+  ChinchiroRuleRoleArashiFormat: {fileID: 11400000, guid: 5d33234d2305a2845ba398a8ad757892, type: 2}
+  ChinchiroRuleRoleShigoroFormat: {fileID: 11400000, guid: c76bb78b886df41438d4122df55d6bb4, type: 2}
+  ChinchiroRuleRoleDemeFormat: {fileID: 11400000, guid: 9027292c769e71345a07d55b3e3e4b24, type: 2}
+  ChinchiroRuleRoleHifumiFormat: {fileID: 11400000, guid: 8a92295f7ce35d442a7b6bdbf46bd9b0, type: 2}
+  ChinchiroRuleRoleNoneFormat: {fileID: 11400000, guid: a1e2d05851995ab4b9c6a40433b014d4, type: 2}
+  ChinchiroRulePayoutText: {fileID: 11400000, guid: f86f979d0b1fad64c83a72b742257d39, type: 2}
+  ChinchiroRuleDrawText: {fileID: 11400000, guid: f74544df7623a1e47b150a4358e847f3, type: 2}
+  ChinchiroRuleNoHandDrawText: {fileID: 11400000, guid: 795f0a7f1ecfc3944bec6faaf7afe705, type: 2}
+  ChinchiroRuleFlowHeading: {fileID: 11400000, guid: d4537f5683cf6c14d9ef4b52c1158125, type: 2}
+  ChinchiroRuleFlowTextFormat: {fileID: 11400000, guid: 952ce0a4cdcd7a64f933dc5b85f4c774, type: 2}
+  ChinchiroRuleRollTextFormat: {fileID: 11400000, guid: 1a0acf29a1d82df49bf558f863700a0b, type: 2}
+  ChinchiroRuleBetHeading: {fileID: 11400000, guid: 6ef81f6bc644e1a419a63f969019af14, type: 2}
+  ChinchiroRuleBetDealerText: {fileID: 11400000, guid: 573511388fcb04e4abf6f1247a6f22fa, type: 2}
+  ChinchiroRuleBetCapTextFormat: {fileID: 11400000, guid: 8adbd5e9b4db19743b0b54b00e2bb497, type: 2}
+  ChinchiroRuleBetShareText: {fileID: 11400000, guid: 997e3b088cd9fe24bbc72f95edf03ada, type: 2}
+  ChinchiroRuleBetLimitFormat: {fileID: 11400000, guid: 086d38fd03b11924e80cbe82e529bf9c, type: 2}
+  ChinchiroRuleBetLimitDealerText: {fileID: 11400000, guid: 4f091364298cb1248814b83744a92300, type: 2}
+  ChinchiroRuleBetLimitNoneText: {fileID: 11400000, guid: 668496ca4cb2f96438dbc74a18cec322, type: 2}
+  ChinchiroRuleBetLimitNoChipsText: {fileID: 11400000, guid: 0356c11619ac6c74ba7fd1b43189e57d, type: 2}
+  ChinchiroLabelYou: {fileID: 11400000, guid: 7d7b1056a9d5a9a429279458f9f7d47a, type: 2}
+  ChinchiroLabelNpcFormat: {fileID: 11400000, guid: b5361546038c8d34696b596d11520d62, type: 2}
+  ChinchiroLabelRemotePlayer: {fileID: 11400000, guid: 4ddc314309123aa479a646947ff4e586, type: 2}
+  ChinchiroLabelDealer: {fileID: 11400000, guid: 1b40425577c61ff4e9b22f1208d31dc1, type: 2}
+  ChinchiroHandListHeading: {fileID: 11400000, guid: be5dd2745dd1e8245accbaa7f6510c45, type: 2}
+  ChinchiroHandListDealerSuffixFormat: {fileID: 11400000, guid: b1100f12669376d49879c2d749f48443, type: 2}
+  ChinchiroStatusNotRolled: {fileID: 11400000, guid: ae537554e513b3c409c35b3287c865d6, type: 2}
+  ChinchiroStatusNoHandFormat: {fileID: 11400000, guid: 1cb8b19d2a808f1479a802793f160860, type: 2}
+  ChinchiroStatusNoBet: {fileID: 11400000, guid: 0420fb759d7c9e444b6da4a309880087, type: 2}
+  ChinchiroStatusDealerImmediate: {fileID: 11400000, guid: d1e779ef5d69f3c4a8834adba15c7a18, type: 2}
+  ChinchiroRollTurnNameFormat: {fileID: 11400000, guid: 985ddfb58346cae468825043465a4719, type: 2}
+  ChinchiroRollCountFormat: {fileID: 11400000, guid: 511b2d244fddfc648b3f7193a880c128, type: 2}
+  ChinchiroRerollNoticeFormat: {fileID: 11400000, guid: 54f4c6370cd826d4d97b211e352091f9, type: 2}
+  ChinchiroResultNoRoll: {fileID: 11400000, guid: 17f29ab555483d9419af53d0b797959a, type: 2}
+  ChinchiroResultBetForfeitedLabel: {fileID: 11400000, guid: df327b6dea9446f41827448ee8262264, type: 2}
+  ChinchiroDiceFaceList: {fileID: 11400000, guid: b6dfcd47781e56441b22471c425a3c8c, type: 2}
+  ChinchiroDiceSeparator: {fileID: 11400000, guid: cf34910e3032e1240bb65c799eab2d31, type: 2}
+  KeyBindingWaitingLabel: {fileID: 11400000, guid: a3fb16e75eb4c5c4e8ef33ef7942326a, type: 2}
+  SD_RoyalFlush: {fileID: 11400000, guid: d49532f45a6a34445ad56d1acd6bd8bd, type: 2}
+  SD_StraightFlushFmt: {fileID: 11400000, guid: 04aa174b0166e7b47ac1253f8b7c5b57, type: 2}
+  SD_FourOfAKindFmt: {fileID: 11400000, guid: 32ee2792ab55223418d814f995a9b284, type: 2}
+  SD_FullHouseFmt: {fileID: 11400000, guid: 68a8c74b131f90146bc4f1b715cd44e7, type: 2}
+  SD_FlushFmt: {fileID: 11400000, guid: 7fc80f66a598c25458ddd019e219198b, type: 2}
+  SD_StraightFmt: {fileID: 11400000, guid: 25b4050641c3bfc4594970d9304d7362, type: 2}
+  SD_ThreeOfAKindFmt: {fileID: 11400000, guid: 7c27de051dccc2342921413501c2d236, type: 2}
+  SD_TwoPairFmt: {fileID: 11400000, guid: a4b5c379e8d97944d92425bd3c0ed4c2, type: 2}
+  SD_OnePairFmt: {fileID: 11400000, guid: 4d7894b5b3af9ed4e96aecd329bc72d5, type: 2}
+  SD_HighCardFmt: {fileID: 11400000, guid: 607e2d618af4c2140963a2c97a09b617, type: 2}
+  SD_Folded: {fileID: 11400000, guid: a031a0ce790b3b74da3cfc76be3d2ca4, type: 2}
+  SD_AllOthersFolded: {fileID: 11400000, guid: f452dc29ce6b5b149a934684a1fb5684, type: 2}
+  SD_BaccaratTieWin: {fileID: 11400000, guid: 00d926e7f60b8ee4b8027b95cac1b6a1, type: 2}
+  SD_BaccaratPlayerWin: {fileID: 11400000, guid: 24cbdf46d4e8b6948aa7cd6cea48f803, type: 2}
+  SD_BaccaratBankerWin: {fileID: 11400000, guid: 8a8fdb1e4d31a424fa9a0b306ad74833, type: 2}
+  SD_BJYouWin: {fileID: 11400000, guid: 4264e3b3cba80cc43a965e05e8d5f14b, type: 2}
+  SD_BJDealerWins: {fileID: 11400000, guid: fdf37335efa44d745bbe3ced7a477f57, type: 2}
+  SD_BJPush: {fileID: 11400000, guid: 2cb16ec402aea9a44b7b90d4121d1038, type: 2}
+  SD_BJBust: {fileID: 11400000, guid: 460fe2a340d0fc04e8e54de7c9c96df7, type: 2}
+  SD_BJBlackjack: {fileID: 11400000, guid: 40f2054e7e2c6494ab1b5165b4774068, type: 2}
+  SD_BJSurrendered: {fileID: 11400000, guid: aee2aad371c42334090fcf4c72b1d353, type: 2}
+  SD_BJSplitLineFmt: {fileID: 11400000, guid: 10ff751365ab2054fa7f1c9466006449, type: 2}
+  BuildObjGroundDecalAsphaltName: {fileID: 11400000, guid: 6d111e8695bc4672b6028eb7582773c9, type: 2}
+  BuildObjGroundDecalAsphaltDescription: {fileID: 11400000, guid: 5f2cfdc4196b466a80fcbd5de49ffa09, type: 2}
+  BuildObjGroundDecalFlooringName: {fileID: 11400000, guid: 48c2940fc51d433382457a90f0596661, type: 2}
+  BuildObjGroundDecalFlooringDescription: {fileID: 11400000, guid: 073f0f53d40741b1937ec614e3548dc8, type: 2}
+  BuildObjGroundDecalBlockName: {fileID: 11400000, guid: aa0a876e71fd43f791ae290bb0d83789, type: 2}
+  BuildObjGroundDecalBlockDescription: {fileID: 11400000, guid: c6415b280d8a429dbc81c69706a4a52b, type: 2}
+  BuildObjGroundDecalSandName: {fileID: 11400000, guid: 888cc0c32f9246b1939bfa4e3e020a8c, type: 2}
+  BuildObjGroundDecalSandDescription: {fileID: 11400000, guid: 03e288b13e2c4c21ba4a47142461e611, type: 2}
+  BuildObjGroundDecalSnowName: {fileID: 11400000, guid: c6237370dafe4f04bb8620d196dc2d76, type: 2}
+  BuildObjGroundDecalSnowDescription: {fileID: 11400000, guid: 1b4660e5f33d4bea9b8e5b99f76474a3, type: 2}
+  BuildObjGroundDecalMetalName: {fileID: 11400000, guid: 1a910c706ec94cbb82c256008b610924, type: 2}
+  BuildObjGroundDecalMetalDescription: {fileID: 11400000, guid: 0fcc8607d06847d5af898aaa9a545509, type: 2}
+  ShopStockInfoFormat: {fileID: 11400000, guid: a1c6c4965f7e39c4a926d58177619aaa, type: 2}
+  ShopNextRefreshTimeFormat: {fileID: 11400000, guid: 44a5e0215ffb95349840839bfd473c2d, type: 2}
+  ShopRefreshNotificationText: {fileID: 11400000, guid: 95d32a28612dd0d48943ad21f8ed00a9, type: 2}
+  ShopChipsHeldFormat: {fileID: 11400000, guid: c0ebbcd43bc6acc44b77f4e3dc5491c8, type: 2}
+  NpcSpawnNotificationText: {fileID: 11400000, guid: aa10c0de5c1a4b0e9a3f2d6c8b7e100c, type: 2}
+  GrowthTelopHeadingText: {fileID: 11400000, guid: 48bdf6bdf1fb57d4da6559df7d3f7585, type: 2}
+  GrowthStageNameTexts:
+  - {fileID: 11400000, guid: f36e308b651849242a8156486d63bdb2, type: 2}
+  - {fileID: 11400000, guid: 74cf823f47cb18c48af4d6782c45235d, type: 2}
+  - {fileID: 11400000, guid: 1fb89567fe2faec41af1d82ec67deabf, type: 2}
+  - {fileID: 11400000, guid: bdd4ed509d58ded4191066368e6490f3, type: 2}
+  - {fileID: 11400000, guid: 3e2a88011567f104fb200fac27a428ff, type: 2}
+  GrowthRewardHeadingText: {fileID: 0}
+  MpDisconnectHostText: {fileID: 11400000, guid: 9af2fa3dd5f85514cade49be21e74a9a, type: 2}
+  MpDisconnectHostPlanetInfoText: {fileID: 11400000, guid: f79ed299bc532ac4ea815b12fe7bddbf, type: 2}
+  MpDisconnectJoinPrepareText: {fileID: 11400000, guid: 7ae0949cd1e7a454b87d292611e20c71, type: 2}
+  MpDisconnectTerrainFailedText: {fileID: 11400000, guid: fd431869496a9d644b88d78ef8579335, type: 2}
+  MpLoadingHeadingFormat: {fileID: 11400000, guid: f67dd42331841d54ead3cb467ff9ffc3, type: 2}
+  MpLoadingPrepareText: {fileID: 11400000, guid: b5fb37ac0f909154e8f358d318f0a777, type: 2}
+  MpLoadingReceiveHostInfoText: {fileID: 11400000, guid: 4ddce8fa89075f546846c255dda38f21, type: 2}
+  MpLoadingGenerateTerrainText: {fileID: 11400000, guid: c270a01e98636d84d8efb2881a6e4d9c, type: 2}
+  MpLoadingApplyTerrainText: {fileID: 11400000, guid: e04bc90b367b14c428ce843a8dc1913e, type: 2}
+  MpLoadingReceiveObjectsText: {fileID: 11400000, guid: 9b298282a2ff35b4f9aca65b146dca58, type: 2}
+  MpHostSessionCloseConfirmText: {fileID: 11400000, guid: 8510798fd0648fe42af1ba03aaf65693, type: 2}
+  MpHostSessionCloseOkText: {fileID: 11400000, guid: d8a9aca00df518740b7001b729ba8c32, type: 2}
+  MpHostSessionCloseCancelText: {fileID: 11400000, guid: 3c7b6b69723b4b14cb6535f074d02873, type: 2}
+  MpBuildObjectBusyText: {fileID: 11400000, guid: fe7d4f77794bbe7418e33f80e6ada6b8, type: 2}
+  MpSeatOtherTableActiveText: {fileID: 11400000, guid: 053464bb1a45d7b4e8449332df2249c4, type: 2}
+  MpSeatRoundInProgressText: {fileID: 11400000, guid: ed817aaab73ce444997c9d40d1fa6b48, type: 2}
+  MpSeatBetsClosedText: {fileID: 11400000, guid: 0ab11b7e2534a6c47bc38b801986628a, type: 2}
+  MpSeatTableFullText: {fileID: 11400000, guid: 56551ac59cf73924e8795d4545fff607, type: 2}
+  MpSeatHostNotSeatedText: {fileID: 11400000, guid: 015e36c690713a84ea6240fd033d5831, type: 2}

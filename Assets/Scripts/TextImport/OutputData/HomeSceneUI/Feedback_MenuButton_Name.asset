@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Feedback_MenuButton_Name
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Feedback_MenuButton_Name
+  translations:
+  - language: 0
+    text: "\u3054\u610F\u898B\u3092\u9001\u308B"
+  - language: 1
+    text: Send Feedback
+  - language: 2
+    text: "\u53D1\u9001\u53CD\u9988"
+  - language: 3
+    text: "\u041E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u043E\u0442\u0437\u044B\u0432"
+  - language: 4
+    text: "\uC758\uACAC \uBCF4\uB0B4\uAE30"

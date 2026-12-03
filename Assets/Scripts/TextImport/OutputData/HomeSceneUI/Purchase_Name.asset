@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Purchase_Name
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: Purchase_Name
+  translations:
+  - language: 0
+    text: "\u8CFC\u5165"
+  - language: 1
+    text: Buy
+  - language: 2
+    text: "\u8D2D\u4E70"
+  - language: 3
+    text: "\u041A\u0443\u043F\u0438\u0442\u044C"
+  - language: 4
+    text: "\uAD6C\uB9E4\uD558\uB2E4"

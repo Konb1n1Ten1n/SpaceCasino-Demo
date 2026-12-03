@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Mining_Button_Name
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: Mining_Button_Name
+  translations:
+  - language: 0
+    text: "\u63A1\u6398"
+  - language: 1
+    text: Mining
+  - language: 2
+    text: "\u91C7\u77FF"
+  - language: 3
+    text: "\u0414\u043E\u0431\u044B\u0447\u0430"
+  - language: 4
+    text: "\uCC44\uAD74"

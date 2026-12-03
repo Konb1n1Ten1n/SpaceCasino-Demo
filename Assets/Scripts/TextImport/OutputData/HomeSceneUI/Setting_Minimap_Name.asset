@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Setting_Minimap_Name
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Setting_Minimap_Name
+  translations:
+  - language: 0
+    text: "\u30DF\u30CB\u30DE\u30C3\u30D7"
+  - language: 1
+    text: Minimap
+  - language: 2
+    text: "\u5C0F\u5730\u56FE"
+  - language: 3
+    text: "\u041C\u0438\u043D\u0438-\u043A\u0430\u0440\u0442\u0430"
+  - language: 4
+    text: "\uBBF8\uB2C8\uB9F5"

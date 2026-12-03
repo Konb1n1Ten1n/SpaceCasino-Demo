@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Rabbit_cotton_shrub_description
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Rabbit_cotton_shrub_description
+  translations:
+  - language: 0
+    text: "\u3075\u308F\u308A\u3068\u767D\u3044\u7DBF\u6BDB\u3092\u3064\u3051\u305F\u3001\u80CC\u306E\u4F4E\u3044\u6728\u3002\u5C4B\u5916\u7528\u3002"
+  - language: 1
+    text: A low shrub with soft white seed tufts. For outdoor planting.
+  - language: 2
+    text: "\u7ED3\u7740\u67D4\u8F6F\u767D\u7ED2\u6BDB\u7684\u4F4E\u77EE\u704C\u6728\u3002\u9002\u5408\u5BA4\u5916\u79CD\u690D\u3002"
+  - language: 3
+    text: "\u041D\u0435\u0432\u044B\u0441\u043E\u043A\u0438\u0439 \u043A\u0443\u0441\u0442
+      \u0441 \u043C\u044F\u0433\u043A\u0438\u043C\u0438 \u0431\u0435\u043B\u044B\u043C\u0438
+      \u043F\u0443\u0448\u0438\u043D\u043A\u0430\u043C\u0438. \u0414\u043B\u044F
+      \u043F\u043E\u0441\u0430\u0434\u043A\u0438 \u0441\u043D\u0430\u0440\u0443\u0436\u0438."
+  - language: 4
+    text: "\uBD80\uB4DC\uB7EC\uC6B4 \uD770 \uC19C\uD138\uC774 \uB2EC\uB9B0 \uC791\uC740
+      \uAD00\uBAA9. \uC57C\uC678\uC5D0 \uC2EC\uC744 \uC218 \uC788\uC5B4\uC694."

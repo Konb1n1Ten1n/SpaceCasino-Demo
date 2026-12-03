@@ -1,0 +1,161 @@
+Key,JP,Last_JP,EN,CN,RU,KO,Context,Lock
+Interact_Verb_Talk,話す,話す,Talk,交谈,Поговорить,대화,【未使用】Interact_Format_* へ移行済み。動詞のみの連結をやめたため参照されていない。,FALSE
+Interact_Verb_Play,プレイ,プレイ,Play,游玩,Играть,플레이,【未使用】Interact_Format_* へ移行済み。動詞のみの連結をやめたため参照されていない。,FALSE
+Start_Play_Name,惑星へ降り立つ,惑星へ降り立つ,Land on the Planet,降落到星球上,Приземлиться на планету,행성에 착륙하다,タイトル画面の1人用ゲーム開始ボタン。「（舞台となる）惑星へ降りる」の意味。動詞（例: Land on the Planet / Play）。,FALSE
+Start_PlayingWithFriends_Name,友達と降り立つ,友達と降り立つ,Landing on a Planet with Friends,"与朋友一起下到星球上去""",'Спуститесь на планету с друзьями',친구와 함께 하강,タイトル画面のマルチプレイ用ゲーム開始ボタン。「友達と一緒に惑星へ降りる」の意味（Play with Friends）。 ,FALSE
+Start_Setting_Name,設定,設定,Settings,设置,Настройки,설정,タイトル画面のオプション設定を開くボタン（Settings）。 ,FALSE
+Start_Exit_Name,デスクトップに戻る,デスクトップに戻る,Return to Desktop,返回桌面,Возврат на рабочий стол,바탕화면으로 돌아가기,ゲームを終了してOSの画面に戻るボタン（Exit to Desktop / Quit Game）。,FALSE
+Start_LaguageSetting_Name,言語設定,言語設定,Language Settings,语言设置,Языковые настройки,언어 설정,ゲームの表示言語を切り替えるメニューやボタン（Language Settings）。,FALSE
+,,,,,,,,FALSE
+Shop_Title_Name,ショップ,ショップ,Store,商店,Магазин,Shop,アイテムや建築物を購入するショップ画面の大見出し。,FALSE
+Shop_SubTitle_Name,ショップリスト,ショップリスト,Store List,商店列表,Список магазинов,상점 목록,ショップ画面内の、商品が並んでいるリスト領域の小見出し。,FALSE
+Purchase_Name,購入,購入,Buy,购买,Купить,구매하다,アイテムを買うための実行ボタン。動詞として訳す（例: Buy / Purchase）。,FALSE
+Purchased_Name,購入済み,購入済み,Purchased,已购买,Приобретен,구매 완료,既に買った商品に被せて表示されるラベル。「購入完了」「所持している」状態（Purchased / Owned）。,FALSE
+PriceUnit_Name,チップ,チップ,Chips,筹码,Фишки,칩,ショップの価格の横に表示される通貨単位。カジノチップのこと（Chips）。,FALSE
+,,,,,,,,FALSE
+Mining_Title_Name,スタッフルーム,スタッフルーム,Staff Room,员工休息室,Комната персонала,스태프룸,ゲーム会社 ORBITAL AMUSEMENT SYSTEMS のアプリで、雇っているスタッフ（宇宙人）の勤務状況を見る部屋の名前。明るく事務的に。,FALSE
+Mining_SubTitle_Name,シフト,シフト,Shift,排班,Смена,교대 근무,スタッフルーム画面の小見出し。勤務シフト（Shift）。名詞。,FALSE
+Mining_CoolTImeDown_Check_Name,所要時間の短縮,所要時間の短縮,Reduce time required,减少所需时间,Сокращение времени ожидания,소요시간 단축,採掘にかかる待ち時間（クールダウン）を短くする機能やチェックボックスの名前。,FALSE
+Mining_Automatic_Check_Name,自動採掘,自動採掘,Automatic Mining,自动采矿,'автоматическая добыча',자동 채굴,採掘UIのトグル/チェックボックス。自動で採掘を行う機能の名前。名詞。,FALSE
+Mining_CoolTime_Name,所要時間,所要時間,Time required,所需时间,Требуется время,소요 시간,採掘の時間を示すUIラベル,FALSE
+Mining_AvailableChips_Name,獲得可能チップ,獲得可能チップ,Chips that can be earned,可赚取的筹码,"Фишки, которые можно заработать",획득 가능한 칩,採掘で手に入るカジノチップ（通貨）の量を示すUIラベル,FALSE
+Mining_Button_Name,採掘,採掘,Mining,采矿,Добыча,채굴,実際に採掘のアクションを実行するUIボタン。動詞として訳す（例: Mine）。 ,FALSE
+,,,,,,,,FALSE
+Build_ObjectList_Name,建築オブジェクト,建築オブジェクト,Building Objects,建筑对象,Объект строительства,건축 오브젝트,街づくりUIにおける、建てられるオブジェクトの一覧メニューのタイトル。 ,FALSE
+Build_Confirm_Title_Name,ここに建築しますか？,ここに建築しますか？,Do you want to build here,您想在这里建造吗,Вы хотите построить здесь,여기에 건축하시겠습니까,建築場所を決定した際に出る確認ダイアログのタイトル文。 ,FALSE
+Build_Confirm_OK_Name,建築,建築,"build (e.g., a building)",建造,Построить,건축,建築確認ダイアログで実行を決定するボタン。動詞として訳す（例: Build）,FALSE
+Build_Confirm_Cancel_Name,キャンセル,キャンセル,Cancel,取消,Отменить,취소,建築操作をとりやめるボタン。,FALSE
+Inventory_Sort_Name,ソート,ソート,Sort,排序,Сортировать,Sort,インベントリ内のアイテムの並び順を整理するボタン。動詞（例: Sort）。 ,FALSE
+,,,,,,,,FALSE
+MovePlanet_Name,カジノへ行く,カジノへ行く,Go to the casino,前往赌场,Перейти в казино,카지노로 이동,街づくりの惑星から、カジノがある別の惑星へ移動・ワープするためのボタン,FALSE
+MovePlanet_ReturnHome_Name,惑星に戻る,惑星に戻る,Return Home,返回主星,Вернуться домой,홈으로 돌아가기,カジノ惑星滞在中に同一ボタンからホーム惑星へ戻る際のラベル文言,FALSE
+,,,,,,,,FALSE
+Setting_Tab_Screen_Name,画面,画面,Screen,屏幕,Экран,화면,オプション設定のタブ名。映像やディスプレイの設定（Display / Video）。,FALSE
+Setting_Tab_Camera_Name,カメラ,カメラ,Camera,照相机,Камера,카메라,オプション設定のタブ名。カメラの操作設定。,FALSE
+Setting_Tab_Sound_Name,サウンド,サウンド,Sound,声音,Звук,사운드,オプション設定のタブ名。オーディオや音量の設定（Audio / Sound）。 ,FALSE
+,,,,,,,,FALSE
+Setting_MouseSensitivity_Name,マウス感度,マウス感度,Mouse Sensitivity,鼠标灵敏度,Чувствительность мыши,마우스 감도,カメラ設定の項目。マウスを動かしたときの視点移動の速さ（Sensitivity）。,FALSE
+Camera_Fov_Name,視野角,視野角,Field of View,视野,Поле зрения,시야각,カメラ設定の項目。ゲーム画面の視野の広さ（FOV / Field of View）。 ,FALSE
+,,,,,,,,FALSE
+Setting_MasterVolume_Name,マスター,マスター,Master,主音量,Общая громкость,전체 음량,サウンド設定の項目。マスターボリュームの音量（Master）。,FALSE
+Setting_BGMVolume_Name,BGM,BGM,BGM,背景音乐,Музыка,비지엠,サウンド設定の項目。バックグラウンド音楽の音量（Music）。,FALSE
+Setting_SEVolume_Name,効果音,効果音,Sound Effects,声音效果,Звуковые эффекты,효과음,サウンド設定の項目。環境音や操作音の音量（SFX / Sound Effects）。 ,FALSE
+,,,,,,,,FALSE
+Setting_Vsync_Name,垂直同期,垂直同期,Vsync,垂直同步,Vsync,수직 동기화,画面設定の項目。垂直同期。,FALSE
+Setting_BackGroundFPS,バックグラウンドFPS,バックグラウンドFPS,BackGroundFPS,后台帧率,Фоновый FPS,백그라운드 프레임,,FALSE
+Setting_Minimap_Name,ミニマップ,ミニマップ,Minimap,小地图,Мини-карта,미니맵,画面設定の項目。HUDのミニマップ表示切り替え。,FALSE
+Setting_Resolution_Name,解像度,解像度,Resolution,分辨率,Разрешение,해상도,画面設定の項目。ディスプレイの解像度（Resolution）。,FALSE
+Setting_ScreenMode_Name,スクリーンモード,スクリーンモード,Screen Mode,屏幕模式,Режим экрана,화면 모드,画面設定の項目。フルスクリーンやウィンドウモードなどの表示形式。,FALSE
+Screen_Framerate_Name,フレームレート制限,フレームレート制限,Frame Rate Limit,帧速率限制,Framerate Limit,프레임 속도 제한,画面設定の項目。1秒間の最大描画回数の上限設定（Max FPS / Framerate Limit）。,FALSE
+,,,,,,,,FALSE
+ScreenMode_FullScreen_Name,フルスクリーン,フルスクリーン,Full screen,全屏,Во весь экран,전체 화면,,FALSE
+ScreenMode_FullScreenWindow_Name,フルスクリーンウィンドウ,フルスクリーンウィンドウ,Full screen window,全屏窗口,Полноэкранное окно,전체 화면 창,,FALSE
+ScreenMode_Window_Name,ウィンドウ,ウィンドウ,Window,窗口,Окно,윈도우,,FALSE
+,,,,,,,,FALSE
+Setting_Apply_Name,適用,適用,Apply,应用,Применить,적용,設定の変更を保存して反映させるボタン。※設定の「適用（Apply）」の意味。,FALSE
+,,,,,,,,FALSE
+Close_Button_Name,閉じる,閉じる,Close,关闭,Закрыть,닫기,開いているUIウィンドウを閉じる汎用ボタン（Close）。,FALSE
+Cancel_Button_Name,戻る,戻る,Back,返回,Назад,뒤로 돌아가기,前の画面に戻る、または設定変更を破棄して戻る汎用ボタン（Back）。,FALSE
+Friend_Invite_Name,招待する,招待する,Invite,邀请,Пригласить,초대하기,友達と遊ぶダイアログのホスト開始ボタン。自分がホストになってSteam招待を開く。,FALSE
+Friend_Join_Name,参加する,参加する,Join,加入,Присоединиться,참가하기,友達と遊ぶダイアログの参加ボタン。フレンドの招待待機状態に入る。,FALSE
+Friend_Dialogue_Description,「招待する」：あなたがホストになりSteamでフレンドを招待します。「参加する」：フレンドからの招待を待って参加します。,「招待する」：あなたがホストになりSteamでフレンドを招待します。「参加する」：フレンドからの招待を待って参加します。,Invite: become the host and invite friends via Steam. Join: wait for an invitation from a friend.,邀请：你将成为主机并通过Steam邀请好友。加入：等待好友的邀请后加入。,Пригласить: станьте хостом и пригласите друзей через Steam. Присоединиться: дождитесь приглашения друга.,초대하기: 내가 호스트가 되어 Steam으로 친구를 초대합니다. 참가하기: 친구의 초대를 기다렸다가 참가합니다.,友達と遊ぶダイアログの説明文。,FALSE
+Session_Invite_Name,招待,招待,Invite,邀请,Пригласить,초대,セッションHUDの招待ボタン（ホストとゲストに表示）。,FALSE
+Session_Leave_Name,退出,退出,Leave,退出,Выйти,나가기,セッションHUDの退出ボタン。,FALSE
+Session_Disconnect_Ok_Name,OK,OK,OK,OK,OK,OK,ホスト切断ダイアログのOKボタン。,FALSE
+SessionFollowButton,メンバーの惑星へ飛ぶ,メンバーの惑星へ飛ぶ,Fly to Member's Planet,前往成员所在星球,Перелететь на планету участника,멤버의 행성으로 이동,セッションHUDの追従ボタン。,FALSE
+SessionJoinConfirmBody,フレンドのセッションに参加しますか？（現在のプレイは保存されます）,フレンドのセッションに参加しますか？（現在のプレイは保存されます）,Join your friend's session? (Your current progress will be saved.),要加入好友的游戏会话吗？（当前进度将被保存）,Присоединиться к сессии друга? (Текущий прогресс будет сохранён.),친구의 세션에 참가하시겠습니까? (현재 진행 상황이 저장됩니다.),ソロプレイ中の招待受諾確認本文。,FALSE
+SessionJoinConfirmOk,参加する,参加する,Join,加入,Присоединиться,참가하기,招待受諾確認の参加ボタン。,FALSE
+SessionJoinConfirmCancel,やめる,やめる,Cancel,取消,Отмена,그만두기,招待受諾確認のキャンセルボタン。,FALSE
+TableSeatOccupied,この卓は使用中です,この卓は使用中です,This table is in use,此桌正在使用中,Этот стол занят,이 테이블은 사용 중입니다,ネットワーク卓の着席拒否案内（理由が特定できないときの汎用文言）。,FALSE
+TableSeatOtherTableActive,他の卓が使用中です。そちらが終わるまでお待ちください,他の卓が使用中です。そちらが終わるまでお待ちください,Another table is in use. Please wait until it finishes,其他桌正在使用中。请等待结束,Другой стол занят. Дождитесь окончания игры,다른 테이블이 사용 중입니다. 끝날 때까지 기다려 주세요,ネットワーク卓の着席拒否案内（同時に使える卓は1卓のみ）。,FALSE
+TableSeatRoundInProgress,この卓はラウンド進行中です。次のラウンドからご参加ください,この卓はラウンド進行中です。次のラウンドからご参加ください,This table is mid-round. Please join from the next round,此桌正在进行回合。请从下一回合加入,За этим столом идёт раунд. Присоединяйтесь со следующего,이 테이블은 라운드 진행 중입니다. 다음 라운드부터 참가해 주세요,ネットワーク卓の着席拒否案内（ラウンド進行中）。,FALSE
+TableSeatBetsClosed,この卓はベットが締め切られています。次のラウンドからご参加ください,この卓はベットが締め切られています。次のラウンドからご参加ください,Betting is closed at this table. Please join from the next round,此桌已截止下注。请从下一回合加入,Приём ставок за этим столом закрыт. Присоединяйтесь со следующего раунда,이 테이블은 베팅이 마감되었습니다. 다음 라운드부터 참가해 주세요,ネットワーク卓の着席拒否案内（着席者全員がベット確定済み）。,FALSE
+TableSeatFull,この卓は満席です,この卓は満席です,This table is full,此桌已满,Стол занят полностью,이 테이블은 만석입니다,ネットワーク卓の着席拒否案内（満席）。,FALSE
+TableSeatHostNotSeated,ホストがこの卓に着くまで始められません,ホストがこの卓に着くまで始められません,This table cannot start until the host sits down,需等待房主入座此桌,Игра начнётся когда хозяин сядет за этот стол,호스트가 이 테이블에 앉을 때까지 시작할 수 없습니다,ネットワーク卓の着席拒否案内（ホスト未着席で進行を回せない）。,FALSE
+TableLobbyTitle,他プレイヤーを待っています,他プレイヤーを待っています,Waiting for other players,正在等待其他玩家,Ожидание других игроков,다른 플레이어를 기다리는 중입니다,ネットワーク卓の待機ロビー見出し。,FALSE
+TableLobbyStart,今すぐ開始,今すぐ開始,Start Now,立即开始,Начать сейчас,지금 시작,卓オーナーが待機ロビーからゲームを開始するボタン。,FALSE
+TableLobbyReady,準備完了,準備完了,Ready,准备完毕,Готов,준비 완료,非オーナーが準備完了にするボタン。,FALSE
+TableLobbyUnready,準備解除,準備解除,Cancel Ready,取消准备,Отменить готовность,준비 취소,非オーナーが準備完了を解除するボタン。,FALSE
+TableLobbyStatusReady,準備完了,準備完了,Ready,已准备,Готов,준비 완료,待機ロビーのメンバー行に表示する準備完了状態。,FALSE
+TableLobbyStatusWaiting,待機中,待機中,Not Ready,未准备,Не готов,준비 안 됨,待機ロビーのメンバー行に表示する未準備状態。,FALSE
+TableLobbyOwnerTag,オーナー,オーナー,Host,主机,Хост,호스트,待機ロビーの席0に表示する卓オーナー表記。,FALSE
+TableWaitingNextRound,次のラウンドから参加します,次のラウンドから参加します,You will join from the next round,将从下一局开始参加,Вы присоединитесь со следующего раунда,다음 라운드부터 참가합니다,進行中のネットワーク卓への参加案内。,FALSE
+RouletteBetCloseCountdown,締め切りまで {0} 秒,締め切りまで {0} 秒,Betting closes in {0} seconds,距离截止还有 {0} 秒,До закрытия ставок: {0} сек.,마감까지 {0}초,ルーレットのベット締め切りカウントダウン。,FALSE
+RouletteBetClosed,ベット締め切り,ベット締め切り,Betting closed,停止下注,Ставки закрыты,베팅 마감,ルーレットのベット締め切り表示。,FALSE
+TableSeatAbandonedNpc,{0} が退出しました（NPCが代行します）,{0} が退出しました（NPCが代行します）,{0} left (an NPC will take over),{0} 已退出（NPC将代替）,{0} вышел(а) (NPC продолжит игру),{0}님이 나갔습니다(NPC가 대신합니다),卓プレイヤー切断時のNPC代行案内。,FALSE
+Mp_Disconnect_Host_Text,ホストとの接続が切断されました,ホストとの接続が切断されました,Disconnected from the host,与主机的连接已断开,Соединение с хостом разорвано,호스트와의 연결이 끊어졌습니다,マルチプレイの切断ダイアログ。ホストとの接続が切れたときの文言。,FALSE
+Mp_Disconnect_HostPlanetInfo_Text,ホストの惑星情報を受信できませんでした,ホストの惑星情報を受信できませんでした,Could not receive the host's planet data,无法接收主机的星球数据,Не удалось получить данные планеты хоста,호스트의 행성 정보를 받지 못했습니다,マルチプレイの切断ダイアログ。ホストの地形シードを受信できず参加を中止したときの文言。,FALSE
+Mp_Disconnect_JoinPrepare_Text,参加の準備が終わりませんでした,参加の準備が終わりませんでした,Could not finish preparing to join,加入准备未能完成,Не удалось завершить подготовку к подключению,참가 준비를 끝내지 못했습니다,マルチプレイの切断ダイアログ。自分側のセーブ読み込み等が終わらず参加を中止したときの文言。,FALSE
+Mp_Disconnect_TerrainFailed_Text,ホストの惑星の地形を再現できませんでした,ホストの惑星の地形を再現できませんでした,Could not recreate the host's planet terrain,无法重现主机星球的地形,Не удалось воссоздать рельеф планеты хоста,호스트 행성의 지형을 재현하지 못했습니다,マルチプレイの切断ダイアログ。ホストの地形生成に失敗して参加を中止したときの文言。,FALSE
+Mp_Loading_Heading_Format,Now Loading {0}%,Now Loading {0}%,Now Loading {0}%,Now Loading {0}%,Now Loading {0}%,Now Loading {0}%,ゲスト参加中のローディング見出し。{0}に進捗パーセンテージが入る。全言語とも英語表記のままにする。,TRUE
+Mp_Loading_Prepare_Name,参加の準備,参加の準備,Preparing to join,正在准备加入,Подготовка к подключению,참가 준비 중,ゲスト参加ローディングの工程名。自分側の準備中。,FALSE
+Mp_Loading_ReceiveHostInfo_Name,ホスト情報の受信,ホスト情報の受信,Receiving host data,正在接收主机数据,Получение данных хоста,호스트 정보 수신 중,ゲスト参加ローディングの工程名。ホストの地形シード受信中。,FALSE
+Mp_Loading_GenerateTerrain_Name,地形の生成,地形の生成,Generating terrain,正在生成地形,Создание рельефа,지형 생성 중,ゲスト参加ローディングの工程名。ホストの地形を生成中。,FALSE
+Mp_Loading_ApplyTerrain_Name,地形の適用,地形の適用,Applying terrain,正在应用地形,Применение рельефа,지형 적용 중,ゲスト参加ローディングの工程名。生成した地形を惑星へ適用中。,FALSE
+Mp_Loading_ReceiveObjects_Name,建築物の受信,建築物の受信,Receiving structures,正在接收建筑,Получение построек,건축물 수신 중,ゲスト参加ローディングの工程名。ホストの建築物を受信・配置中。,FALSE
+GrowthTelop_Heading,緑化段階 {0},緑化段階 {0},Greening Stage {0},绿化阶段 {0},Этап озеленения {0},행성 녹화 단계 {0},緑化段階アップのテロップ見出し。{0}に段階番号が入る。折り返し無効の枠なので短く保つこと,TRUE
+GrowthStage0_Name,荒野,荒野,Wasteland,荒野,Пустошь,황무지,緑化段階0の呼称。テロップの段階名に出る,FALSE
+GrowthStage1_Name,芽吹き,芽吹き,First Sprouts,萌芽,Первые ростки,새싹,緑化段階1の呼称。テロップの段階名に出る,FALSE
+GrowthStage2_Name,草原,草原,Grassland,草原,Луга,초원,緑化段階2の呼称。テロップの段階名に出る,FALSE
+GrowthStage3_Name,森,森,Forest,森林,Лес,숲,緑化段階3の呼称。テロップの段階名に出る,FALSE
+GrowthStage4_Name,緑の星,緑の星,Green Planet,绿色星球,Зелёная планета,초록 행성,緑化段階4の呼称。テロップの段階名に出る,FALSE
+SaveSlot_Title,セーブデータを選ぶ,セーブデータを選ぶ,Select Save Data,选择存档,Выберите сохранение,세이브 데이터 선택,セーブスロット選択画面の見出し。,FALSE
+SaveSlot_EmptySlot,新規ゲーム,新規ゲーム,New Game,新游戏,Новая игра,새 게임,セーブスロット選択画面で、空きスロットに出す表示。,FALSE
+SaveSlot_Unreadable,読み込めません,読み込めません,Cannot be loaded,无法读取,Не удалось загрузить,불러올 수 없습니다,セーブスロット選択画面で、壊れて読めないセーブに出す表示。,FALSE
+SaveSlot_TooNew,新しいバージョンのセーブ,新しいバージョンのセーブ,Save from a newer version,来自更新版本的存档,Сохранение из новой версии,최신 버전의 세이브,セーブスロット選択画面で、このビルドより新しいセーブに出す表示。,FALSE
+SaveSlot_Delete,削除,削除,Delete,删除,Удалить,삭제,セーブスロット選択画面の削除ボタン。,FALSE
+SaveSlot_Back,戻る,戻る,Back,返回,Назад,뒤로,セーブスロット選択画面の戻るボタン。,FALSE
+SaveSlot_ChipFormat,所持チップ {0},所持チップ {0},Chips {0},持有筹码 {0},Фишки {0},보유 칩 {0},セーブスロット選択画面の所持チップ表示。{0} に枚数が入る。,FALSE
+SaveSlot_GrowthStageFormat,緑化段階 {0},緑化段階 {0},Greening stage {0},绿化阶段 {0},Этап озеленения {0},녹화 단계 {0},セーブスロット選択画面の緑化段階表示。{0} に段階が入る。,FALSE
+SaveSlot_PlayTimeFormat,プレイ時間 {0}時間{1}分,プレイ時間 {0}時間{1}分,Play time {0}h {1}m,游戏时间 {0}小时{1}分,Время игры {0} ч {1} мин,플레이 시간 {0}시간 {1}분,セーブスロット選択画面のプレイ時間表示。{0} に時間、{1} に分が入る。,FALSE
+SaveSlot_LastSavedFormat,最終セーブ {0},最終セーブ {0},Last saved {0},最后保存 {0},Последнее сохранение {0},마지막 저장 {0},セーブスロット選択画面の最終セーブ日時表示。{0} に日時が入る。,FALSE
+SaveSlot_DeleteConfirmFormat,スロット {0} のセーブデータを削除します。元に戻せません。よろしいですか？,スロット {0} のセーブデータを削除します。元に戻せません。よろしいですか？,Delete the save data in slot {0}. This cannot be undone. Are you sure?,将删除存档位 {0} 的存档数据。此操作无法撤销。确定吗？,Удалить сохранение в слоте {0}. Это действие необратимо. Продолжить?,슬롯 {0} 의 세이브 데이터를 삭제합니다. 되돌릴 수 없습니다. 계속하시겠습니까?,セーブデータ削除の確認文言。{0} にスロット番号が入る。,FALSE
+SaveSlot_DeleteConfirmYes,削除する,削除する,Delete,删除,Удалить,삭제,セーブデータ削除の確認ダイアログで、実行するボタン。,FALSE
+SaveSlot_DeleteConfirmNo,やめる,やめる,Cancel,取消,Отмена,취소,セーブデータ削除の確認ダイアログで、取り消すボタン。,FALSE
+Interact_Verb_Collect,拾う,拾う,Collect,拾取,Подобрать,줍기,【未使用】Interact_Format_* へ移行済み。動詞のみの連結をやめたため参照されていない。,FALSE
+StarChipDrift_PromptFormat,スターチップ {0},スターチップ {0},{0} Chips,{0} 筹码,{0} фишек,{0} 칩,漂流してきたスターチップの塊のインタラクト表示。{0}に枚数が入る。Interact_Format_Collect の {0} に入り「拾う スターチップ 400」のように出る。プレースホルダーの{0}はそのまま残すこと。,FALSE
+Interact_Verb_Enter,入る,入る,Enter,进入,Войти,들어가기,【未使用】Interact_Format_* へ移行済み。動詞のみの連結をやめたため参照されていない。,FALSE
+House_EnterPrompt,家,家,House,家,дом,집,家（ドローンステーション）の入口のインタラクト表示。Interact_Format_Enter の {0} に入り「入る 家」のように出る。ロシア語は書式が前置詞つき（Войти в {0}）なので対格・小文字にすること。,FALSE
+House_ExitPrompt,外,外,Outside,外面,наружу,밖으로,家の屋内にある出口のインタラクト表示。Interact_Format_Exit の {0} に入り「出る 外」のように出る。ロシア語は書式（Выйти {0}）に合わせて小文字にすること。,FALSE
+House_EnterConfirm,家に入りますか？,家に入りますか？,Enter the house?,要进入家里吗？,Войти в дом?,집에 들어가시겠습니까?,家の入口を押したときに出る確認ダイアログの本文。末尾の疑問符を Strip Punctuation に削られると平叙文になってしまうため Lock=TRUE。,TRUE
+House_EnterConfirmYes,入る,入る,Enter,进入,Войти,들어가기,家に入る確認ダイアログで、入室するボタン。,FALSE
+House_EnterConfirmNo,やめる,やめる,Cancel,取消,Отмена,취소,家に入る確認ダイアログで、取り消すボタン。,FALSE
+House_IndoorNotPlaceable,屋内には置けません,屋内には置けません,This can't be placed indoors,无法放置在室内,Нельзя разместить в помещении,실내에는 놓을 수 없습니다,屋内に置けない建築オブジェクトを選んだときのトースト。,FALSE
+House_Occupied,家の中に人がいます,家の中に人がいます,Someone is inside the house,屋里有人,В доме кто-то есть,집 안에 사람이 있습니다,中に人がいる家を動かす・回収する・壊そうとしたときのトースト。,FALSE
+Interact_Format_Talk,話す {0},話す {0},Talk to {0},与{0}交谈,Поговорить с {0},{0}에게 말 걸기,インタラクト操作案内（NPC対象）の書式。{0}にNPCの表示名が入る。プレースホルダーの{0}はそのまま残すこと。動詞だけを持たせて実行時に連結すると、前置詞・助詞の位置が作れずロシア語・韓国語が成立しない。,FALSE
+Interact_Format_Play,プレイ {0},プレイ {0},Play {0},游玩{0},Играть в {0},{0} 플레이,インタラクト操作案内（カジノ卓対象）の書式。{0}に卓の名前が入る。プレースホルダーの{0}はそのまま残すこと。動詞だけを持たせて実行時に連結すると、前置詞・助詞の位置が作れずロシア語・韓国語が成立しない。,FALSE
+Interact_Format_TableSeat,着席する {0},着席する {0},Sit at {0},入座 {0},Сесть за стол {0},{0}에 앉기,カジノ惑星で卓に着席する案内。{0}に卓名が入る。,TRUE
+Interact_Format_Collect,拾う {0},拾う {0},Pick up {0},拾取{0},Подобрать {0},{0} 줍기,インタラクト操作案内（漂流スターチップ対象）の書式。{0}に「スターチップ 400」が入る。プレースホルダーの{0}はそのまま残すこと。動詞だけを持たせて実行時に連結すると、前置詞・助詞の位置が作れずロシア語・韓国語が成立しない。,FALSE
+Interact_Format_Enter,入る {0},入る {0},Enter {0},进入{0},Войти в {0},{0}에 들어가기,インタラクト操作案内（家の入口）の書式。{0}に House_EnterPrompt が入る。プレースホルダーの{0}はそのまま残すこと。動詞だけを持たせて実行時に連結すると、前置詞・助詞の位置が作れずロシア語・韓国語が成立しない。,FALSE
+Interact_Format_Exit,出る {0},出る {0},Go {0},前往{0},Выйти {0},{0} 나가기,インタラクト操作案内（家の出口）の書式。{0}に House_ExitPrompt が入る。入口と動詞が違うので書式を分けてある。韓国語の助詞（으로/로）は {0} に入る語の終声で形が変わるため、書式には持たせず House_ExitPrompt 側（밖으로）へ畳み込んである。プレースホルダーの{0}はそのまま残すこと。動詞だけを持たせて実行時に連結すると、前置詞・助詞の位置が作れずロシア語・韓国語が成立しない。,FALSE
+Mining_SelectPrompt,スタッフを選択してください,スタッフを選択してください,Select a staff member,请选择一名员工,Выберите сотрудника,직원을 선택해 주세요,スタッフルームで、一覧から 1 人を選ぶよう促す文。,FALSE
+Gift_HudLabel,ギフト,ギフト,GIFT,礼物,Подарок,선물,HUD 右上のギフトアイコンの文字。1 語。大文字可。,FALSE
+Gift_Title,ギフト,ギフト,GIFTS,礼物,Подарки,선물,受け取れるギフトの一覧画面の見出し。,FALSE
+Gift_Empty,受け取れるギフトはありません,受け取れるギフトはありません,No gifts to claim,没有可领取的礼物,"Подарков, которые можно получить, нет",수령할 수 있는 선물이 없습니다,ギフト一覧が空のときの文。,FALSE
+Gift_Claim,受け取る,受け取る,Claim,接收,Получить,받기,ギフトを受け取るボタン。動詞 1 語。,FALSE
+Gift_Close,閉じる,閉じる,Close,关闭,Закрыть,닫기,一覧を閉じるボタン。,FALSE
+Gift_CountFormat,×{0},×{0},×{0},×{0},×{0},×{0},個数の書式。{0} に数が入る。全言語同じ。,TRUE
+Gift_InventoryFull,インベントリに空きがありません,インベントリに空きがありません,Your inventory is full,背包已满,В инвентаре нет свободного места,인벤토리에 빈 공간이 없습니다,持ち物が満杯で受け取れないときの文。,FALSE
+Gift_Claimed,受け取りました,受け取りました,Claimed,已收到,Получено,수령했습니다,受け取り完了の文。,FALSE
+GameMenu_InviteFriends_Name,友達を誘う,友達を誘う,Invite friends,邀请好友,Пригласить друзей,친구 초대,惑星上メニュー。ソロでは現在のセーブでホストを開始し、接続中は現在の部屋へ友達を招待する。,FALSE
+GameMenu_InviteStatus_Connected,参加中の部屋へ友達を招待できます,参加中の部屋へ友達を招待できます,Invite friends to your current session,可以邀请好友加入当前房间,Пригласите друзей в текущую сессию,현재 세션에 친구를 초대할 수 있습니다,惑星上メニューの友達招待状況表示。,FALSE
+GameMenu_InviteStatus_Saving,セーブしています…,セーブしています…,Saving…,正在保存…,Сохранение…,저장 중…,惑星上メニューの友達招待状況表示。,FALSE
+GameMenu_InviteStatus_Creating,部屋を作成しています…,部屋を作成しています…,Creating a session…,正在创建房间…,Создание сессии…,세션 생성 중…,惑星上メニューの友達招待状況表示。,FALSE
+GameMenu_InviteStatus_Busy,この操作が終わってから友達を誘ってください,この操作が終わってから友達を誘ってください,Finish the current action before inviting friends,请先完成当前操作，再邀请好友,Завершите текущее действие перед приглашением друзей,현재 작업을 마친 후 친구를 초대해 주세요,惑星上メニューの友達招待状況表示。,FALSE
+GameMenu_InviteStatus_SteamUnavailable,Steamに接続できません。Steamクライアントを確認してください,Steamに接続できません。Steamクライアントを確認してください,Cannot connect to Steam. Check the Steam client,无法连接到 Steam。请检查 Steam 客户端,Нет подключения к Steam. Проверьте клиент Steam,Steam에 연결할 수 없습니다. Steam 클라이언트를 확인해 주세요,惑星上メニューの友達招待状況表示。,FALSE
+GameMenu_InviteStatus_SaveFailed,保存に失敗したため、部屋を作成できませんでした,保存に失敗したため、部屋を作成できませんでした,Could not create a session because saving failed,保存失败，无法创建房间,Не удалось создать сессию из-за ошибки сохранения,저장에 실패하여 세션을 생성하지 못했습니다,惑星上メニューの友達招待状況表示。,FALSE
+GameMenu_InviteStatus_SaveBlocked,このセーブデータには保存できないため、部屋を作成できません,このセーブデータには保存できないため、部屋を作成できません,Cannot create a session because this save cannot be written,此存档无法保存，因此无法创建房间,Нельзя создать сессию: запись в это сохранение недоступна,이 세이브 데이터에 저장할 수 없어 세션을 생성할 수 없습니다,惑星上メニューの友達招待状況表示。,FALSE
+GameMenu_InviteStatus_VersionBlocked,ゲームを最新版に更新してから友達を誘ってください,ゲームを最新版に更新してから友達を誘ってください,Update the game before inviting friends,请将游戏更新至最新版本后再邀请好友,Обновите игру перед приглашением друзей,게임을 최신 버전으로 업데이트한 후 친구를 초대해 주세요,惑星上メニューの友達招待状況表示。,FALSE
+GameMenu_InviteStatus_LobbyFailed,部屋を作成できませんでした。もう一度お試しください,部屋を作成できませんでした。もう一度お試しください,Could not create a session. Please try again,无法创建房间。请重试,Не удалось создать сессию. Повторите попытку,세션을 생성하지 못했습니다. 다시 시도해 주세요,惑星上メニューの友達招待状況表示。,FALSE
+GameMenu_InviteStatus_LobbyTimeout,部屋の作成がタイムアウトしました。もう一度お試しください,部屋の作成がタイムアウトしました。もう一度お試しください,Session creation timed out. Please try again,创建房间超时。请重试,Время создания сессии истекло. Повторите попытку,세션 생성 시간이 초과되었습니다. 다시 시도해 주세요,惑星上メニューの友達招待状況表示。,FALSE
+MultiplayerHud_Tab,マルチプレイ,マルチプレイ,Multiplayer,多人游戏,Сетевая игра,멀티플레이,左HUDとラジアルメニューのマルチプレイ項目。,FALSE
+MultiplayerHud_Title,参加者一覧,参加者一覧,Players,参与者列表,Участники,참가자 목록,マルチプレイパネルの参加者一覧見出し。,FALSE
+MultiplayerHud_Invite,招待,招待,Invite,邀请,Пригласить,초대,現在のセッションへ友達を招待するボタン。,FALSE
+MultiplayerHud_Leave,退出,退出,Leave,退出,Выйти,나가기,現在のセッションから退出するボタン。,FALSE
+MultiplayerHud_Follow,メンバーの惑星へ移動,メンバーの惑星へ移動,Travel to Member's Planet,前往成员所在星球,Перейти на планету участника,멤버의 행성으로 이동,別の惑星にいる参加者のところへ移動するボタン。,FALSE
+MultiplayerHud_You,自分,自分,You,自己,Вы,나,参加者一覧で自分に付ける識別ラベル。,FALSE
+MultiplayerHud_Host,ホスト,ホスト,Host,房主,Хост,호스트,参加者一覧でホストに付ける識別ラベル。,FALSE
+MultiplayerHud_Connecting,接続中,接続中,Connecting,连接中,Подключение,연결 중,参加者色やアバター情報の同期を待っている状態。,FALSE
+MultiplayerHud_HomePlanet,ホーム惑星,ホーム惑星,Home Planet,家园星球,Домашняя планета,홈 행성,参加者の現在地。ホーム惑星の地表。,FALSE
+MultiplayerHud_CasinoPlanet,カジノ惑星,カジノ惑星,Casino Planet,赌场星球,Планета-казино,카지노 행성,参加者の現在地。カジノ惑星の地表。,FALSE
+MultiplayerHud_HouseInterior,屋内,屋内,Inside,室内,В помещении,실내,参加者の現在地。家（ドローンステーション）の屋内。,FALSE

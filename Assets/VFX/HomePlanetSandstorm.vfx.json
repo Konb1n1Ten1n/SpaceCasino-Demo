@@ -1,0 +1,119 @@
+{
+  "path": "Assets/VFX/HomePlanetSandstorm.vfx",
+  "overwrite": true,
+
+  "parameters": [
+    { "id": "pGrainRate",    "name": "GrainSpawnRate",       "type": "float",   "value": 26000,      "position": [-1500, -320] },
+    { "id": "pGrainAlpha",   "name": "GrainAlpha",           "type": "float",   "value": 0.20,       "position": [-1500, -240] },
+    { "id": "pGrainStretch", "name": "GrainStretch",         "type": "float",   "value": 2.5,        "position": [-1500, -160] },
+    { "id": "pGrainOmega",   "name": "GrainAngularVelocity", "type": "Vector3", "value": [0,0.45,0], "position": [-1500,  -80] },
+    { "id": "pGrainSizeMin", "name": "GrainSizeMin",         "type": "float",   "value": 0.06,       "position": [-1500,    0] },
+    { "id": "pGrainSizeMax", "name": "GrainSizeMax",         "type": "float",   "value": 0.16,       "position": [-1500,   60] }
+  ],
+
+  "operators": [
+    { "id": "opJitterDir", "type": "Random Vector 3", "position": [-1900, -430],
+      "settings": { "seed": "PerParticle", "constant": true },
+      "slots": { "Min": [-0.27, -0.27, -0.27], "Max": [0.27, 0.27, 0.27], "seed": 1 } },
+    { "id": "opTilt",      "type": "Cross Product",   "position": [-1700, -330] },
+    { "id": "opOmegaTilt", "type": "Add",             "position": [-1520, -290] },
+    { "id": "opSpeedMul",  "type": "Random Float",    "position": [-1700, -180],
+      "settings": { "seed": "PerParticle", "constant": true },
+      "slots": { "Min": 0.72, "Max": 1.28, "seed": 7 } },
+    { "id": "opOmegaP",    "type": "Multiply",        "position": [-1340, -240] },
+
+    { "id": "opPos",   "type": "Get Position",  "position": [-1180, 40] },
+    { "id": "opCross", "type": "Cross Product", "position": [-1000, -40] },
+
+    { "id": "opDt",      "type": "Delta Time (VFX)", "position": [-1560, 140] },
+    { "id": "opBlendK",  "type": "Multiply",         "position": [-1400, 140], "slots": { "b": 13.0 } },
+    { "id": "opBlend",   "type": "Saturate",         "position": [-1240, 140] }
+  ],
+
+  "contexts": [
+    {
+      "id": "grainSpawn", "type": "VFXBasicSpawner", "position": [-700, -320],
+      "blocks": [ { "id": "grainRate", "type": "Constant Spawn Rate" } ]
+    },
+    {
+      "id": "grainInit", "type": "Initialize Particle", "position": [-700, -120],
+      "space": "World",
+      "settings": { "capacity": 220000, "boundsMode": "Manual" },
+      "slots": { "bounds": { "center": [0,0,0], "size": [200,200,200] } },
+      "blocks": [
+        { "id": "grainLife", "type": "Set Lifetime", "settings": { "Random": "Uniform" },
+          "slots": { "A": 2.0, "B": 4.0 } },
+        { "id": "grainPos", "type": "Set Position Shape Sphere",
+          "settings": { "shape": "Sphere", "positionMode": "ThicknessAbsolute", "spawnMode": "Random" },
+          "slots": { "arcSphere": { "sphere": { "radius": 72 } }, "Thickness": 18 } },
+        { "id": "grainVel", "type": "Set Velocity" },
+        { "id": "grainSize", "type": "Set Size", "settings": { "Random": "Uniform" },
+          "slots": { "A": 0.06, "B": 0.16 } },
+        { "id": "grainScale", "type": "Set Scale" },
+        { "id": "grainColor", "type": "Set Color", "slots": { "_Color": [0.66, 0.47, 0.29] } },
+        { "id": "grainAlpha", "type": "Set Alpha" }
+      ]
+    },
+    {
+      "id": "grainUpdate", "type": "Update Particle", "position": [-700, 220],
+      "blocks": [
+        { "id": "grainVelFlow", "type": "Set Velocity",
+          "settings": { "Composition": "Blend" } },
+        { "id": "grainConform", "type": "Attractor Shape Sphere",
+          "slots": { "Sphere": { "center": [0,0,0], "radius": 63 },
+                     "attractionSpeed": 5.0, "attractionForce": 30.0,
+                     "stickDistance": 8.0, "stickForce": 20.0 } },
+        { "id": "grainTurb", "type": "Turbulence",
+          "settings": { "Mode": "Absolute" },
+          "slots": { "Intensity": 3.8, "frequency": 0.4, "octaves": 2,
+                     "FieldTransform": { "scale": [25,25,25] } } },
+        { "id": "grainTurbFine", "type": "Turbulence",
+          "settings": { "Mode": "Absolute" },
+          "slots": { "Intensity": 16.0, "frequency": 0.4, "octaves": 2,
+                     "FieldTransform": { "scale": [3.2,3.2,3.2] } } },
+        { "id": "grainFade", "type": "Set Alpha Over Life",
+          "settings": { "Composition": "Overwrite" },
+          "slots": { "Alpha": [[0,0],[0.12,1],[0.8,1],[1,0]] } },
+        { "id": "grainAlphaMul", "type": "Set Alpha", "settings": { "Composition": "Multiply" } }
+      ]
+    },
+    {
+      "id": "grainOut", "type": "Output Particle Unlit Quad", "position": [-700, 520],
+      "settings": { "blendMode": "Alpha", "useSoftParticle": true, "castShadows": false,
+                    "vfxSystemSortPriority": 1 },
+      "slots": { "mainTexture": "Assets/VFX/Textures/tex_SandStreak.png" },
+      "blocks": [ { "id": "grainOrient", "type": "Orient Along Velocity" } ]
+    }
+  ],
+
+  "links": [
+    { "from": "grainSpawn",  "to": "grainInit" },
+    { "from": "grainInit",   "to": "grainUpdate" },
+    { "from": "grainUpdate", "to": "grainOut" }
+  ],
+
+  "slotLinks": [
+    { "from": { "node": "pGrainOmega" },                  "to": { "node": "opTilt", "slot": "a" } },
+    { "from": { "node": "opJitterDir", "slot": "r" },      "to": { "node": "opTilt", "slot": "b" } },
+    { "from": { "node": "pGrainOmega" },                  "to": { "node": "opOmegaTilt", "slot": "a" } },
+    { "from": { "node": "opTilt", "slot": "[0]" },         "to": { "node": "opOmegaTilt", "slot": "b" } },
+    { "from": { "node": "opOmegaTilt", "slot": "[0]" },    "to": { "node": "opOmegaP", "slot": "a" } },
+    { "from": { "node": "opSpeedMul", "slot": "r" },       "to": { "node": "opOmegaP", "slot": "b" } },
+
+    { "from": { "node": "opOmegaP", "slot": "[0]" },   "to": { "node": "opCross", "slot": "a" } },
+    { "from": { "node": "opPos", "slot": "Position" }, "to": { "node": "opCross", "slot": "b" } },
+    { "from": { "node": "opCross", "slot": "[0]" },    "to": { "node": "grainInit", "block": "grainVel", "slot": "_Velocity" } },
+
+    { "from": { "node": "opDt", "slot": "Delta Time" }, "to": { "node": "opBlendK", "slot": "a" } },
+    { "from": { "node": "opBlendK", "slot": "[0]" },    "to": { "node": "opBlend", "slot": "input" } },
+    { "from": { "node": "opCross", "slot": "[0]" },     "to": { "node": "grainUpdate", "block": "grainVelFlow", "slot": "_Velocity" } },
+    { "from": { "node": "opBlend", "slot": "[0]" },     "to": { "node": "grainUpdate", "block": "grainVelFlow", "slot": "Blend" } },
+
+    { "from": { "node": "pGrainRate"    }, "to": { "node": "grainSpawn",  "block": "grainRate",     "slot": "Rate" } },
+    { "from": { "node": "pGrainAlpha"   }, "to": { "node": "grainInit",   "block": "grainAlpha",    "slot": "_Alpha" } },
+    { "from": { "node": "pGrainStretch" }, "to": { "node": "grainInit",   "block": "grainScale",    "slot": "_Scale.y" } },
+    { "from": { "node": "pGrainSizeMin" }, "to": { "node": "grainInit",   "block": "grainSize",     "slot": "A" } },
+    { "from": { "node": "pGrainSizeMax" }, "to": { "node": "grainInit",   "block": "grainSize",     "slot": "B" } },
+    { "from": { "node": "pGrainAlpha"   }, "to": { "node": "grainUpdate", "block": "grainAlphaMul", "slot": "_Alpha" } }
+  ]
+}

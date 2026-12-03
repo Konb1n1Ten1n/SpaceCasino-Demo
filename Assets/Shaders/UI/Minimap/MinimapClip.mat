@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MinimapClip
+  m_Shader: {fileID: 4800000, guid: f0dbef29608d59d4d90533ae425f365c, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaterMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ActivityEnabled: 0
+    - _ActivityEquidistant: 1
+    - _AxisWidth: 0.004
+    - _Barrel: 0
+    - _ColorMask: 15
+    - _DiscRadius: 1
+    - _EdgeSoftness: 1.2
+    - _MapAngle: 0.67
+    - _MaskOnly: 1
+    - _RingWidth: 0.04
+    - _ScanLines: 30
+    - _ScanShift: 0
+    - _ScanShiftLines: 26
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    - _WarpTime: 0
+    - _WaterEnabled: 0
+    - _WaveAmount: 0
+    - _WaveFrequency: 6
+    m_Colors:
+    - _ActivityCenter: {r: 0, g: 0, b: 1, a: 0}
+    - _AxisColor: {r: 1, g: 0.706, b: 0.36899996, a: 0.15}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _FillColor: {r: 0.08599999, g: 0.06299998, b: 0.027, a: 0.96}
+    - _MapEast: {r: 1, g: 0, b: 0, a: 0}
+    - _MapNorth: {r: 0, g: 0, b: 1, a: 0}
+    - _MapUp: {r: 0, g: 1, b: 0, a: 0}
+    - _RingColor: {r: 1, g: 0.706, b: 0.36899996, a: 0.5}
+    - _ScanColor: {r: 1, g: 1, b: 1, a: 0.08}
+    - _WaterColor: {r: 0.29999998, g: 0.72, b: 0.9, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

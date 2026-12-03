@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: BuildObj_BSS_ShadowPawnshop_Description
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: BuildObj_BSS_ShadowPawnshop_Description
+  translations:
+  - language: 0
+    text: "\u6298\u308A\u7573\u3093\u3060\u65E5\u9670\u3092\u5E97\u5148\u306B\u4E26\u3079\u305F\u8CEA\u5C4B\u3002"
+  - language: 1
+    text: A pawnshop displaying folded shadows outside.
+  - language: 2
+    text: "\u5728\u95E8\u524D\u9648\u5217\u6298\u53E0\u9634\u5F71\u7684\u5F53\u94FA\u3002"
+  - language: 3
+    text: "\u041B\u043E\u043C\u0431\u0430\u0440\u0434, \u0443 \u043A\u043E\u0442\u043E\u0440\u043E\u0433\u043E
+      \u0432\u044B\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u044B \u0441\u043A\u043B\u0430\u0434\u043D\u044B\u0435
+      \u0442\u0435\u043D\u0438."
+  - language: 4
+    text: "\uC811\uC5B4 \uB193\uC740 \uADF8\uB298\uC744 \uAC00\uAC8C \uC55E\uC5D0
+      \uB298\uC5B4\uB193\uC740 \uC804\uB2F9\uD3EC."

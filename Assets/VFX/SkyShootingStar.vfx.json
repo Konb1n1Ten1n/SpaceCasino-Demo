@@ -1,0 +1,180 @@
+{
+  "path": "Assets/VFX/SkyShootingStar.vfx",
+  "overwrite": true,
+
+  "_comment": [
+    "常時の流れ星（単発）。SkyMeteorDirector が Event 'OnShootingStar' を送るたびに1本流れる。",
+    "システム空間は World。ホスト（発生位置）は放出のたびにドーム上へワープするが、",
+    "World にしてあるので既に飛んでいる粒は引きずられない。",
+    "湧く形状だけ Local にしてホスト位置を中心にし、速度は C# が計算したワールドベクトルを直接渡す。",
+    "⚠️ Orient Along Velocity が速度に合わせるのは Y 軸なので、伸ばすのは _Scale.y、",
+    "   筋テクスチャは縦長（長辺 = V, V=1 が頭）で焼いてある。",
+    "⚠️ 頭が白熱 → 尾が橙という色の変化はテクスチャ側に焼いてある。",
+    "   VfxGraphBuilder が Gradient スロットへ値を入れられない（子スロットとして降りてしまう）ため、",
+    "   Set Color Over Life は使えない。",
+    "⚠️ 色は Update ではなく Initialize で焼く。露出プロパティは 1 セットしか無いので、",
+    "   Update に置くと放出のたびに飛行中の粒まで塗り替わってしまう。",
+    "⚠️⚠️ RandomMode の Uniform は『成分ごと』ではない。実体は lerp(A,B,RAND) で RAND はスカラー1個。",
+    "   成分ごとが要るなら PerComponent（lerp(A,B,RAND3)）。出典 VFXBlockUtility.GetRandomMacroString。",
+    "   速度に Uniform を使っているのは意図的で、C# 側が A/B に「±コーン角だけ振った2本の向き × lo/hi」を",
+    "   渡すことで線分そのものが扇になる。速度が 0 に落ちないので Orient Along Velocity が壊れない。",
+    "⚠️ 火の粉の色は Source 継承にする。GPU Event の子の Initialize は親の飛行中に走るので、",
+    "   露出プロパティを参照すると次の放出で『飛行中の古い流れ星の火の粉だけ』色が変わる。",
+    "⚠️ Turbulence の FieldTransform は World にする。Local だとホストのワープでノイズ座標が不連続に飛ぶ。",
+    "⚠️ Trigger Event Over Distance の clampToOne は false。true だと 1 フレーム 1 個に頭打ちになり、",
+    "   SparkRate が効かないうえ火の粉の密度がフレームレート依存になる。",
+    "⚠️ SparkRate の既定値 1.0 は『死んだ値』ではない。SkyMeteorDirector はこのプロパティを",
+    "   意図的に送らない（Update 側の値なので上書きすると飛行中の粒まで巻き添えになる）ので、",
+    "   ここが標準の流れ星の火の粉密度の唯一の権威。どうせ上書きされると思って変えないこと。",
+    "   SparkRate 以外の parameters の既定値は、放出のたびにディレクターが全部上書きする。",
+    "⚠️ この .vfx は『単発』専用ではない。群れ（連続放出）と、標準種別のプリセット5件が共有する。",
+    "   Event 名 OnShootingStar と露出プロパティ名は SkyFireball / SkyFragmentMeteor と",
+    "   完全に揃える契約になっている。名前を変えるときは3本まとめて変えること。"
+  ],
+
+  "parameters": [
+    { "id": "pCount",     "name": "BurstCount",   "type": "float",   "value": 1,          "position": [-1500, -420] },
+    { "id": "pLifeMin",   "name": "LifetimeMin",  "type": "float",   "value": 0.8,        "position": [-1500, -340] },
+    { "id": "pLifeMax",   "name": "LifetimeMax",  "type": "float",   "value": 1.6,        "position": [-1500, -260] },
+    { "id": "pRadius",    "name": "SpawnRadius",  "type": "float",   "value": 5.0,        "position": [-1500, -180] },
+    { "id": "pVelMin",    "name": "VelocityMin",  "type": "Vector3", "value": [0, 0, 60], "position": [-1500, -100] },
+    { "id": "pVelMax",    "name": "VelocityMax",  "type": "Vector3", "value": [0, 0, 120],"position": [-1500,  -20] },
+    { "id": "pSizeMin",   "name": "SizeMin",      "type": "float",   "value": 2.0,        "position": [-1500,   60] },
+    { "id": "pSizeMax",   "name": "SizeMax",      "type": "float",   "value": 4.5,        "position": [-1500,  140] },
+    { "id": "pWidth",     "name": "StreakWidth",  "type": "float",   "value": 0.22,       "position": [-1500,  220] },
+    { "id": "pLength",    "name": "StreakLength", "type": "float",   "value": 7.0,        "position": [-1500,  300] },
+    { "id": "pColor",     "name": "MeteorColor",  "type": "Vector3", "value": [1, 1, 1],  "position": [-1500,  380] },
+    { "id": "pAlpha",     "name": "MeteorAlpha",  "type": "float",   "value": 1.0,        "position": [-1500,  460] },
+    { "id": "pSparkRate", "name": "SparkRate",    "type": "float",   "value": 1.0,        "position": [-1500,  540] }
+  ],
+
+  "contexts": [
+    {
+      "id": "starEvent", "type": "VFXBasicEvent", "position": [-900, -520],
+      "settings": { "eventName": "OnShootingStar" }
+    },
+    {
+      "id": "starSpawn", "type": "VFXBasicSpawner", "position": [-900, -400],
+      "blocks": [
+        { "id": "starBurst", "type": "Single Burst", "slots": { "Count": 1 } }
+      ]
+    },
+    {
+      "id": "starInit", "type": "Initialize Particle", "position": [-900, -220],
+      "space": "World",
+      "settings": { "capacity": 128, "boundsMode": "Manual" },
+      "slots": { "bounds": { "center": [0, 0, 0], "size": [3000, 3000, 3000] } },
+      "blocks": [
+        { "id": "starLife", "type": "Set Lifetime", "settings": { "Random": "Uniform" },
+          "slots": { "A": 0.8, "B": 1.6 } },
+        { "id": "starPos", "type": "Set Position Shape Sphere",
+          "settings": { "shape": "Sphere", "positionMode": "ThicknessAbsolute", "spawnMode": "Random" },
+          "slots": { "arcSphere": { "$space": "Local", "sphere": { "radius": 5.0 } }, "Thickness": 5.0 } },
+        { "id": "starVel", "type": "Set Velocity", "settings": { "Random": "Uniform" },
+          "slots": { "A": { "$space": "World", "vector": [0, 0, 60] },
+                     "B": { "$space": "World", "vector": [0, 0, 120] } } },
+        { "id": "starSize", "type": "Set Size", "settings": { "Random": "Uniform" },
+          "slots": { "A": 2.0, "B": 4.5 } },
+        { "id": "starScale", "type": "Set Scale", "slots": { "_Scale": [0.22, 7.0, 1.0] } },
+        { "id": "starTint", "type": "Set Color", "slots": { "_Color": [1, 1, 1] } }
+      ]
+    },
+    {
+      "id": "starUpdate", "type": "Update Particle", "position": [-900, 160],
+      "blocks": [
+        { "id": "starTurb", "type": "Turbulence",
+          "settings": { "Mode": "Absolute" },
+          "slots": { "Intensity": 10.0, "frequency": 0.35, "octaves": 2,
+                     "FieldTransform": { "$space": "World", "scale": [60, 60, 60] } } },
+        { "id": "starFade", "type": "Set Alpha Over Life",
+          "settings": { "Composition": "Overwrite" },
+          "slots": { "Alpha": [[0, 0], [0.07, 1], [0.35, 0.85], [0.75, 0.35], [1, 0]] } },
+        { "id": "starAlphaMul", "type": "Set Alpha", "settings": { "Composition": "Multiply" },
+          "slots": { "_Alpha": 1.0 } },
+        { "id": "starSpark", "type": "Trigger Event Over Distance",
+          "settings": { "clampToOne": false }, "slots": { "Rate": 1.0 } }
+      ]
+    },
+    {
+      "id": "starOut", "type": "Output Particle Unlit Quad", "position": [-900, 620],
+      "settings": { "blendMode": "Additive", "useSoftParticle": false, "castShadows": false,
+                    "sort": "Off", "vfxSystemSortPriority": 0 },
+      "slots": { "mainTexture": "Assets/VFX/Textures/tex_MeteorStreak.png" },
+      "blocks": [ { "id": "starOrient", "type": "Orient Along Velocity" } ]
+    },
+
+    {
+      "id": "sparkEvent", "type": "VFXBasicGPUEvent", "position": [-360, 160]
+    },
+    {
+      "id": "sparkInit", "type": "Initialize Particle", "position": [-360, 300],
+      "space": "World",
+      "settings": { "capacity": 4096, "boundsMode": "Manual" },
+      "slots": { "bounds": { "center": [0, 0, 0], "size": [3000, 3000, 3000] } },
+      "blocks": [
+        { "id": "sparkPos", "type": "Set Position", "settings": { "Source": "Source" } },
+        { "id": "sparkLife", "type": "Set Lifetime", "settings": { "Random": "Uniform" },
+          "slots": { "A": 0.20, "B": 0.55 } },
+        { "id": "sparkVel", "type": "Set Velocity", "settings": { "Random": "PerComponent" },
+          "slots": { "A": { "$space": "World", "vector": [-1.2, -1.2, -1.2] },
+                     "B": { "$space": "World", "vector": [1.2, 1.2, 1.2] } } },
+        { "id": "sparkSize", "type": "Set Size", "settings": { "Random": "Uniform" },
+          "slots": { "A": 0.06, "B": 0.28 } },
+        { "id": "sparkColor", "type": "Set Color", "settings": { "Source": "Source" } },
+        { "id": "sparkEmber", "type": "Set Color",
+          "settings": { "Composition": "Multiply", "Random": "Uniform" },
+          "slots": { "A": [1.00, 0.94, 0.78], "B": [1.00, 0.36, 0.10] } }
+      ]
+    },
+    {
+      "id": "sparkUpdate", "type": "Update Particle", "position": [-360, 560],
+      "blocks": [
+        { "id": "sparkFade", "type": "Set Alpha Over Life",
+          "settings": { "Composition": "Overwrite" },
+          "slots": { "Alpha": [[0, 1.0], [0.3, 0.45], [1, 0]] } },
+        { "id": "sparkAlphaMul", "type": "Set Alpha", "settings": { "Composition": "Multiply" },
+          "slots": { "_Alpha": 1.0 } }
+      ]
+    },
+    {
+      "id": "sparkOut", "type": "Output Particle Unlit Quad", "position": [-360, 880],
+      "settings": { "blendMode": "Additive", "useSoftParticle": false, "castShadows": false,
+                    "sort": "Off", "vfxSystemSortPriority": 0 },
+      "slots": { "mainTexture": "Packages/com.unity.visualeffectgraph/Textures/DefaultDot.tga" },
+      "blocks": [ { "id": "sparkOrient", "type": "Orient Face Camera Plane" } ]
+    }
+  ],
+
+  "links": [
+    { "from": "starEvent",   "to": "starSpawn" },
+    { "from": "starSpawn",   "to": "starInit" },
+    { "from": "starInit",    "to": "starUpdate" },
+    { "from": "starUpdate",  "to": "starOut" },
+
+    { "from": "sparkEvent",  "to": "sparkInit" },
+    { "from": "sparkInit",   "to": "sparkUpdate" },
+    { "from": "sparkUpdate", "to": "sparkOut" }
+  ],
+
+  "slotLinks": [
+    { "from": { "node": "starUpdate", "block": "starSpark", "slot": "evt" },
+      "to":   { "node": "sparkEvent", "slot": "evt" } },
+
+    { "from": { "node": "pCount"     }, "to": { "node": "starSpawn",   "block": "starBurst",     "slot": "Count" } },
+    { "from": { "node": "pLifeMin"   }, "to": { "node": "starInit",    "block": "starLife",      "slot": "A" } },
+    { "from": { "node": "pLifeMax"   }, "to": { "node": "starInit",    "block": "starLife",      "slot": "B" } },
+    { "from": { "node": "pRadius"    }, "to": { "node": "starInit",    "block": "starPos",       "slot": "arcSphere.sphere.radius" } },
+    { "from": { "node": "pRadius"    }, "to": { "node": "starInit",    "block": "starPos",       "slot": "Thickness" } },
+    { "from": { "node": "pVelMin"    }, "to": { "node": "starInit",    "block": "starVel",       "slot": "A.vector" } },
+    { "from": { "node": "pVelMax"    }, "to": { "node": "starInit",    "block": "starVel",       "slot": "B.vector" } },
+    { "from": { "node": "pSizeMin"   }, "to": { "node": "starInit",    "block": "starSize",      "slot": "A" } },
+    { "from": { "node": "pSizeMax"   }, "to": { "node": "starInit",    "block": "starSize",      "slot": "B" } },
+    { "from": { "node": "pWidth"     }, "to": { "node": "starInit",    "block": "starScale",     "slot": "_Scale.x" } },
+    { "from": { "node": "pLength"    }, "to": { "node": "starInit",    "block": "starScale",     "slot": "_Scale.y" } },
+    { "from": { "node": "pColor"     }, "to": { "node": "starInit",    "block": "starTint",      "slot": "_Color" } },
+    { "from": { "node": "pAlpha"     }, "to": { "node": "starUpdate",  "block": "starAlphaMul",  "slot": "_Alpha" } },
+    { "from": { "node": "pSparkRate" }, "to": { "node": "starUpdate",  "block": "starSpark",     "slot": "Rate" } },
+
+    { "from": { "node": "pAlpha"     }, "to": { "node": "sparkUpdate", "block": "sparkAlphaMul", "slot": "_Alpha" } }
+  ]
+}

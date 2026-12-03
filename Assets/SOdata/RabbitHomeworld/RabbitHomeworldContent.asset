@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b99fd87c999f4ba3872894482e9b46f8, type: 3}
+  m_Name: RabbitHomeworldContent
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.RabbitHomeworld.RabbitHomeworldContent
+  Products:
+  - {fileID: 11400000, guid: 402142a9a1876b6458a1766cec7edd69, type: 2}
+  - {fileID: 11400000, guid: 1fec3dc8557ef9b40a3f62141b0e3483, type: 2}
+  - {fileID: 11400000, guid: bdfcb3f55ae349b4a89ca4ac616c20a8, type: 2}
+  - {fileID: 11400000, guid: b6b517e0f5535df46891d548651b3845, type: 2}
+  - {fileID: 11400000, guid: 3f3135196c36e0344a3fc23032983b41, type: 2}
+  - {fileID: 11400000, guid: 538ed814c86a30b41a0a95952492f6d1, type: 2}
+  - {fileID: 11400000, guid: 235ba594048e97645ab6aac2ee248bc8, type: 2}
+  - {fileID: 11400000, guid: 9312028df49425248b9f13c222463369, type: 2}
+  - {fileID: 11400000, guid: 74b85b7938945744180b2bb2c2fe8a26, type: 2}
+  Rabbit: {fileID: 11400000, guid: 70331db3bc423bf46af0e087019f6807, type: 2}
+  Texts:
+  - Key: destinations
+    Text: {fileID: 11400000, guid: b7f62655ed6e69f44bba393854cef972, type: 2}
+  - Key: home
+    Text: {fileID: 11400000, guid: c2809c88368a7124ca03b47300c06c64, type: 2}
+  - Key: casino
+    Text: {fileID: 11400000, guid: 82d18772c8619204785e0d8b34703ac7, type: 2}
+  - Key: rabbit
+    Text: {fileID: 11400000, guid: 55a54d2d19a75da478daa4b7958f3b53, type: 2}
+  - Key: travel_hint
+    Text: {fileID: 11400000, guid: 3cd2906a4a56a634289b832e20e322fb, type: 2}
+  - Key: visit_locked
+    Text: {fileID: 11400000, guid: 1651757dd22eeb24e995859f80c8d9fa, type: 2}
+  - Key: visit_hint
+    Text: {fileID: 11400000, guid: 3f738c7380a38694db97b73487456908, type: 2}
+  - Key: oas_footer
+    Text: {fileID: 11400000, guid: bcb086ef3d90a94499fc185ffbc1694d, type: 2}
+  - Key: resident_voice
+    Text: {fileID: 11400000, guid: 0f2fa14caf830154398a859c8440e34a, type: 2}
+  - Key: close
+    Text: {fileID: 11400000, guid: 07056fdec0414364d904ce9bd0aeb28d, type: 2}
+  - Key: shop
+    Text: {fileID: 11400000, guid: 9755f6f7b28765941bc5ac33ca6a1f23, type: 2}
+  - Key: shop0
+    Text: {fileID: 11400000, guid: b91cd6f2e0dfc9a4ca835f7b250f21c0, type: 2}
+  - Key: shop1
+    Text: {fileID: 11400000, guid: 46b095ac886c10e44836f847498cfb7e, type: 2}
+  - Key: shop2
+    Text: {fileID: 11400000, guid: 2a65c0034960bf143895fe1cecade79a, type: 2}
+  - Key: merchant0
+    Text: {fileID: 11400000, guid: ddaed8db25fd4e44098d321306a648c8, type: 2}
+  - Key: merchant1
+    Text: {fileID: 11400000, guid: 9d8148e16bad8c94586efa0bcc4cace7, type: 2}
+  - Key: merchant2
+    Text: {fileID: 11400000, guid: 9d2ad42697f2eb9448907992a433669a, type: 2}
+  - Key: accept_quest
+    Text: {fileID: 11400000, guid: a5b7c96ae4db6cd43a0ad9fccef2f570, type: 2}
+  - Key: report_quest
+    Text: {fileID: 11400000, guid: 46c99dba9e59f004294c54d276a72aa1, type: 2}
+  - Key: deliver_seeds
+    Text: {fileID: 11400000, guid: 3d4515035b42b774582bad480126edaa, type: 2}
+  - Key: find_part
+    Text: {fileID: 11400000, guid: 46df7e0d101c6ac45afbc3d453d27e21, type: 2}
+  - Key: light_waymark
+    Text: {fileID: 11400000, guid: ee6da5c5218f22945b1787f661b0c7f5, type: 2}
+  - Key: traveler
+    Text: {fileID: 11400000, guid: 97233b82b22eecf4baaba8d6a0c4464a, type: 2}
+  - Key: traveler_offer
+    Text: {fileID: 11400000, guid: db7e5119a64ea7847b025455cb2ee9b6, type: 2}
+  - Key: traveler_offer_host
+    Text: {fileID: 11400000, guid: 87b1c4556516c95419d41da66b30a7f6, type: 2}
+  - Key: accept_help
+    Text: {fileID: 11400000, guid: e9a623c76b39b9a4684996f55e64e50f, type: 2}
+  - Key: accepted
+    Text: {fileID: 11400000, guid: ffa5e8cf2cb4be54380fd0af1d438bc5, type: 2}
+  - Key: reported
+    Text: {fileID: 11400000, guid: 177d312ae993492468915215cb253c79, type: 2}
+  - Key: seeds_delivered
+    Text: {fileID: 11400000, guid: b9b5f23e7421ddd48a4923b9234a5da1, type: 2}
+  - Key: part_found
+    Text: {fileID: 11400000, guid: dfb85bc6f6fe74346a8cae809be3ef93, type: 2}
+  - Key: waymark_lit
+    Text: {fileID: 11400000, guid: 8036cc5593d81c049bf44935a1d92dd8, type: 2}
+  - Key: departure_started
+    Text: {fileID: 11400000, guid: a972c330eb8a4f44eb4b9e570f3d7070, type: 2}
+  - Key: action_failed
+    Text: {fileID: 11400000, guid: bf48f5b8424df7a428bb152bdda27fc0, type: 2}
+  - Key: quest_locked
+    Text: {fileID: 11400000, guid: 4bdd39c49b7160041a5f4e01dc9c7977, type: 2}
+  - Key: unlimited_stock
+    Text: {fileID: 11400000, guid: 9b212824703a4644a8d9c995e2a0c886, type: 2}
+  - Key: local_shop_footer
+    Text: {fileID: 11400000, guid: 9e9e859405dd989469fb094dfdb34dbb, type: 2}
+  - Key: quest0_0
+    Text: {fileID: 11400000, guid: 50413c4713a14ec478453c1c6de2c3e7, type: 2}
+  - Key: quest0_1
+    Text: {fileID: 11400000, guid: 64126c1be2181a84884c38d383fab840, type: 2}
+  - Key: quest0_2
+    Text: {fileID: 11400000, guid: 050aa5fe5958fc448b0cfa784e918606, type: 2}
+  - Key: quest0_3
+    Text: {fileID: 11400000, guid: 033e252aacde5a7408c2c88e374ae48c, type: 2}
+  - Key: quest1_0
+    Text: {fileID: 11400000, guid: 8d0c869a84562c34fa5eb8270758fc86, type: 2}
+  - Key: quest1_1
+    Text: {fileID: 11400000, guid: cb78f97c2acd44648b8be43e76a896ee, type: 2}
+  - Key: quest1_2
+    Text: {fileID: 11400000, guid: 244660dddde64674c90145fac3ee8d61, type: 2}
+  - Key: quest1_3
+    Text: {fileID: 11400000, guid: 0608c860e9c865e40bd2ca12e5baac27, type: 2}
+  - Key: quest2_0
+    Text: {fileID: 11400000, guid: d2df90d94a316e44cbf7008a0e367ebc, type: 2}
+  - Key: quest2_1
+    Text: {fileID: 11400000, guid: 5ef424a707dded2439e8c4e5711ab050, type: 2}
+  - Key: quest2_2
+    Text: {fileID: 11400000, guid: edf49e5c757e7924c8f64d9fc399eda9, type: 2}
+  - Key: quest2_3
+    Text: {fileID: 11400000, guid: f3a759905cdf77642b9aa757d9b75f22, type: 2}
+  - Key: wind_grass_name
+    Text: {fileID: 11400000, guid: 36763ae7d053c404a989e275100bf608, type: 2}
+  - Key: wind_grass_description
+    Text: {fileID: 11400000, guid: c2738a57439ef8a4092af49477a7cdf7, type: 2}
+  - Key: cotton_shrub_name
+    Text: {fileID: 11400000, guid: e262a4b604a25734398c1025c30592b6, type: 2}
+  - Key: cotton_shrub_description
+    Text: {fileID: 11400000, guid: abd0770d3301ee444a3ad88ea4492abe, type: 2}
+  - Key: night_flower_name
+    Text: {fileID: 11400000, guid: 7826d352b4d51c6499079420e9477866, type: 2}
+  - Key: night_flower_description
+    Text: {fileID: 11400000, guid: 9ea54944c5d8f464bad0776dde850160, type: 2}
+  - Key: garden_lantern_name
+    Text: {fileID: 11400000, guid: 532d956d32c437648bf2dfab18e8a5da, type: 2}
+  - Key: garden_lantern_description
+    Text: {fileID: 11400000, guid: 81019e6ad5af7a54c93e4cdf2ff1b793, type: 2}
+  - Key: hanging_post_name
+    Text: {fileID: 11400000, guid: 708dea3bdc2610947ab746e48dfd24f3, type: 2}
+  - Key: hanging_post_description
+    Text: {fileID: 11400000, guid: 60950ca7517a3ec4198bb7df5819de22, type: 2}
+  - Key: homeward_pillar_name
+    Text: {fileID: 11400000, guid: 069930bb89a171347bed0fbed7d5a085, type: 2}
+  - Key: homeward_pillar_description
+    Text: {fileID: 11400000, guid: 361f347cfd247b34d942f4a6cc4d4f58, type: 2}
+  - Key: parcel_box_name
+    Text: {fileID: 11400000, guid: a51f017ce36230141bf92414e78aa474, type: 2}
+  - Key: parcel_box_description
+    Text: {fileID: 11400000, guid: 2a6533e914337f04283a6acbe19623ce, type: 2}
+  - Key: parcel_bench_name
+    Text: {fileID: 11400000, guid: 3674516f648275141b241e2858b7dc54, type: 2}
+  - Key: parcel_bench_description
+    Text: {fileID: 11400000, guid: da908694d076e38459e64ba4b77d95c3, type: 2}
+  - Key: wind_vane_name
+    Text: {fileID: 11400000, guid: 977ad588ac098bf4aa1f91f30f1f2e48, type: 2}
+  - Key: wind_vane_description
+    Text: {fileID: 11400000, guid: 2b1e72eb9ff811b429e5fd757b8b2f57, type: 2}
+  - Key: purchase_own
+    Text: {fileID: 11400000, guid: 9149ab762a6195446ade257a8cec66d7, type: 2}
+  - Key: purchase_host
+    Text: {fileID: 11400000, guid: 43ec0f9cbbef5074f9203a1e5c431de8, type: 2}
+  - Key: carry_remaining
+    Text: {fileID: 11400000, guid: 756ea832a69a2374e8ca431c4b8c07ce, type: 2}
+  - Key: quest_menu_title
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200000, type: 2}
+  - Key: quest_menu_empty
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200001, type: 2}
+  - Key: quest_state_active
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200002, type: 2}
+  - Key: quest_state_report
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200003, type: 2}
+  - Key: quest_next_seeds
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200004, type: 2}
+  - Key: quest_next_part
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200005, type: 2}
+  - Key: quest_next_waymark
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200006, type: 2}
+  - Key: quest_report0
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200007, type: 2}
+  - Key: quest_report1
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200008, type: 2}
+  - Key: quest_report2
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad200009, type: 2}
+  - Key: quest_menu_hint
+    Text: {fileID: 11400000, guid: a8c26031b7d94ef5aa840001ad20000a, type: 2}

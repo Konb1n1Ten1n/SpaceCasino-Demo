@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d2c72d1588f48546b5eb939f8dcd00c, type: 3}
+  m_Name: CasinoCameraSetting
+  m_EditorClassIdentifier: Assembly-CSharp::CameraSetting
+  MoveSpeed: 7
+  Acceleration: 5
+  Deceleration: 2
+  Distance: 35
+  MinDistance: 33
+  MaxDistance: 45
+  ZoomSpeed: 2
+  FloatAmplitude: 0.011666667
+  FloatSpeed: 1
+  MaxLodBias: 4

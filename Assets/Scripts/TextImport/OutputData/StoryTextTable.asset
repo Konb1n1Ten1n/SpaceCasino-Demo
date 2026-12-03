@@ -1,0 +1,1155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5cd105e24f182844bcfe7def0c56e3a, type: 3}
+  m_Name: StoryTextTable
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.Story.StoryTextTableSO
+  m_Entries:
+  - Key: STORY_S1_LIFE_01
+    Text: {fileID: 11400000, guid: adc6ccc019149ec47857d61b956022dc, type: 2}
+    SpeakerKey: STORY_SPEAKER_NEIGHBOR
+    Bundle: 1
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_LIFE_02
+    Text: {fileID: 11400000, guid: 0dce8783a9f2b9e4db5e926b59a83f6f, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 1
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_LIFE_03
+    Text: {fileID: 11400000, guid: 5a2d24166349ae04895f35092d653091, type: 2}
+    SpeakerKey: STORY_SPEAKER_NOTICE
+    Bundle: 1
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_LIFE_04
+    Text: {fileID: 11400000, guid: 8fcc90702d5064d4daca6508e2aa3042, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 1
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_LIFE_05
+    Text: {fileID: 11400000, guid: 692c308a1144eff41add09fb95124281, type: 2}
+    SpeakerKey: STORY_SPEAKER_BOSS
+    Bundle: 1
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_LIFE_06
+    Text: {fileID: 11400000, guid: 0bfa8769d8030ad4b8189a6db93c0c51, type: 2}
+    SpeakerKey: STORY_SPEAKER_MOTHER
+    Bundle: 1
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_LIFE_07
+    Text: {fileID: 11400000, guid: 94f7fe647e1bfdf4fb558cd228838f45, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 1
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_LIFE_08
+    Text: {fileID: 11400000, guid: bf88428a43389c344a7a2aaa14ab17bf, type: 2}
+    SpeakerKey: STORY_SPEAKER_NEIGHBOR
+    Bundle: 1
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_01
+    Text: {fileID: 11400000, guid: 286d111d5dd10874897573157a6a3191, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_02
+    Text: {fileID: 11400000, guid: 4fad1cee30514f14787594efc2ba5759, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_03
+    Text: {fileID: 11400000, guid: a8dbbc2acf6662045a744707f04f884f, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_04
+    Text: {fileID: 11400000, guid: 17c9851cb06e0bb4f9754cb213d17616, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_05
+    Text: {fileID: 11400000, guid: 5f04856f7112c8442aaac1ca1226f7ce, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_06
+    Text: {fileID: 11400000, guid: 195f725051158144ba647fa45660f8fa, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_07
+    Text: {fileID: 11400000, guid: 1ff1a1c7c9a6a9b4594fc9318a5b52a0, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_08
+    Text: {fileID: 11400000, guid: 8ae3a80c3b9b17f4e8c4cad64fb9a225, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_09
+    Text: {fileID: 11400000, guid: ce9b76441e4ca7d4bb3d04c6c150c2d1, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S1_NEWS_10
+    Text: {fileID: 11400000, guid: db66128db30918d46a4bc2660f697586, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 1
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_LIFE_01
+    Text: {fileID: 11400000, guid: 96eecc25ef4adbc47bd0e73ab8b2883d, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 2
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_LIFE_02
+    Text: {fileID: 11400000, guid: 1fcf153af91da4d4fbfb071ca17373ee, type: 2}
+    SpeakerKey: STORY_SPEAKER_NEIGHBOR
+    Bundle: 2
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_LIFE_03
+    Text: {fileID: 11400000, guid: 276b1669e4380a54988286da78f94e33, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 2
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_LIFE_04
+    Text: {fileID: 11400000, guid: 0023336defc83e14a8506d05c6c7b0d9, type: 2}
+    SpeakerKey: STORY_SPEAKER_NOTICE
+    Bundle: 2
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_LIFE_05
+    Text: {fileID: 11400000, guid: c741308f471e5ad4783e222fb0c3df04, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 2
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_LIFE_06
+    Text: {fileID: 11400000, guid: 9a17d725bdf3d694d93d0aeac49cd451, type: 2}
+    SpeakerKey: STORY_SPEAKER_MOTHER
+    Bundle: 2
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_LIFE_07
+    Text: {fileID: 11400000, guid: ce46e04c918c08a4c834700020bc1f88, type: 2}
+    SpeakerKey: STORY_SPEAKER_MOTHER
+    Bundle: 2
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_LIFE_08
+    Text: {fileID: 11400000, guid: 08b9f2de445a156449edc31e89d6b92b, type: 2}
+    SpeakerKey: STORY_SPEAKER_CARETAKER
+    Bundle: 2
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_01
+    Text: {fileID: 11400000, guid: 0bcac01b746091347834ed88caf3fa4d, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_02
+    Text: {fileID: 11400000, guid: c49cf64453520114cafd80123ca0625b, type: 2}
+    SpeakerKey: STORY_SPEAKER_REGIME
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_03
+    Text: {fileID: 11400000, guid: f5ae540f28871bb40bfaecd60cacd501, type: 2}
+    SpeakerKey: STORY_SPEAKER_REGIME
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_04
+    Text: {fileID: 11400000, guid: d81f17e7e678a6548abb71412acd0aa8, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_05
+    Text: {fileID: 11400000, guid: 4e8a186eeac2d234c933360ddcd38766, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_06
+    Text: {fileID: 11400000, guid: d3289d52c01dd1645aa5f17f3f64ef99, type: 2}
+    SpeakerKey: STORY_SPEAKER_REGIME
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_07
+    Text: {fileID: 11400000, guid: 4e07eeb3202d2704ea5eba74180dec35, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_08
+    Text: {fileID: 11400000, guid: 369dc7f59e3f4c740bd3c402167d4eaf, type: 2}
+    SpeakerKey: STORY_SPEAKER_REGIME
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_09
+    Text: {fileID: 11400000, guid: ea3828c5ac1d42041955a65e55b683a3, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S2_NEWS_10
+    Text: {fileID: 11400000, guid: d6794734588a8b149a184ed6a7b87922, type: 2}
+    SpeakerKey: STORY_SPEAKER_REGIME
+    Bundle: 2
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_LIFE_01
+    Text: {fileID: 11400000, guid: f984a7e1794adf144bbf6df809a0f468, type: 2}
+    SpeakerKey: STORY_SPEAKER_SNS
+    Bundle: 3
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_LIFE_02
+    Text: {fileID: 11400000, guid: c4fb34ed89f2d8e4589f4ef5431c9ff8, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 3
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: STORY_S3_NEWS_01
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_LIFE_03
+    Text: {fileID: 11400000, guid: 00ec540e2103b864cae97b41c7d1bb95, type: 2}
+    SpeakerKey: STORY_SPEAKER_SNS
+    Bundle: 3
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_LIFE_04
+    Text: {fileID: 11400000, guid: 2f16ad3961e9c4e45bace4b4f77ade0b, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKERS
+    Bundle: 3
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: STORY_S3_NEWS_08
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_LIFE_05
+    Text: {fileID: 11400000, guid: 5a0c16c9b863099448f0650aa0b99682, type: 2}
+    SpeakerKey: STORY_SPEAKER_SNS
+    Bundle: 3
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_LIFE_06
+    Text: {fileID: 11400000, guid: cdf214a69daffd9448763a4709782856, type: 2}
+    SpeakerKey: STORY_SPEAKER_MOTHER
+    Bundle: 3
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_LIFE_07
+    Text: {fileID: 11400000, guid: 8284ccdd18f2f2e438d148b6c1836922, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 3
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_LIFE_08
+    Text: {fileID: 11400000, guid: 7ee4f60b510eb16418444997914ac9c4, type: 2}
+    SpeakerKey: STORY_SPEAKER_MOTHER
+    Bundle: 3
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NEWS_01
+    Text: {fileID: 11400000, guid: 1263964bf5b8d844a9ad707d54edd518, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NEWS_02
+    Text: {fileID: 11400000, guid: 3689de8d0562c58479c6ee9b7116f214, type: 2}
+    SpeakerKey: STORY_SPEAKER_REGIME
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NEWS_03
+    Text: {fileID: 11400000, guid: d0499be7d15fa6e4e8b6b149367f018d, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 5
+  - Key: STORY_S3_NEWS_04
+    Text: {fileID: 11400000, guid: 1eab8171667daab458af62c4e2be8116, type: 2}
+    SpeakerKey: STORY_SPEAKER_REGIME
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NEWS_05
+    Text: {fileID: 11400000, guid: 7a398a2c884c20b4da1a130ade7721e5, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NEWS_06
+    Text: {fileID: 11400000, guid: 858345ebec5391044bb228c27756aded, type: 2}
+    SpeakerKey: STORY_SPEAKER_REGIME
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NEWS_07
+    Text: {fileID: 11400000, guid: a30e8338187d5c049960a8317922cf7c, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: STORY_S3_NEWS_03
+    PairAfterKey: 
+    NotImmediatelyAfterKey: STORY_S3_NEWS_03
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NEWS_08
+    Text: {fileID: 11400000, guid: a7f3c953ebcf33d4bab6e060f5298cc1, type: 2}
+    SpeakerKey: STORY_SPEAKER_REGIME
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NEWS_09
+    Text: {fileID: 11400000, guid: b7c778a94cc7cb642a7a46d9a83a5d55, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 1
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NEWS_10
+    Text: {fileID: 11400000, guid: c7d31d85218929e4ab650f0e3cf2d47b, type: 2}
+    SpeakerKey: STORY_SPEAKER_ANCHOR
+    Bundle: 3
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: STORY_S1_NEWS_07
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_F01
+    Text: {fileID: 11400000, guid: fdd5648aac5c57b4b9b76ce5e3e92ad6, type: 2}
+    SpeakerKey: STORY_SPEAKER_NPC
+    Bundle: 3
+    Track: 2
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_F02
+    Text: {fileID: 11400000, guid: a4ae04d6585985a499af72065e99173a, type: 2}
+    SpeakerKey: STORY_SPEAKER_NPC
+    Bundle: 3
+    Track: 2
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_F03
+    Text: {fileID: 11400000, guid: 05f505ec2c0a10546a9dd7b8df095010, type: 2}
+    SpeakerKey: STORY_SPEAKER_NPC
+    Bundle: 3
+    Track: 2
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_L01
+    Text: {fileID: 11400000, guid: 984a229bfaf400a45975111ac429a0a7, type: 2}
+    SpeakerKey: STORY_SPEAKER_NPC
+    Bundle: 3
+    Track: 2
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_L02
+    Text: {fileID: 11400000, guid: e971beea71f747b4b9350e1961edcb02, type: 2}
+    SpeakerKey: STORY_SPEAKER_NPC
+    Bundle: 3
+    Track: 2
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_R01
+    Text: {fileID: 11400000, guid: b205f9105555a6a47ae803cb0e5c7685, type: 2}
+    SpeakerKey: STORY_SPEAKER_FIRST
+    Bundle: 3
+    Track: 2
+    OrderGroupId: S3_R
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_R02
+    Text: {fileID: 11400000, guid: a55b6a85d24e88347bf13b1afe4f38e3, type: 2}
+    SpeakerKey: STORY_SPEAKER_FIRST
+    Bundle: 3
+    Track: 2
+    OrderGroupId: S3_R
+    OrderIndexInGroup: 1
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_R03
+    Text: {fileID: 11400000, guid: cee89ca281e67e64da789f52e1c3feab, type: 2}
+    SpeakerKey: STORY_SPEAKER_FIRST
+    Bundle: 3
+    Track: 2
+    OrderGroupId: S3_R
+    OrderIndexInGroup: 2
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_R04
+    Text: {fileID: 11400000, guid: 779df909d8f60b8499897fd43397256d, type: 2}
+    SpeakerKey: STORY_SPEAKER_FIRST
+    Bundle: 3
+    Track: 2
+    OrderGroupId: S3_R
+    OrderIndexInGroup: 3
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_R05
+    Text: {fileID: 11400000, guid: 38e517dfae6b2814badb321eb5a938e5, type: 2}
+    SpeakerKey: STORY_SPEAKER_FIRST
+    Bundle: 3
+    Track: 2
+    OrderGroupId: S3_R
+    OrderIndexInGroup: 4
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S3_NPC_R06
+    Text: {fileID: 11400000, guid: aec5097285903464d8452f72fff69b4f, type: 2}
+    SpeakerKey: STORY_SPEAKER_FIRST
+    Bundle: 3
+    Track: 2
+    OrderGroupId: S3_R
+    OrderIndexInGroup: 5
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_LIFE_01
+    Text: {fileID: 11400000, guid: 49f6fac657f96e14692ce070f1218b1b, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 4
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_LIFE_02
+    Text: {fileID: 11400000, guid: 075cabbd0dd869644baff0b3ed1030b0, type: 2}
+    SpeakerKey: STORY_SPEAKER_COWORKER
+    Bundle: 4
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_LIFE_03
+    Text: {fileID: 11400000, guid: 325b1bfad7d06384ab6e8406bf57c072, type: 2}
+    SpeakerKey: STORY_SPEAKER_SNS
+    Bundle: 4
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_LIFE_04
+    Text: {fileID: 11400000, guid: 98903861b8db73544b4834deb882cf17, type: 2}
+    SpeakerKey: STORY_SPEAKER_MOTHER
+    Bundle: 4
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_LIFE_05
+    Text: {fileID: 11400000, guid: 70cce6cd4ca2a714986a6fedfebe731c, type: 2}
+    SpeakerKey: STORY_SPEAKER_CARETAKER
+    Bundle: 4
+    Track: 1
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: STORY_S2_LIFE_08
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NEWS_01
+    Text: {fileID: 11400000, guid: c2e699d083cdb2343b5c4527832b53e6, type: 2}
+    SpeakerKey: STORY_SPEAKER_UNKNOWN
+    Bundle: 4
+    Track: 0
+    OrderGroupId: S4_BROADCAST
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NEWS_02
+    Text: {fileID: 11400000, guid: 220d48d4eb5f31e4f9d27e1c3a2ccb4e, type: 2}
+    SpeakerKey: STORY_SPEAKER_UNKNOWN
+    Bundle: 4
+    Track: 0
+    OrderGroupId: S4_BROADCAST
+    OrderIndexInGroup: 1
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NEWS_03
+    Text: {fileID: 11400000, guid: 35ad456db51e79d46a29c9fa5ceec730, type: 2}
+    SpeakerKey: STORY_SPEAKER_UNKNOWN
+    Bundle: 4
+    Track: 0
+    OrderGroupId: S4_BROADCAST
+    OrderIndexInGroup: 2
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NEWS_04
+    Text: {fileID: 11400000, guid: a0150930cb168ab4299c5855d26ff39b, type: 2}
+    SpeakerKey: STORY_SPEAKER_UNKNOWN
+    Bundle: 4
+    Track: 0
+    OrderGroupId: S4_BROADCAST
+    OrderIndexInGroup: 3
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NEWS_05
+    Text: {fileID: 11400000, guid: 5c40964bd02ceb744a2cea9db55469c3, type: 2}
+    SpeakerKey: STORY_SPEAKER_UNKNOWN
+    Bundle: 4
+    Track: 0
+    OrderGroupId: S4_BROADCAST
+    OrderIndexInGroup: 4
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NEWS_06
+    Text: {fileID: 11400000, guid: 3b0042e795e016346a77b126b60e40f8, type: 2}
+    SpeakerKey: STORY_SPEAKER_UNKNOWN
+    Bundle: 4
+    Track: 0
+    OrderGroupId: S4_BROADCAST
+    OrderIndexInGroup: 5
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NPC_01
+    Text: {fileID: 11400000, guid: 647332ba1313f604a9b57f32a94f2607, type: 2}
+    SpeakerKey: STORY_SPEAKER_NPC
+    Bundle: 4
+    Track: 2
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NPC_02
+    Text: {fileID: 11400000, guid: 605ed82fa75b3db4fb9099bbd0d06be7, type: 2}
+    SpeakerKey: STORY_SPEAKER_NPC
+    Bundle: 4
+    Track: 2
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NPC_03
+    Text: {fileID: 11400000, guid: 5216924f22b2dc34fbfce6edfd92eed0, type: 2}
+    SpeakerKey: STORY_SPEAKER_NPC
+    Bundle: 4
+    Track: 2
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NPC_04
+    Text: {fileID: 11400000, guid: fa1182d962519f74385f90c90c975261, type: 2}
+    SpeakerKey: STORY_SPEAKER_FIRST_DISTANT
+    Bundle: 4
+    Track: 2
+    OrderGroupId: S4_FIRST
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_S4_NPC_05
+    Text: {fileID: 11400000, guid: fe49c655715b7e14fbf786d6c9a924df, type: 2}
+    SpeakerKey: STORY_SPEAKER_FIRST_DISTANT
+    Bundle: 4
+    Track: 2
+    OrderGroupId: S4_FIRST
+    OrderIndexInGroup: 1
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_ANCHOR
+    Text: {fileID: 11400000, guid: 01d3ffa0d787b784988f20a8b8f3687a, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_BOSS
+    Text: {fileID: 11400000, guid: f78c97d4ce519124d9020dfe349bb422, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_CARETAKER
+    Text: {fileID: 11400000, guid: 597eefe9b9e5f604e9af4c3ff568f597, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_COWORKER
+    Text: {fileID: 11400000, guid: 389b039510a5e874293ebad716762f1d, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_COWORKERS
+    Text: {fileID: 11400000, guid: 8d5dd30e02560c3408bf096e60a6163a, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_FIRST
+    Text: {fileID: 11400000, guid: 3e1fb3a6fb26bec4facd6d750c7469e8, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_FIRST_DISTANT
+    Text: {fileID: 11400000, guid: d0912b5750fb22e469223dd51091dc5b, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_MOTHER
+    Text: {fileID: 11400000, guid: 5fe48cfa9df14ec48a559318409b4140, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_NEIGHBOR
+    Text: {fileID: 11400000, guid: 64d1100b9d5bc0c44bedb1b845e25d87, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_NOTICE
+    Text: {fileID: 11400000, guid: f068b3cb34ff1d242bbead3888ad4f5d, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_NPC
+    Text: {fileID: 11400000, guid: 583bf3bdc1beb6a4d95ae4e70baf51b8, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_REGIME
+    Text: {fileID: 11400000, guid: 3599c67758c07f2458c3a54a301980d0, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_SNS
+    Text: {fileID: 11400000, guid: dca106018f68909458a64352cb0cc021, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0
+  - Key: STORY_SPEAKER_UNKNOWN
+    Text: {fileID: 11400000, guid: 27de6f564e8f37f4fb443342d7e42cef, type: 2}
+    SpeakerKey: 
+    Bundle: 1
+    Track: 0
+    OrderGroupId: 
+    OrderIndexInGroup: 0
+    PinToBundleEnd: 0
+    RequiresShownKey: 
+    PairAfterKey: 
+    NotImmediatelyAfterKey: 
+    ForceBeforeRemaining: 0

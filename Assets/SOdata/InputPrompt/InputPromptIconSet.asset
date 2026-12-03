@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef18c3b5e5871d44d9e5138c6d42924c, type: 3}
+  m_Name: InputPromptIconSet
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.UI.InputPromptIconSetSO
+  m_KeyboardSprites: {fileID: 11400000, guid: b5ef81200fb11684f97ece69a817a2aa, type: 2}
+  m_GamepadSprites: {fileID: 11400000, guid: e3e4b0dbba77d8f4f990cdd44a1f5eac, type: 2}
+  m_PlayStationSprites: {fileID: 11400000, guid: a851f25497289494ba5f9deff7dca273, type: 2}
+  m_SwitchSprites: {fileID: 11400000, guid: 7f1c8e8ba717f494e87c11ab127dd2b2, type: 2}
+  m_InlineSizePercent: 210
+  m_InlineVerticalOffsetEm: -0.35
+  m_StandaloneSizePercent: 130
+  m_PendingMarkGlyph: flair_circle_8
+  m_CompletedMarkGlyph: flair_small_check
+  m_MarkSizePercent: 115
+  m_MarkVerticalOffsetEm: -0.18
+  m_IconColor: {r: 1, g: 0.851, b: 0.659, a: 1}
+  m_MarkColor: {r: 1, g: 0.706, b: 0.369, a: 1}

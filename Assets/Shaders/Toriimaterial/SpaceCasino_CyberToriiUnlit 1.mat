@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SpaceCasino_CyberToriiUnlit 1
+  m_Shader: {fileID: 4800000, guid: d8a31d513ff02124d81b12226aeadb04, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AuraDensity: 0.1
+    - _AuraIntensity: 0.43
+    - _AuraSharpness: 3.1
+    - _AuraSpeed: 2
+    - _BlinkRate: 3.2
+    - _BlinkThreshold: 0.996
+    - _BuildHologramAlpha: 0.42
+    - _BuildHologramBlockNoiseAmount: 0.35
+    - _BuildHologramGlitchStrength: 0.045
+    - _BuildHologramInvalid: 0
+    - _BuildHologramMode: 0
+    - _BuildHologramNoiseScale: 7.5
+    - _BuildHologramNoiseSpeed: 2
+    - _BuildHologramPreviewTime: -1
+    - _BuildHologramReveal: -1
+    - _BuildHologramRevealMaxY: 1
+    - _BuildHologramRevealMinY: 0
+    - _BuildHologramScanLineDensity: 32
+    - _BuildHologramScanLineIntensity: 0.7
+    - _BuildHologramScanLineOpacity: 0.85
+    - _BuildHologramScanLineSharpness: 0.18
+    - _BuildHologramSurfaceBlend: 0.55
+    - _DotSize: 0.32
+    - _FresnelIntensity: 1
+    - _FresnelPower: 2.81
+    - _GridDensity: 2.5
+    - _LEDIntensity: 0
+    - _ParticleIntensity: 10
+    - _ParticleScale: 10
+    - _ParticleSpeed: 0.1
+    - _ScanBandWidth: 0.1
+    - _ScanSpeed: 7.53
+    m_Colors:
+    - _AuraColor: {r: 1.1353016, g: 0.22706033, b: 0.22706033, a: 1}
+    - _BaseColor: {r: 0.15, g: 0, b: 0, a: 1}
+    - _BuildHologramColor: {r: 0, g: 1.4, b: 2.2, a: 1}
+    - _BuildHologramInvalidColor: {r: 2.5, g: 0.15, b: 0.1, a: 1}
+    - _FresnelColor: {r: 1, g: 0, b: 0.5, a: 1}
+    - _HousingColor: {r: 0.012, g: 0.016, b: 0.025, a: 1}
+    - _LEDColor1: {r: 0.009433985, g: 0, b: 0.0018867997, a: 1}
+    - _LEDColor2: {r: 0.18867922, g: 0.029791454, b: 0, a: 1}
+    - _ParticleColor: {r: 1, g: 0.8, b: 0, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

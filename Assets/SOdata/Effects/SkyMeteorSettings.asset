@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78f25ad6b37dbaa4494178514d4163a0, type: 3}
+  m_Name: SkyMeteorSettings
+  m_EditorClassIdentifier: SpaceCasino.Effects.Runtime::SkyMeteorSettingsSO
+  Presets:
+  - Name: "標準（青白）"
+    Weight: 40
+    Vfx: 0
+    AllowMultiple: 1
+    Color: {r: 0.8, g: 0.9, b: 1, a: 1}
+    MinSpeed: 90
+    MaxSpeed: 180
+    MinLifetime: 0.8
+    MaxLifetime: 5
+    MinSize: 3
+    MaxSize: 6
+    StreakWidth: 0.2
+    StreakLength: 7
+  - Name: "速い細身（白）"
+    Weight: 20
+    Vfx: 0
+    AllowMultiple: 1
+    Color: {r: 1, g: 1, b: 1, a: 1}
+    MinSpeed: 200
+    MaxSpeed: 320
+    MinLifetime: 0.5
+    MaxLifetime: 1.2
+    MinSize: 2
+    MaxSize: 3.5
+    StreakWidth: 0.12
+    StreakLength: 11
+  - Name: "ゆっくり長尾（暖色）"
+    Weight: 15
+    Vfx: 0
+    AllowMultiple: 1
+    Color: {r: 1, g: 0.9, b: 0.7, a: 1}
+    MinSpeed: 50
+    MaxSpeed: 90
+    MinLifetime: 3
+    MaxLifetime: 6
+    MinSize: 4
+    MaxSize: 7
+    StreakWidth: 0.28
+    StreakLength: 12
+  - Name: "淡い紫"
+    Weight: 12
+    Vfx: 0
+    AllowMultiple: 1
+    Color: {r: 0.9, g: 0.8, b: 1, a: 1}
+    MinSpeed: 90
+    MaxSpeed: 160
+    MinLifetime: 1
+    MaxLifetime: 3
+    MinSize: 2.5
+    MaxSize: 4.5
+    StreakWidth: 0.18
+    StreakLength: 6
+  - Name: "緑の閃光"
+    Weight: 8
+    Vfx: 0
+    AllowMultiple: 1
+    Color: {r: 0.7, g: 1, b: 0.8, a: 1}
+    MinSpeed: 140
+    MaxSpeed: 240
+    MinLifetime: 0.6
+    MaxLifetime: 1.5
+    MinSize: 3
+    MaxSize: 5
+    StreakWidth: 0.22
+    StreakLength: 9
+  - Name: "分裂"
+    Weight: 6
+    Vfx: 2
+    AllowMultiple: 1
+    Color: {r: 0.85, g: 0.92, b: 1, a: 1}
+    MinSpeed: 110
+    MaxSpeed: 190
+    MinLifetime: 1.5
+    MaxLifetime: 3
+    MinSize: 3
+    MaxSize: 5
+    StreakWidth: 0.2
+    StreakLength: 8
+  - Name: "火球"
+    Weight: 4
+    Vfx: 1
+    AllowMultiple: 0
+    Color: {r: 1, g: 0.72, b: 0.4, a: 1}
+    MinSpeed: 40
+    MaxSpeed: 70
+    MinLifetime: 4
+    MaxLifetime: 7
+    MinSize: 7
+    MaxSize: 11
+    StreakWidth: 0.45
+    StreakLength: 6
+  Alpha: 1
+  AmbientEnabled: 1
+  AmbientMinInterval: 0.6
+  AmbientMaxInterval: 2.5
+  AmbientDomeDistance: 100
+  AmbientDomeHeightBias: 0.5
+  AmbientSpawnRadius: 5
+  AmbientConeAngle: 8
+  ClusterEnabled: 1
+  ClusterMinInterval: 10
+  ClusterMaxInterval: 25
+  ClusterMinCount: 3
+  ClusterMaxCount: 5
+  ClusterMinGap: 0.15
+  ClusterMaxGap: 0.6
+  ClusterRadiantJitter: 12
+  ClusterTravelJitter: 6
+  Enabled: 1
+  MinInterval: 20
+  MaxInterval: 50
+  MinCount: 30
+  MaxCount: 60
+  DomeDistance: 180
+  DomeHeightBias: 0.5
+  RadiantConeAngle: 18
+  RadiantSpread: 45

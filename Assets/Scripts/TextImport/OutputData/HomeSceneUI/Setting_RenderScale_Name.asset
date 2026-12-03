@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Setting_RenderScale_Name
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Setting_RenderScale_Name
+  translations:
+  - language: 0
+    text: "\u30EC\u30F3\u30C0\u30FC\u30B9\u30B1\u30FC\u30EB"
+  - language: 1
+    text: Render Scale
+  - language: 2
+    text: "\u6E32\u67D3\u6BD4\u4F8B"
+  - language: 3
+    text: "\u041C\u0430\u0441\u0448\u0442\u0430\u0431 \u0440\u0435\u043D\u0434\u0435\u0440\u0430"
+  - language: 4
+    text: "\uB80C\uB354 \uC2A4\uCF00\uC77C"

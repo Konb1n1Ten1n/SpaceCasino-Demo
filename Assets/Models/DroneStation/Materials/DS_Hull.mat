@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: DS_Hull
+  m_Shader: {fileID: 4800000, guid: 15e9a09839522cd4cb6e7855528f70dd, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _BandCenter: 4.2
+    - _BandFeather: 0.1
+    - _BandHalfWidth: 0.45
+    - _BandStrength: 1
+    - _BandWear: 0.45
+    - _DirtFeather: 2.2
+    - _DirtHeight: 1.3
+    - _DirtStrength: 1
+    - _DustStrength: 0.773
+    - _EmissionGrime: 0.5
+    - _FadeScale: 0.35
+    - _FadeStrength: 0.75
+    - _GrimeScale: 2.5
+    - _Metallic: 0
+    - _PeelAmount: 0.273
+    - _PeelMetallic: 0.75
+    - _PeelScale: 1.4
+    - _PeelSmoothness: 0.5
+    - _RustAmount: 0.765
+    - _RustScale: 1.5
+    - _Smoothness: 0
+    m_Colors:
+    - _AccentColor: {r: 0.91, g: 0.59, b: 0.29, a: 1}
+    - _BaseColor: {r: 0.9, g: 0.86, b: 0.78, a: 1}
+    - _DirtColor: {r: 0.3, g: 0.25, b: 0.18, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FadeColor: {r: 0.72, g: 0.66, b: 0.54, a: 1}
+    - _PeelColor: {r: 0.32, g: 0.3, b: 0.28, a: 1}
+    - _RustColor: {r: 0.42, g: 0.2, b: 0.1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

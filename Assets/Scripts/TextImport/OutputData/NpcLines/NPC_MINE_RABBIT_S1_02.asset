@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: NPC_MINE_RABBIT_S1_02
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: NPC_MINE_RABBIT_S1_02
+  translations:
+  - language: 0
+    text: "\u30DC\u30AF\u306E\u6398\u3063\u305F\u77F3\u3001\u8857\u306E\u5F79\u306B\u7ACB\u3063\u3066\u308B\uFF1F"
+  - language: 1
+    text: Are the rocks I dug up helping the town
+  - language: 2
+    text: "\u6211\u6316\u7684\u77F3\u5934\uFF0C\u5BF9\u6751\u5B50\u6709\u5E2E\u52A9\u5417"
+  - language: 3
+    text: "\u041A\u0430\u043C\u0435\u043D\u044C, \u043A\u043E\u0442\u043E\u0440\u044B\u0439
+      \u044F \u0434\u043E\u0431\u044B\u043B, \u043F\u0440\u0438\u043D\u043E\u0441\u0438\u0442
+      \u043F\u043E\u043B\u044C\u0437\u0443 \u0433\u043E\u0440\u043E\u0434\u0443"
+  - language: 4
+    text: "\uB0B4\uAC00 \uD30C\uB0B8 \uB3CC, \uB9C8\uC744\uC5D0 \uB3C4\uC6C0\uC774
+      \uB418\uACE0 \uC788\uC744\uAE4C"

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Feedback_Status_NotConfigured
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Feedback_Status_NotConfigured
+  translations:
+  - language: 0
+    text: "\u9001\u4FE1\u5148\u304C\u8A2D\u5B9A\u3055\u308C\u3066\u3044\u307E\u305B\u3093\u3002"
+  - language: 1
+    text: No destination configured.
+  - language: 2
+    text: "\u5C1A\u672A\u8BBE\u7F6E\u53D1\u9001\u76EE\u6807\u3002"
+  - language: 3
+    text: "\u0410\u0434\u0440\u0435\u0441 \u043E\u0442\u043F\u0440\u0430\u0432\u043A\u0438
+      \u043D\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043D."
+  - language: 4
+    text: "\uC804\uC1A1 \uB300\uC0C1\uC774 \uC124\uC815\uB418\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4."

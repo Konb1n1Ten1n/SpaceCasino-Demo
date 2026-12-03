@@ -1,0 +1,57 @@
+Key,JP,Last_JP,EN,CN,RU,KO,Context,Lock
+ChinchiroSkipLabel,スキップ,スキップ,Skip,跳过,Пропустить,건너뛰기,演出をスキップするボタン。,FALSE
+ChinchiroFastForwardLabel,早送り,早送り,Fast-forward,快进,Перемотка вперед,빨리 감기,演出を早送りするボタン。,FALSE
+ChinchiroRoleListLabel,役一覧,役一覧,List of Hands,牌型列表,Список комбинаций,패 조합 목록,チンチロの役(手役)一覧を開くボタン。,FALSE
+ChinchiroCancelLabel,キャンセル,キャンセル,Cancel,取消,Отмена,취소,操作を取り消すボタン。,FALSE
+ChinchiroNextLabel,次へ,次へ,Next,下一步,Далее,다음,次のフェーズへ進むボタン。,FALSE
+ChinchiroEndLabel,終了,終了,Exit,结束,Завершить,종료,ゲームやフェーズを終了するボタン。,FALSE
+ChinchiroDecisionLabel,決定,決定,Confirm,确定,Подтвердить,결정,選択を確定するボタン。,FALSE
+ChinchiroRollPromptLabel,サイコロを振る,サイコロを振る,Roll the dice,掷骰子,Бросить кубик,주사위 던지기,サイコロを振る操作を促すボタン。,FALSE
+ChinchiroRerollPromptFormat,振り直し {0}/{1},振り直し {0}/{1},Reroll {0}/{1},重掷 {0}/{1},Повторные броски {0}/{1},다시 굴리기 {0}/{1},サイコロの振り直し回数を示すラベル。{0}は現在の回数 {1}は最大回数。プレースホルダーの{0}{1}はそのまま残すこと。,FALSE
+ChinchiroClickToRollLabel,クリックしてロールを開始,クリックしてロールを開始,Click to start rolling,点击开始掷骰,"Нажмите, чтобы начать бросок",클릭하여 주사위 굴리기 시작,サイコロを振る操作を促すプロンプト文言。,FALSE
+ChinchiroRoleNamePinzoro,ピンゾロ,ピンゾロ,Pinzoro,平骰,Пинзоро,핀조로,チンチロ(丁半博打)の役の名前。1が3つ揃う最高役。固有名詞として音写(ローマ字表記)すること。,FALSE
+ChinchiroRoleNameArashi,嵐,嵐,Arashi,岚,Араси,아라시,チンチロの役の名前。1以外の同じ目が3つ揃う役。固有名詞として音写(ローマ字表記)すること。,FALSE
+ChinchiroRoleNameShigoro,シゴロ,シゴロ,Shigoro,Shigoro,Шигоро,시고로,チンチロの役の名前。4・5・6が揃う役。固有名詞として音写(ローマ字表記)すること。,FALSE
+ChinchiroRoleNameDemeFormat,出目 {0},出目 {0},Roll {0},点数 {0},Результат броска {0},눈 {0},サイコロの出た目を示すラベル。{0}は数字。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroRoleNameHifumi,ヒフミ,ヒフミ,Hifumi,希富美,Хифуми,히후미,チンチロの役の名前。1・2・3が揃う役。固有名詞として音写(ローマ字表記)すること。,FALSE
+ChinchiroRoleNameNone,目なし,目なし,No hand,无牌型,Без комбинации,조합 없음,役が成立しなかった場合の表示。,FALSE
+ChinchiroDealerNoticeLabel,あなたが親です。子のベットを待っています,あなたが親です。子のベットを待っています,You are the dealer. Waiting for players' bets,您是庄家。等待闲家下注,Вы банкир. Ожидание ставок игроков,당신이 딜러입니다. 플레이어의 베팅을 기다리는 중입니다,自分が親のラウンド開始時の通知。,FALSE
+ChinchiroNoBetNoticeLabel,チップが不足しているため このラウンドはベットできません,チップが不足しているため このラウンドはベットできません,Not enough chips to bet this round,筹码不足 本回合无法下注,Недостаточно фишек для ставки в этом раунде,칩이 부족하여 이번 라운드에는 베팅할 수 없습니다,ベット上限0（観戦）時の通知。,FALSE
+ChinchiroRuleRolePinzoroFormat,"{0} [1,1,1] {1}倍／親は即勝ち","{0} [1,1,1] {1}倍／親は即勝ち","{0} [1,1,1] x{1} / dealer wins instantly","{0} [1,1,1] {1}倍／庄家则立即获胜","{0} [1,1,1] x{1} / банкир побеждает сразу","{0} [1,1,1] {1}배 / 딜러면 즉시 승리",役一覧パネルの行。{0}は役名（ChinchiroRoleNamePinzoro）。{1}は倍率。プレースホルダーの{0}{1}はそのまま残すこと。,FALSE
+ChinchiroRuleRoleArashiFormat,"{0} [2,2,2]〜[6,6,6] {1}倍／親は即勝ち","{0} [2,2,2]〜[6,6,6] {1}倍／親は即勝ち","{0} [2,2,2]-[6,6,6] x{1} / dealer wins instantly","{0} [2,2,2]～[6,6,6] {1}倍／庄家则立即获胜","{0} [2,2,2]-[6,6,6] x{1} / банкир побеждает сразу","{0} [2,2,2]~[6,6,6] {1}배 / 딜러면 즉시 승리",役一覧パネルの行。{0}は役名（ChinchiroRoleNameArashi）。{1}は倍率。プレースホルダーの{0}{1}はそのまま残すこと。,FALSE
+ChinchiroRuleRoleShigoroFormat,"{0} [4,5,6] {1}倍／親は即勝ち","{0} [4,5,6] {1}倍／親は即勝ち","{0} [4,5,6] x{1} / dealer wins instantly","{0} [4,5,6] {1}倍／庄家则立即获胜","{0} [4,5,6] x{1} / банкир побеждает сразу","{0} [4,5,6] {1}배 / 딜러면 즉시 승리",役一覧パネルの行。{0}は役名（ChinchiroRoleNameShigoro）。{1}は倍率。プレースホルダーの{0}{1}はそのまま残すこと。,FALSE
+ChinchiroRuleRoleDemeFormat,出目 同じ目2つ＋残り1つ {0}倍／残り1つが大きいほど強い,出目 同じ目2つ＋残り1つ {0}倍／残り1つが大きいほど強い,Roll two of a kind plus one x{0} / the odd die decides and higher is stronger,点数 两个相同＋另一个 {0}倍／剩下那一个越大越强,"Результат броска две одинаковые плюс одна x{0} / решает одиночная кость, и чем больше, тем сильнее",눈 같은 눈 2개＋나머지 1개 {0}배 / 나머지 1개가 클수록 강함,役一覧パネルの行。冒頭の役名は ChinchiroRoleNameDemeFormat と同じ語を使うこと。{0}は倍率。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroRuleRoleHifumiFormat,"{0} [1,2,3] 出した側の負け。{1}倍を支払う","{0} [1,2,3] 出した側の負け。{1}倍を支払う","{0} [1,2,3] whoever rolls it loses and pays x{1}","{0} [1,2,3] 掷出者判负 需赔付{1}倍","{0} [1,2,3] тот, кто выбросил, проигрывает и платит x{1}","{0} [1,2,3] 낸 쪽이 패배하여 {1}배를 지불",役一覧パネルの行。ヒフミは出した側が負ける役なので倍率は支払い額になる。{0}は役名（ChinchiroRoleNameHifumi）。{1}は倍率。プレースホルダーの{0}{1}はそのまま残すこと。,FALSE
+ChinchiroRuleRoleNoneFormat,{0} {1}回振っても役が出ない,{0} {1}回振っても役が出ない,{0} nothing after {1} rolls,{0} 掷{1}次仍无结果,{0} ничего за {1} броска,{0} {1}번 굴려도 결과 없음,役一覧パネルの行。{0}は役名（ChinchiroRoleNameNone）なので本文で役名を言い直さないこと。{1}はロール回数。プレースホルダーの{0}{1}はそのまま残すこと。,FALSE
+ChinchiroRulePayoutText,倍率は勝てば受取・負ければ支払い。動く額は 賭け金×倍率,倍率は勝てば受取・負ければ支払い。動く額は 賭け金×倍率,The multiplier works both ways: you receive or pay bet x multiplier,倍率既是收取也是支付。变动额为 下注额×倍率,Множитель работает в обе стороны: вы получаете или платите ставка x множитель,배율은 받을 때도 낼 때도 적용됩니다. 움직이는 금액은 베팅액×배율,役一覧パネルの本文。倍率が受取だけでなく支払いにも効くことの説明。ここを落とすとプレイヤーが損失額を誤解する。,FALSE
+ChinchiroRuleDrawText,出目どうしで数が同じなら引き分け。賭け金は返却,出目どうしで数が同じなら引き分け。賭け金は返却,If both rolls are the same number it is a draw and the bet is returned,双方点数相同则为平局 退还下注,Если результаты броска совпали — ничья и ставка возвращается,눈의 수가 같으면 무승부이며 베팅은 반환,役一覧パネルの本文。引き分け時のベットの扱い。役の種類ではなく出目の数が同じ場合に限る。,FALSE
+ChinchiroRuleNoHandDrawText,親子とも目なしは引き分けでも賭け金は没収,親子とも目なしは引き分けでも賭け金は没収,If neither has a hand it is a draw but the bet is forfeited,双方都无牌型时虽为平局 但下注被没收,Если ни у кого нет комбинации — ничья но ставка сгорает,둘 다 조합이 없으면 무승부라도 베팅은 몰수,役一覧パネルの本文。両者目なし時のベットの扱い。,FALSE
+ChinchiroRuleFlowHeading,進行,進行,Flow,流程,Ход раунда,진행,役一覧パネルのルール節の見出し。ラウンドの進み方。,FALSE
+ChinchiroRuleFlowTextFormat,親を1人抽選 → 親以外の{0}人が賭ける → 親が振る → 子が順に振る → 精算,親を1人抽選 → 親以外の{0}人が賭ける → 親が振る → 子が順に振る → 精算,One dealer is drawn -> the other {0} players bet -> the dealer rolls -> the players roll in order -> settlement,抽选一名庄家 → 其余{0}人下注 → 庄家掷骰 → 闲家依次掷骰 → 结算,Выбирается банкир -> остальные {0} игрока делают ставки -> бросает банкир -> игроки бросают по очереди -> расчёт,딜러를 1명 추첨 → 나머지 {0}명이 베팅 → 딜러가 굴림 → 플레이어가 차례로 굴림 → 정산,役一覧パネルのルール本文。1ラウンドの進行順。{0}は子の人数。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroLabelYou,あなた,あなた,You,你,Вы,당신,チンチロUIで自分自身を指すラベル。書式に差し込まれるので主格のままで自然に読める語にすること。同じ画面の他の文言と人称を揃えること。,FALSE
+ChinchiroLabelNpcFormat,NPC {0},NPC {0},NPC {0},NPC {0},NPC {0},NPC {0},チンチロUIでNPC参加者を指すラベル。{0}は連番。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroLabelRemotePlayer,リモートプレイヤー,リモートプレイヤー,Remote player,远程玩家,Удалённый игрок,원격 플레이어,チンチロUIで名前が取れない他プレイヤーを指すラベル。,FALSE
+ChinchiroLabelDealer,親,親,Dealer,庄家,Банкир,딜러,チンチロUIで親（胴元）を指すラベル。,FALSE
+ChinchiroHandListHeading,出目一覧,出目一覧,Rolls,点数一览,Броски,눈 목록,チンチロの出目一覧パネルの見出し。,FALSE
+ChinchiroHandListDealerSuffixFormat,{0} (親),{0} (親),{0} (Dealer),{0}（庄家）,{0} (Банкир),{0} (딜러),出目一覧で親の行に付ける表記。親の語は ChinchiroLabelDealer と表記を揃えること。{0}は参加者名。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroStatusNotRolled,未ロール,未ロール,Not rolled,未掷骰,Без броска,아직 굴리지 않음,出目一覧でまだ振っていない参加者の状態表示。主語の性別に依存しない言い方にすること。,FALSE
+ChinchiroStatusNoHandFormat,目なし ({0}/{1}),目なし ({0}/{1}),No hand ({0}/{1}),无牌型 ({0}/{1}),Без комбинации ({0}/{1}),조합 없음 ({0}/{1}),出目一覧で役が出なかった参加者の状態表示。{0}は現在の回数 {1}は最大回数。プレースホルダーの{0}{1}はそのまま残すこと。,FALSE
+ChinchiroStatusNoBet,ベットなし,ベットなし,No bet,未下注,Без ставки,베팅 없음,出目一覧でベットしなかった参加者の状態表示。,FALSE
+ChinchiroStatusDealerImmediate,親の即時決着で振らず,親の即時決着で振らず,No roll (dealer settled),庄家立即决胜 未掷骰,Без броска (банкир решил сразу),딜러 즉시 결정으로 굴리지 않음,出目一覧の子の行に出る状態表示。親が即時決着したのでこの参加者は振っていない という意味にすること。,FALSE
+ChinchiroRollTurnNameFormat,{0}の番,{0}の番,Turn: {0},轮到{0},Ход: {0},{0}의 차례,誰の手番かを示す表示。{0}には「あなた」「親」など主格の語がそのまま入るので 所有格や語形変化を要求する言い回しにしないこと。{0}は参加者名。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroRollCountFormat,ロール {0}/{1},ロール {0}/{1},Roll {0} of {1},掷骰 {0}/{1},Бросок {0} из {1},굴리기 {0}/{1},何回目のロールかを示す表示。{0}は現在の回数 {1}は最大回数。プレースホルダーの{0}{1}はそのまま残すこと。,FALSE
+ChinchiroRerollNoticeFormat,{0}は目なし,{0}は目なし,No hand: {0},{0}无牌型,Без комбинации: {0},{0} 조합 없음,振り直し通知の1行目。{0}には「あなた」「親」など主格の語がそのまま入るので 語形変化を要求する言い回しにしないこと。{0}は参加者名。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroResultNoRoll,ロールなし,ロールなし,Did not roll,未掷骰,Без броска,굴리지 않음,リザルトで自分が振らなかった場合の表示。主語の性別に依存しない言い方にすること。,FALSE
+ChinchiroResultBetForfeitedLabel,ベット没収,ベット没収,BET FORFEITED,下注没收,СТАВКА СГОРЕЛА,베팅 몰수,リザルトで両者目なしの引き分けのとき WIN/LOSE/DRAW の下に出す見出し。,FALSE
+ChinchiroDiceFaceList,一 二 三 四 五 六,一 二 三 四 五 六,1 2 3 4 5 6,一 二 三 四 五 六,1 2 3 4 5 6,1 2 3 4 5 6,サイコロの1〜6の目の表記を半角スペース区切りでちょうど6個並べたもの。個数・順番・区切りを変えると算用数字での表示に落ちる。翻訳ツールにかけないこと(Lock=TRUE)。,TRUE
+ChinchiroDiceSeparator,・,・,·,・,·,·,サイコロ3個の目を並べるときの区切り記号。空文字にはできない(空にすると日本語の区切りに戻る)。翻訳ツールにかけないこと(Lock=TRUE)。,TRUE
+ChinchiroRuleRollTextFormat,役が出れば即確定。目なしのときだけ最大{0}回まで振る。親が即勝ち・即負けなら子は振らない,役が出れば即確定。目なしのときだけ最大{0}回まで振る。親が即勝ち・即負けなら子は振らない,A hand ends the turn at once. Only with no hand do you roll again up to {0} times. If the dealer wins or loses instantly the players do not roll,出现牌型即确定。只有无牌型时才继续 最多掷{0}次。庄家立即决出胜负时闲家不掷骰,Комбинация сразу завершает ход. Только без комбинации бросок повторяется до {0} раз. При мгновенной победе или поражении банкира игроки не бросают,조합이 나오면 즉시 확정. 조합이 없을 때만 최대 {0}번까지 굴립니다. 딜러가 즉시 승패하면 플레이어는 굴리지 않습니다,役一覧パネルのルール本文。ロール回数の決まり。{0}はロール回数。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroRuleBetHeading,ベット,ベット,Betting,下注,Ставки,베팅,役一覧パネルのルール節の見出し。ベットの決まり。,FALSE
+ChinchiroRuleBetDealerText,親は賭けない。勝った子へ 賭け金×倍率 を払い、負かした子からは同じだけ受け取る,親は賭けない。勝った子へ 賭け金×倍率 を払い、負かした子からは同じだけ受け取る,The dealer does not bet but pays bet x multiplier to each player who wins and takes the same from each player who loses,庄家不下注 但要向获胜的闲家赔付 下注额×倍率 并从落败的闲家收取同额,Банкир не делает ставок но платит выигравшим игрокам ставка x множитель и столько же берёт с проигравших,딜러는 베팅하지 않지만 이긴 플레이어에게 베팅액×배율을 지불하고 진 플레이어에게서 같은 금액을 받습니다,役一覧パネルのルール本文。親は勝った子にだけ支払い 負かした子からは受け取る。全員に払うわけではない。,FALSE
+ChinchiroRuleBetCapTextFormat,上限＝「自分の所持÷{0}」と「親が払える残り÷{0}」の小さい方。負けると最大{0}倍を払うため,上限＝「自分の所持÷{0}」と「親が払える残り÷{0}」の小さい方。負けると最大{0}倍を払うため,Your cap is the smaller of your chips / {0} and the dealer's remaining funds / {0} because a loss can cost {0} times the bet,上限取「自己筹码 ÷ {0}」与「庄家剩余可赔额 ÷ {0}」中较小者 因为输时最多要付{0}倍,Предел — меньшее из «ваши фишки ÷ {0}» и «остаток банкира ÷ {0}» так как проигрыш стоит до {0} ставок,상한은 「내 칩 ÷ {0}」과 「딜러의 남은 자금 ÷ {0}」 중 작은 쪽입니다. 지면 최대 {0}배를 내기 때문입니다,役一覧パネルのルール本文。ベット上限の決まり方。{0}は最大倍率で3箇所すべてに同じ数字が入る。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroRuleBetShareText,実プレイヤーが2人以上なら 親の余力を残りの子で分け合う,実プレイヤーが2人以上なら 親の余力を残りの子で分け合う,With two or more human players the dealer's remaining funds are shared among the remaining players,有两名以上真人玩家时 庄家的剩余可赔额由其余闲家分摊,Если реальных игроков двое или больше остаток банкира делится между оставшимися,실제 플레이어가 2명 이상이면 딜러의 남은 자금을 나머지 플레이어가 나눠 씁니다,役一覧パネルのルール本文。マルチでの上限の分け合い。実プレイヤーが2人以上のときだけ起きる。,FALSE
+ChinchiroRuleBetLimitFormat,今回のあなたの上限: {0},今回のあなたの上限: {0},Your cap this round: {0},本回合你的上限：{0},Ваш предел в этом раунде: {0},이번 라운드 당신의 상한: {0},役一覧パネルに出す実際のベット上限。{0}はチップ枚数。プレースホルダーの{0}はそのまま残すこと。,FALSE
+ChinchiroRuleBetLimitDealerText,あなたは親（賭けませんが 子への支払いがあります）,あなたは親（賭けませんが 子への支払いがあります）,You are the dealer (no bet but you pay the players),你是庄家（不下注 但需要赔付闲家）,Вы банкир (без ставки но с выплатами игрокам),당신이 딜러입니다 (베팅은 없지만 플레이어에게 지불합니다),役一覧パネルの上限表示。自分が親のラウンド。,FALSE
+ChinchiroRuleBetLimitNoneText,ベット不可（親の支払い余力が不足）,ベット不可（親の支払い余力が不足）,Cannot bet (the dealer cannot cover a payout),无法下注（庄家可赔额不足）,Ставка невозможна (у банкира не хватает средств),베팅 불가 (딜러의 지불 여력 부족),役一覧パネルの上限表示。親の余力不足で上限0になったラウンド。,FALSE
+ChinchiroRuleBetLimitNoChipsText,ベット不可（あなたのチップが足りません）,ベット不可（あなたのチップが足りません）,Cannot bet (you do not have enough chips),无法下注（你的筹码不足）,Ставка невозможна (у вас не хватает фишек),베팅 불가 (칩이 부족합니다),役一覧パネルの上限表示。自分のチップ不足で上限0になったラウンド。,FALSE
+ChinchiroNoBetDealerShortNoticeLabel,親の支払い余力が不足しているため このラウンドはベットできません,親の支払い余力が不足しているため このラウンドはベットできません,The dealer cannot cover a payout so you cannot bet this round,庄家可赔额不足 本回合无法下注,У банкира не хватает средств поэтому в этом раунде ставка невозможна,딜러의 지불 여력이 부족하여 이번 라운드에는 베팅할 수 없습니다,ベット上限0（観戦）時の通知のうち 原因が親の余力不足のもの。自分のチップ不足は ChinchiroNoBetNoticeLabel を使う。,FALSE

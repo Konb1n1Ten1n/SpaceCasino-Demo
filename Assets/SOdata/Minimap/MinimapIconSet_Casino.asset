@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2ca1c396c8c2634c92796f6e7688ef8, type: 3}
+  m_Name: MinimapIconSet_Casino
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.UI.Minimap.MinimapIconSetSO
+  m_Entries:
+  - Category: 8
+    Visible: 1
+    Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+    Color: {r: 0.4862745, g: 0.9764706, b: 1, a: 1}
+    SizePx: 14
+    Priority: 95
+    MaxCount: 0
+  - Category: 3
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: b3f0dcf5880ac834983cf78ae47711f4, type: 3}
+    Color: {r: 1, g: 1, b: 1, a: 1}
+    SizePx: 18
+    Priority: 85
+    MaxCount: 0
+  - Category: 4
+    Visible: 0
+    Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+    Color: {r: 1, g: 0.8235294, b: 0.2901961, a: 1}
+    SizePx: 11
+    Priority: 80
+    MaxCount: 0
+  - Category: 5
+    Visible: 0
+    Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+    Color: {r: 0.48235294, g: 1, b: 0.627451, a: 1}
+    SizePx: 11
+    Priority: 80
+    MaxCount: 0
+  - Category: 6
+    Visible: 0
+    Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+    Color: {r: 1, g: 0.41960785, b: 0.41960785, a: 1}
+    SizePx: 11
+    Priority: 80
+    MaxCount: 0
+  - Category: 7
+    Visible: 0
+    Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+    Color: {r: 0.7529412, g: 0.54901963, b: 1, a: 1}
+    SizePx: 11
+    Priority: 80
+    MaxCount: 0
+  - Category: 2
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: ff2343846e9a8034ca32e147104ce60c, type: 3}
+    Color: {r: 1, g: 1, b: 1, a: 1}
+    SizePx: 16
+    Priority: 60
+    MaxCount: 0
+  - Category: 9
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: d4565d45d9dafa54e9b5282ba1c1e7dd, type: 3}
+    Color: {r: 1, g: 0.81960785, b: 0.4, a: 1}
+    SizePx: 28
+    Priority: 95
+    MaxCount: 1
+  - Category: 10
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: 67f1376722783e646a11f642921dd9e4, type: 3}
+    Color: {r: 0.44705883, g: 0.7176471, b: 1, a: 1}
+    SizePx: 28
+    Priority: 95
+    MaxCount: 1
+  - Category: 11
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: a2d8e8594025f1b439a18a532a988ec3, type: 3}
+    Color: {r: 1, g: 0.4392157, b: 0.47058824, a: 1}
+    SizePx: 28
+    Priority: 95
+    MaxCount: 1
+  - Category: 12
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: 36d92085c2d45c64ba0e21946cd27eba, type: 3}
+    Color: {r: 1, g: 0.56078434, b: 0.83137256, a: 1}
+    SizePx: 28
+    Priority: 95
+    MaxCount: 1
+  - Category: 13
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: a6a37011b25472349bd4302483256387, type: 3}
+    Color: {r: 0.5764706, g: 0.9098039, b: 0.52156866, a: 1}
+    SizePx: 28
+    Priority: 95
+    MaxCount: 1
+  - Category: 14
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: 020e32095329de54bbbc1a68c441acd4, type: 3}
+    Color: {r: 0.76862746, g: 0.627451, b: 1, a: 1}
+    SizePx: 28
+    Priority: 95
+    MaxCount: 1
+  - Category: 15
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: 51ada340dae10704b9d6bf7abb2d2ea1, type: 3}
+    Color: {r: 0.40392157, g: 0.8862745, b: 0.84313726, a: 1}
+    SizePx: 28
+    Priority: 95
+    MaxCount: 1
+  - Category: 16
+    Visible: 1
+    Sprite: {fileID: 21300000, guid: ab9eb78f03472604b825dc93a6a429db, type: 3}
+    Color: {r: 1, g: 0.67058825, b: 0.4509804, a: 1}
+    SizePx: 28
+    Priority: 95
+    MaxCount: 1

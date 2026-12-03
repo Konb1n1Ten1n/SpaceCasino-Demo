@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: BOD_parcel_bench
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 81
+  BuildObjPrefab: {fileID: 1939185583296052857, guid: 2a96e10d063ad264cb24df3b7b3d74d2, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 59a58598f0c60b641afc83c21652f559, type: 3}
+  BuildObjNameText: {fileID: 11400000, guid: 3674516f648275141b241e2858b7dc54, type: 2}
+  BuildObjDescriptionText: {fileID: 11400000, guid: da908694d076e38459e64ba4b77d95c3, type: 2}
+  Rarity: 1
+  Price: 400
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3

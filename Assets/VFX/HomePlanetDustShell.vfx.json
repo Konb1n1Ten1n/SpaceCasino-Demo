@@ -1,0 +1,63 @@
+{
+  "path": "Assets/VFX/HomePlanetDustShell.vfx",
+  "overwrite": true,
+
+  "parameters": [
+    { "id": "pShellRate",  "name": "ShellSpawnRate", "type": "float", "value": 60,   "position": [-1100, -160] },
+    { "id": "pShellAlpha", "name": "ShellAlpha",     "type": "float", "value": 0.30, "position": [-1100,  -80] }
+  ],
+
+  "contexts": [
+    {
+      "id": "shellSpawn", "type": "VFXBasicSpawner", "position": [-700, -160],
+      "blocks": [ { "id": "shellRate", "type": "Constant Spawn Rate" } ]
+    },
+    {
+      "id": "shellInit", "type": "Initialize Particle", "position": [-700, 40],
+      "space": "Local",
+      "settings": { "capacity": 4000, "boundsMode": "Manual" },
+      "slots": { "bounds": { "center": [0,0,0], "size": [200,200,200] } },
+      "blocks": [
+        { "id": "shellLife", "type": "Set Lifetime", "settings": { "Random": "Uniform" },
+          "slots": { "A": 9.0, "B": 16.0 } },
+        { "id": "shellPos", "type": "Set Position Shape Sphere",
+          "settings": { "shape": "Sphere", "positionMode": "ThicknessAbsolute", "spawnMode": "Random" },
+          "slots": { "arcSphere": { "$space": "Local", "sphere": { "radius": 66 } }, "Thickness": 15 } },
+        { "id": "shellSize", "type": "Set Size", "settings": { "Random": "Uniform" },
+          "slots": { "A": 5.0, "B": 13.0 } },
+        { "id": "shellAngle", "type": "Set Angle", "settings": { "Random": "Uniform", "channels": "Z" },
+          "slots": { "A": 0.0, "B": 360.0 } },
+        { "id": "shellColor", "type": "Set Color", "slots": { "_Color": [0.63, 0.46, 0.30] } },
+        { "id": "shellAlpha", "type": "Set Alpha" }
+      ]
+    },
+    {
+      "id": "shellUpdate", "type": "Update Particle", "position": [-700, 340],
+      "blocks": [
+        { "id": "shellFade", "type": "Set Alpha Over Life",
+          "settings": { "Composition": "Overwrite" },
+          "slots": { "Alpha": [[0,0],[0.25,1],[0.7,1],[1,0]] } },
+        { "id": "shellAlphaMul", "type": "Set Alpha", "settings": { "Composition": "Multiply" } }
+      ]
+    },
+    {
+      "id": "shellOut", "type": "Output Particle Unlit Quad", "position": [-700, 620],
+      "settings": { "blendMode": "Alpha", "useSoftParticle": true, "castShadows": false,
+                    "vfxSystemSortPriority": 0 },
+      "slots": { "mainTexture": "Assets/VFX/Textures/tex_SandSheet.png" },
+      "blocks": [ { "id": "shellOrient", "type": "Orient Face Camera Plane" } ]
+    }
+  ],
+
+  "links": [
+    { "from": "shellSpawn",  "to": "shellInit" },
+    { "from": "shellInit",   "to": "shellUpdate" },
+    { "from": "shellUpdate", "to": "shellOut" }
+  ],
+
+  "slotLinks": [
+    { "from": { "node": "pShellRate"  }, "to": { "node": "shellSpawn",  "block": "shellRate",     "slot": "Rate" } },
+    { "from": { "node": "pShellAlpha" }, "to": { "node": "shellInit",   "block": "shellAlpha",    "slot": "_Alpha" } },
+    { "from": { "node": "pShellAlpha" }, "to": { "node": "shellUpdate", "block": "shellAlphaMul", "slot": "_Alpha" } }
+  ]
+}

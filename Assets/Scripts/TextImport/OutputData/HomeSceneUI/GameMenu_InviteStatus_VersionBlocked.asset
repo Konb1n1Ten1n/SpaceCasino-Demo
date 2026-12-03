@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: GameMenu_InviteStatus_VersionBlocked
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: GameMenu_InviteStatus_VersionBlocked
+  translations:
+  - language: 0
+    text: "\u30B2\u30FC\u30E0\u3092\u6700\u65B0\u7248\u306B\u66F4\u65B0\u3057\u3066\u304B\u3089\u53CB\u9054\u3092\u8A98\u3063\u3066\u304F\u3060\u3055\u3044"
+  - language: 1
+    text: Update the game before inviting friends
+  - language: 2
+    text: "\u8BF7\u5C06\u6E38\u620F\u66F4\u65B0\u81F3\u6700\u65B0\u7248\u672C\u540E\u518D\u9080\u8BF7\u597D\u53CB"
+  - language: 3
+    text: "\u041E\u0431\u043D\u043E\u0432\u0438\u0442\u0435 \u0438\u0433\u0440\u0443
+      \u043F\u0435\u0440\u0435\u0434 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435\u043C
+      \u0434\u0440\u0443\u0437\u0435\u0439"
+  - language: 4
+    text: "\uAC8C\uC784\uC744 \uCD5C\uC2E0 \uBC84\uC804\uC73C\uB85C \uC5C5\uB370\uC774\uD2B8\uD55C
+      \uD6C4 \uCE5C\uAD6C\uB97C \uCD08\uB300\uD574 \uC8FC\uC138\uC694"

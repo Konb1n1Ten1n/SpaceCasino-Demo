@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: SD_StraightFmt
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: SD_StraightFmt
+  translations:
+  - language: 0
+    text: "\u30B9\u30C8\u30EC\u30FC\u30C8 ({0}\u30CF\u30A4)"
+  - language: 1
+    text: Straight ({0}High)
+  - language: 2
+    text: "\u76F4\u7EBF\uFF08{0}\u9AD8\uFF09"
+  - language: 3
+    text: "\u041F\u0440\u044F\u043C\u0430\u044F ({0} \u0432\u044B\u0441\u043E\u043A\u0430\u044F)"
+  - language: 4
+    text: "\uC2A4\uD2B8\uB808\uC774\uD2B8 ({0} \uD558\uC774)"

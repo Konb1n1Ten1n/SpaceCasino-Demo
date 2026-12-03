@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: NPC_TABLE_SEAT_RABBIT_S4_01
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: NPC_TABLE_SEAT_RABBIT_S4_01
+  translations:
+  - language: 0
+    text: "\u4ECA\u65E5\u306F\u52DD\u3064\u3088\uFF01"
+  - language: 1
+    text: "We\u2019re going to win today"
+  - language: 2
+    text: "\u4ECA\u5929\u8981\u8D62\u54E6"
+  - language: 3
+    text: "\u0421\u0435\u0433\u043E\u0434\u043D\u044F \u043C\u044B \u043F\u043E\u0431\u0435\u0434\u0438\u043C"
+  - language: 4
+    text: "\uC624\uB298\uC740 \uC774\uAE38 \uAC70\uC57C"

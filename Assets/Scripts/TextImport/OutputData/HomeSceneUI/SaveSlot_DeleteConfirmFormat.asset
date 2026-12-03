@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: SaveSlot_DeleteConfirmFormat
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: SaveSlot_DeleteConfirmFormat
+  translations:
+  - language: 0
+    text: "スロット {0} のセーブデータを削除します。元に戻せません。よろしいですか？"
+  - language: 1
+    text: "Delete the save data in slot {0}. This cannot be undone. Are you sure?"
+  - language: 2
+    text: "将删除存档位 {0} 的存档数据。此操作无法撤销。确定吗？"
+  - language: 3
+    text: "Удалить сохранение в слоте {0}. Это действие необратимо. Продолжить?"
+  - language: 4
+    text: "슬롯 {0} 의 세이브 데이터를 삭제합니다. 되돌릴 수 없습니다. 계속하시겠습니까?"

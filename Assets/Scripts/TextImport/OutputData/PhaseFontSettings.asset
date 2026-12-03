@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1b2baf33df34e31a6331aec7a60d57a, type: 3}
+  m_Name: PhaseFontSettings
+  m_EditorClassIdentifier: Assembly-CSharp::FontSettingsSO
+  fontJpEn: {fileID: 11400000, guid: 57bf3ba25ef9a9f4bad584afc58ecb3e, type: 2}
+  fontCn: {fileID: 11400000, guid: e55a5d0e48bebb44db36a6e576e9b6af, type: 2}
+  fontRu: {fileID: 11400000, guid: 47181bf3af468ab46aeff11448d6832a, type: 2}
+  fontKo: {fileID: 11400000, guid: 502242b4a5ed7a348930fe85589b4615, type: 2}

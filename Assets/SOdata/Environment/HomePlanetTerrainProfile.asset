@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acadb7e7f47bdb647bc471d2ff6da425, type: 3}
+  m_Name: HomePlanetTerrainProfile
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.PlanetEnvironment.HomePlanet.HomePlanetTerrainProfileSO
+  _baseRadius: 50
+  _elevationScale: 6
+  _useSpherifiedCube: 1
+  _erosionResolution: 256
+  _meshResolution: 64
+  _buildSnapResolution: 31
+  _baseFrequency: 1.4
+  _baseOctaves: 6
+  _baseLacunarity: 2
+  _baseGain: 0.5
+  _ridgeWeight: 0.45
+  _ridgeFrequency: 2.2
+  _ridgeOctaves: 5
+  _warpAmount: 0.35
+  _warpFrequency: 0.9
+  _heightPower: 1.35
+  _enableErosion: 1
+  _erosionRounds: 8
+  _dropletsPerRoundPerFace: 12000
+  _dropletLifetime: 30
+  _erosionBrushRadius: 3
+  _inertia: 0.05
+  _sedimentCapacityFactor: 4
+  _minSedimentCapacity: 0.01
+  _erodeSpeed: 0.3
+  _depositSpeed: 0.3
+  _evaporateSpeed: 0.01
+  _gravity: 4
+  _initialWaterVolume: 1
+  _initialSpeed: 1
+  _seamBlendRings: 3
+  _enableWaterSystem: 1
+  _depressionWeight: 0.25
+  _depressionFrequency: 1.8
+  _riverFlowThreshold: 0.03
+  _riverCarveDepth: 0.012
+  _lakeMinCellCount: 1500
+  _lakeFillRatio: 0.3
+  _lakeBedDeepen: 0.006
+  _waterSurfaceOffset: 0.02
+  _waterSurfaceResolution: 256
+  _shorelineBias: 0.05
+  _enableVegetation: 1
+  _vegetationInstanceCount: 7000
+  _vegetationMaxSlopeDegrees: 28
+  _vegetationPatchFrequency: 2.6
+  _vegetationPatchThreshold: 0.45
+  _vegetationJitterRadius: 0.5
+  _vegetationMinScale: 0.6
+  _vegetationMaxScale: 1.15
+  _enableLandmarks: 1
+  _craterCountMin: 1
+  _craterCountMax: 3
+  _craterRadiusMinDeg: 8
+  _craterRadiusMaxDeg: 16
+  _craterDepth: 0.16
+  _craterRimHeight: 0.06
+  _mesaCountMin: 1
+  _mesaCountMax: 3
+  _mesaRadiusMinDeg: 6
+  _mesaRadiusMaxDeg: 12
+  _mesaHeight: 0.18
+  _mesaEdgeSharpness: 6
+  _riftCountMin: 0
+  _riftCountMax: 2
+  _riftWidthDeg: 3
+  _riftLengthDeg: 70
+  _riftDepth: 0.14
+  _crystalSiteCountMin: 3
+  _crystalSiteCountMax: 8
+  _crystalsPerSiteMin: 4
+  _crystalsPerSiteMax: 12
+  _crystalSiteRadius: 4
+  _crystalMaxSlopeDegrees: 32
+  _crystalMinScale: 0.8
+  _crystalMaxScale: 2.2
+  _enableGrowth: 1
+  _growthThresholds: 00000000c8000000200300006009000070170000
+  _growthLakeFillRatios:
+  - 0.3
+  - 0.45
+  - 0.6
+  - 0.78
+  - 1
+  _growthVegetationMultipliers:
+  - 1
+  - 1.5
+  - 2.2
+  - 3
+  - 4
+  _growthGreenness:
+  - 0
+  - 0.15
+  - 0.35
+  - 0.6
+  - 1
+  _growthInterpolate: 1
+  _growthTransitionSeconds: 2.5
+  _growthGrassColor: {r: 0.3, g: 0.42, b: 0.2, a: 1}
+  _growthRefreshOnBuild: 1
+  _growthRefreshDebounceSeconds: 0.4
+  _growthPulseStrength: 1
+  _growthPulseSeconds: 1.8
+  _growthWaterFadeSeconds: 1.5

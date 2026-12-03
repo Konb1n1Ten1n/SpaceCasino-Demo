@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fb4c1ab4a000364c906c222a31f463a, type: 3}
+  m_Name: StoryConfig
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.Story.StoryConfigSO
+  Stage2CaptureThreshold: 5
+  Stage3CaptureThreshold: 15
+  EndingCaptureFreeSeconds: 900
+  InGameCooldownSeconds: 90
+  TitleShowDelaySeconds: 1.2
+  BaseDisplaySeconds: 2.5
+  SecondsPerCharacter: 0.07
+  MinDisplaySeconds: 3
+  MaxDisplaySeconds: 6.5
+  FadeInSeconds: 0.35
+  FadeOutSeconds: 1
+  TitleSlotScanWaitTimeoutSeconds: 5
+  TitleUiVisibleWaitTimeoutSeconds: 30
+  GrowthTelopWaitTimeoutSeconds: 20

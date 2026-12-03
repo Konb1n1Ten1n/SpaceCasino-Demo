@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: BOD_wind_vane
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 82
+  BuildObjPrefab: {fileID: 8100702836875224515, guid: d9db9d5883c60e741b84620d5ca6dbc4, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: e26b995fc23c9424497c4e6e2d20607a, type: 3}
+  BuildObjNameText: {fileID: 11400000, guid: 977ad588ac098bf4aa1f91f30f1f2e48, type: 2}
+  BuildObjDescriptionText: {fileID: 11400000, guid: 2b1e72eb9ff811b429e5fd757b8b2f57, type: 2}
+  Rarity: 2
+  Price: 600
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3

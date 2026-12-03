@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: DemoChipCap_Notice
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: DemoChipCap_Notice
+  translations:
+  - language: 0
+    text: "\u4F53\u9A13\u7248\u306E\u30C1\u30C3\u30D7\u6240\u6301\u4E0A\u9650\u306B\u9054\u3057\u307E\u3057\u305F"
+  - language: 1
+    text: You've reached the chip limit of the demo.
+  - language: 2
+    text: "\u5DF2\u8FBE\u5230\u4F53\u9A8C\u7248\u7684\u7B79\u7801\u6301\u6709\u4E0A\u9650"
+  - language: 3
+    text: "\u0414\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442 \u043B\u0438\u043C\u0438\u0442
+      \u0444\u0438\u0448\u0435\u043A \u0432 \u0434\u0435\u043C\u043E\u0432\u0435\u0440\u0441\u0438\u0438"
+  - language: 4
+    text: "\uCCB4\uD5D8\uD310\uC758 \uCE69 \uC18C\uC9C0 \uC0C1\uD55C\uC5D0 \uB3C4\uB2EC\uD588\uC2B5\uB2C8\uB2E4"

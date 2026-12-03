@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e927627221206e04dba83232f13d1949, type: 3}
+  m_Name: Bench_lods
+  m_EditorClassIdentifier: Unity.AutoLOD.Editor::Unity.AutoLOD.LODData
+  overrideDefaults: 0
+  importSettings:
+    generateOnImport: 1
+    meshSimplifier: Unity.AutoLOD.QuadricMeshSimplifier, Unity.AutoLOD.Editor, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+    batcher: 
+    maxLODGenerated: 1
+    initialLODMaxPolyCount: 500000
+  lod0:
+  - {fileID: 2614797959462601192, guid: 4621cafc00b03e1488dd4615878d13e6, type: 3}
+  - {fileID: -4371909558384415818, guid: 4621cafc00b03e1488dd4615878d13e6, type: 3}
+  lod1:
+  - {fileID: 6923451468220416661, guid: 4621cafc00b03e1488dd4615878d13e6, type: 3}
+  - {fileID: 7592205243868405914, guid: 4621cafc00b03e1488dd4615878d13e6, type: 3}
+  lod2: []
+  lod3: []
+  lod4: []
+  lod5: []
+  lod6: []
+  lod7: []

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: BuildObj_PottedPlantA_Name
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: BuildObj_PottedPlantA_Name
+  translations:
+  - language: 0
+    text: "\u9262\u690D\u3048\u30FB\u5C0F"
+  - language: 1
+    text: Potted Plant S
+  - language: 2
+    text: "\u5C0F\u76C6\u683D"
+  - language: 3
+    text: "\u0413\u043E\u0440\u0448\u0435\u0447\u043D\u043E\u0435 \u0440\u0430\u0441\u0442\u0435\u043D\u0438\u0435
+      S"
+  - language: 4
+    text: "\uD654\uBD84 \uC18C"

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: BOD_Vender
+  m_EditorClassIdentifier: Assembly-CSharp::BuildObjectData
+  DataIndex: 7
+  BuildObjPrefab: {fileID: 1927096975727775429, guid: e8411fb5f1db3b444b39676e92e10b11, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: b894c4ca4bb08484eb5258ce59627125, type: 3}
+  BuildObjNameText: {fileID: 11400000, guid: f9a026b2af2d9be40847e2c01b122b4a, type: 2}
+  BuildObjDescriptionText: {fileID: 11400000, guid: cad8823b80933dc43afce6bedb166ef0, type: 2}
+  Rarity: 1
+  Price: 500
+  PlaceArea: 2
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 0
+  MinStock: 1
+  MaxStock: 3

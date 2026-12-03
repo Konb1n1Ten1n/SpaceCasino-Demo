@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Setting_Tab_KBM_Name
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Setting_Tab_KBM_Name
+  translations:
+  - language: 0
+    text: "\u30AD\u30FC\u30DC\u30FC\u30C9\u30DE\u30A6\u30B9"
+  - language: 1
+    text: Keyboard and Mouse
+  - language: 2
+    text: "\u952E\u76D8\u9F20\u6807"
+  - language: 3
+    text: "\u041A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430 \u0438 \u043C\u044B\u0448\u044C"
+  - language: 4
+    text: "\uD0A4\uBCF4\uB4DC \uB9C8\uC6B0\uC2A4"

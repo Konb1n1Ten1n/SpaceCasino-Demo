@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Setting_EffectQuality_Name
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Setting_EffectQuality_Name
+  translations:
+  - language: 0
+    text: "\u30A8\u30D5\u30A7\u30AF\u30C8\u54C1\u8CEA"
+  - language: 1
+    text: Effect Quality
+  - language: 2
+    text: "\u7279\u6548\u8D28\u91CF"
+  - language: 3
+    text: "\u041A\u0430\u0447\u0435\u0441\u0442\u0432\u043E \u044D\u0444\u0444\u0435\u043A\u0442\u043E\u0432"
+  - language: 4
+    text: "\uD6A8\uACFC \uD488\uC9C8"

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: ShopNextRefreshTimeFormat
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: ShopNextRefreshTimeFormat
+  translations:
+  - language: 0
+    text: '現実の時刻で更新（PCの現地時刻）<br>毎日 {2}<br>次回 {0}  ／  あと {1}'
+  - language: 1
+    text: 'Real-world refresh times (PC local time)<br>Daily: {2}<br>Next: {0}  /  In {1}'
+  - language: 2
+    text: '按现实时间更新（电脑当地时间）<br>每天 {2}<br>下次 {0}  ／  剩余 {1}'
+  - language: 3
+    text: 'Обновление по реальному времени ПК<br>Ежедневно: {2}<br>Следующее: {0}  /  Через {1}'
+  - language: 4
+    text: '실제 시간에 갱신 (PC 현지 시간)<br>매일 {2}<br>다음 {0}  /  남은 시간 {1}'

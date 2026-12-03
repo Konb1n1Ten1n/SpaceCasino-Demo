@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70363aa1898b56442bde545268c7c89d, type: 3}
+  m_Name: SnagonData
+  m_EditorClassIdentifier: Assembly-CSharp::NpcDataSO
+  NpcId: npcid_snagon
+  NameJP: "\u30B9\u30CD\u30FC\u30B4\u30F3"
+  NameEN: Snagon
+  NameCN: 
+  NameRU: 
+  NameKO: 
+  NpcPrefab: {fileID: 4607538104734432680, guid: d0256a67f64fdd34097ccd6a4775f16a, type: 3}
+  MoveSpeed: 0.46153846
+  Condition: {fileID: 11400000, guid: 4754e81c28d362f4db32638347d1b8a2, type: 2}
+  DialogueCsv: {fileID: 4900000, guid: 8202a924db42ee749a705c22530bc520, type: 3}
+  AnimParamIsWalk: isWalk
+  AnimParamIsTiredWalk: isTiredWalk
+  AnimParamIsTired: isTired
+  AnimParamHappy: Happy
+  AnimParamCapture: Capture
+  MiningIcon: {fileID: 21300000, guid: e90128546c4c6aa43adc1a8af71d1208, type: 3}
+  CrimeTextData: {fileID: 11400000, guid: 6aa46c99cd37f334e88e3a5bc93d729e, type: 2}
+  MinChip: 20
+  MaxChip: 25
+  MinDurationSec: 70
+  MaxDurationSec: 120
+  MinLifespanHour: 100
+  MaxLifespanHour: 120
+  MinLifespanMin: 0
+  MaxLifespanMin: 59
+  MinLifespanSec: 0
+  MaxLifespanSec: 59
+  MiningDialogueJP: "\u2026\u2026\u304A\u306D\u304C\u3044\u2026\u2026\u3082\u3046\u30C4\u30EB\u30CF\u30B7\u3082\u3066\u306A\u3044\u3088\u2026\u2026"
+  MiningDialogueEN: 
+  MiningDialogueCN: 
+  MiningDialogueRU: 
+  MiningDialogueKO: 

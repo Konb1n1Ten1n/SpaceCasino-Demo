@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: SD_FullHouseFmt
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: SD_FullHouseFmt
+  translations:
+  - language: 0
+    text: "\u30D5\u30EB\u30CF\u30A6\u30B9 ({0}s over {1}s)"
+  - language: 1
+    text: Full House ({0}s over {1}s)
+  - language: 2
+    text: "\u6EE1\u5802\u5F69\uFF08{0}\u5F20\u724C\u6218\u80DC{1}\u5F20\u724C\uFF09"
+  - language: 3
+    text: "\u0424\u0443\u043B\u043B \u0425\u0430\u0443\u0441 ({0}s \u0431\u043E\u043B\u044C\u0448\u0435
+      {1}s)"
+  - language: 4
+    text: "\uD480\uD558\uC6B0\uC2A4 ({0}s over {1}s)"

@@ -1,0 +1,64 @@
+{
+  "version": "v035",
+  "acceptedArtifactCommit": "64f8c0f29611a5351ae727cb53bf1cafc9981f53",
+  "acceptance": "Minor1件を残してUnity導入を受入。外観全体は未合格。",
+  "inputs": [
+    {
+      "path": "Assets/Models/RabbitHomeworld/RH22_Terrain_v035.fbx",
+      "bytes": 6810300,
+      "sha256": "cfc606be2e37b905c7062ed826a33ea1592a4f32912493162d1aa14d337a2a3e",
+      "guid": "97c9e0c7af40763ff15f7f11affc653f"
+    },
+    {
+      "path": "Assets/Models/RabbitHomeworld/RH22_Anchors_v035.csv",
+      "bytes": 4616,
+      "sha256": "b9fb4a3f66605cd8bef2bda64c8af073d3542a3e4a788b72bedafcd6bebbd41b",
+      "sourceBytes": 4638,
+      "sourceSha256": "214b2f66aef155c3a07d7d624ff8ef4b77a9a0ed3d7638c6712983b4d5f400c3",
+      "conversion": "Unity用CSVをUTF-8 BOMなし・LF改行へ統一。元の数値・列と外部原本は維持。",
+      "guid": "b0a53a78dfcb860be40e68174cac7713"
+    },
+    {
+      "path": "Assets/Models/RabbitHomeworld/RH22_BaseColor.png",
+      "bytes": 1935020,
+      "sha256": "dd2b8272f91d303ff6a87c3cb0e7a952648e3512aaa77973608e0fbe0435afce",
+      "guid": "e161871318e214c00e61d0c015b53b76"
+    },
+    {
+      "path": "Assets/Models/RabbitHomeworld/RH22_BaseColor_Source.png",
+      "bytes": 1548964,
+      "sha256": "ba6df3974dbaa77b1c6e4728b9cee5a477b02c78c204f4b102a13c8dea73bf0c",
+      "guid": "89e46f1d0a512cce354d27383fffa927"
+    },
+    {
+      "path": "Assets/Models/RabbitHomeworld/RH22_Height16.png",
+      "bytes": 3133309,
+      "sha256": "5c05044e8f8770ab40f1a8303d12b41bca05a880d1cbfae2abced38971d278df",
+      "guid": "1a2a3f1a9afb704821394c967ce90410"
+    },
+    {
+      "path": "Assets/Models/RabbitHomeworld/RH22_MetallicAO_Smoothness.png",
+      "bytes": 1806662,
+      "sha256": "a113e6fb7fbccc28a99b720ff13a9e24235550986e74e40e3988897be16b2c2b",
+      "guid": "49e0669f18ce095d783b21e1d8669d06"
+    },
+    {
+      "path": "Assets/Models/RabbitHomeworld/RH22_Normal_OpenGL.png",
+      "bytes": 1692665,
+      "sha256": "e0eea8cb9b64102bf25bd7ce3c3ca7a7a345f63ecad5cf01566271a3843ae247",
+      "guid": "3b229b995d0fa40ea30aa998ecf60f60"
+    },
+    {
+      "path": "Assets/Models/RabbitHomeworld/RH22_PathMask.png",
+      "bytes": 26426,
+      "sha256": "d52faf84de561c535e76e6d60626ad8fe61bb8297f9aecab17816e498411b260",
+      "guid": "7c8707386c57f9249b759931b011031c"
+    },
+    {
+      "path": "Assets/Models/RabbitHomeworld/RH22_Regions_RGBA.png",
+      "bytes": 216980,
+      "sha256": "44e44b14dcb8ead81bbec91bc8b1f865d42d1fb0f48586139e99600501352f30",
+      "guid": "fabf7f9688c75e33228279b40d959a4f"
+    }
+  ]
+}

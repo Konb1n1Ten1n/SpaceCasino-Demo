@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: ChinchiroRoleListLabel
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: ChinchiroRoleListLabel
+  translations:
+  - language: 0
+    text: "\u5F79\u4E00\u89A7"
+  - language: 1
+    text: List of Hands
+  - language: 2
+    text: "\u724C\u578B\u5217\u8868"
+  - language: 3
+    text: "\u0421\u043F\u0438\u0441\u043E\u043A \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u0439"
+  - language: 4
+    text: "\uD328 \uC870\uD569 \uBAA9\uB85D"

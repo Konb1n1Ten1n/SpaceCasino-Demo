@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5425942173392489282
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5724923347017177946}
+  - component: {fileID: 7791459670987276631}
+  m_Layer: 0
+  m_Name: pfb_SaveManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5724923347017177946
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5425942173392489282}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7791459670987276631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5425942173392489282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8a90505c4e83dc4bb5460f8dcb6717e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveManager
+  _characterData: {fileID: 11400000, guid: 0eafd9fe38843e14fa6f164e19042974, type: 2}
+  _miningSite: {fileID: 11400000, guid: 174581412222bc34a957bbd339a790d4, type: 2}
+  _buildInventory: {fileID: 11400000, guid: fffc383ac30610641a64019de1aa147f, type: 2}
+  _buildObjectDataBase: {fileID: 11400000, guid: b0ab58992d9fda046bd23dba328206b5, type: 2}
+  _closedBetaConfig: {fileID: 11400000, guid: 67413bb8176090b4aaea051a76dc0e59, type: 2}
+  _greenPointConfig: {fileID: 11400000, guid: 8b6c0a3d41cc76f4488f2904128f88cb, type: 2}
+  _planetCtrl: {fileID: 0}

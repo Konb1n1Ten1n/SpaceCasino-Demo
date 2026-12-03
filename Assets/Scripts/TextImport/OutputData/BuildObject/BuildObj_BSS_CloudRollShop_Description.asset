@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: BuildObj_BSS_CloudRollShop_Description
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: BuildObj_BSS_CloudRollShop_Description
+  translations:
+  - language: 0
+    text: "\u3075\u308F\u308A\u3068\u3057\u305F\u96F2\u306E\u5C4B\u6839\u3068\u3001\u4E09\u672C\u306E\u96F2\u5DFB\u304D\u304C\u76EE\u5370\u3002"
+  - language: 1
+    text: A fluffy cloud roof and three cloud rolls mark this shop.
+  - language: 2
+    text: "\u84EC\u677E\u7684\u4E91\u5C4B\u9876\u548C\u4E09\u5377\u4E91\u6735\u662F\u8FD9\u5BB6\u5E97\u7684\u6807\u5FD7\u3002"
+  - language: 3
+    text: "\u041B\u0430\u0432\u043A\u0443 \u0443\u0437\u043D\u0430\u044E\u0442 \u043F\u043E
+      \u043F\u0443\u0448\u0438\u0441\u0442\u043E\u0439 \u043E\u0431\u043B\u0430\u0447\u043D\u043E\u0439
+      \u043A\u0440\u044B\u0448\u0435 \u0438 \u0442\u0440\u0451\u043C \u0440\u0443\u043B\u043E\u043D\u0430\u043C
+      \u043E\u0431\u043B\u0430\u043A\u043E\u0432."
+  - language: 4
+    text: "\uD3ED\uC2E0\uD55C \uAD6C\uB984 \uC9C0\uBD95\uACFC \uAD6C\uB984 \uB450\uB8E8\uB9C8\uB9AC
+      \uC138 \uAC1C\uAC00 \uB208\uC5D0 \uB744\uB294 \uAC00\uAC8C."

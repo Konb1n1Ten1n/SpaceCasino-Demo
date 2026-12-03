@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Rabbit_shop
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Rabbit_shop
+  translations:
+  - language: 0
+    text: "\u5546\u54C1\u3092\u898B\u308B"
+  - language: 1
+    text: Browse goods
+  - language: 2
+    text: "\u67E5\u770B\u5546\u54C1"
+  - language: 3
+    text: "\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0442\u043E\u0432\u0430\u0440\u044B"
+  - language: 4
+    text: "\uC0C1\uD488 \uBCF4\uAE30"

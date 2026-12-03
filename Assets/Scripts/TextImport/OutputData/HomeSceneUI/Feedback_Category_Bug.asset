@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Feedback_Category_Bug
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Feedback_Category_Bug
+  translations:
+  - language: 0
+    text: "\u30D0\u30B0\u5831\u544A"
+  - language: 1
+    text: Bug Report
+  - language: 2
+    text: "\u9519\u8BEF\u62A5\u544A"
+  - language: 3
+    text: "\u0421\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u0435 \u043E\u0431 \u043E\u0448\u0438\u0431\u043A\u0435"
+  - language: 4
+    text: "\uBC84\uADF8 \uC2E0\uACE0"

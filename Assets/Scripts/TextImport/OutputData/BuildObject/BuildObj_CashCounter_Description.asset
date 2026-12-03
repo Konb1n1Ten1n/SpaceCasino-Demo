@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: BuildObj_CashCounter_Description
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: BuildObj_CashCounter_Description
+  translations:
+  - language: 0
+    text: "\u73FE\u91D1\u5F15\u304D\u51FA\u3057\u4ED8\u304D\u306E\u30EC\u30B8\u3068\u6C7A\u6E08\u7AEF\u672B\u3092\u8F09\u305B\u305F\u53F0\u3002\u58F2\u308A\u8CB7\u3044\u306F\u3053\u3053\u3067\u5B8C\u7D50\u3059\u308B\u3002"
+  - language: 1
+    text: A counter with a cash-drawer register and a payment terminal. Every sale
+      ends here.
+  - language: 2
+    text: "\u6446\u7740\u5E26\u73B0\u91D1\u62BD\u5C49\u7684\u6536\u94F6\u673A\u4E0E\u652F\u4ED8\u7EC8\u7AEF\u7684\u67DC\u53F0\uFF0C\u4E70\u5356\u90FD\u5728\u8FD9\u91CC\u4E86\u7ED3\u3002"
+  - language: 3
+    text: "\u0421\u0442\u043E\u0439\u043A\u0430 \u0441 \u043A\u0430\u0441\u0441\u043E\u0439
+      \u0438 \u0442\u0435\u0440\u043C\u0438\u043D\u0430\u043B\u043E\u043C \u043E\u043F\u043B\u0430\u0442\u044B
+      \u2014 \u0437\u0434\u0435\u0441\u044C \u0437\u0430\u0432\u0435\u0440\u0448\u0430\u0435\u0442\u0441\u044F
+      \u043B\u044E\u0431\u0430\u044F \u0441\u0434\u0435\u043B\u043A\u0430."
+  - language: 4
+    text: "\uD604\uAE08 \uC11C\uB78D\uC774 \uB2EC\uB9B0 \uAE08\uC804\uB4F1\uB85D\uAE30\uC640
+      \uACB0\uC81C \uB2E8\uB9D0\uC744 \uC62C\uB9B0 \uCE74\uC6B4\uD130. \uBAA8\uB4E0
+      \uAC70\uB798\uB294 \uC5EC\uAE30\uC11C \uB05D\uB09C\uB2E4."

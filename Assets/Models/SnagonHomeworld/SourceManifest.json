@@ -1,0 +1,1143 @@
+{
+  "schema": 1,
+  "artCommit": "a8ea745605f998bcff0b05b7c57f9391031daa52",
+  "sourceManifestSha256": "fc624b6015bf99a34298d37695190159191ace7480c8383e03f32206fa96333e",
+  "normalConvention": "OpenGL +Y",
+  "heightMetersPerSample": 0.02,
+  "models": [
+    {
+      "sha256": "d025e2e6852ca55ca42ef1908f9ce59e1e67ab96ea963edeee66734f031ed180",
+      "id": "SN-01",
+      "guid": "3ac394da00ae41e785e7a46e82e08de1",
+      "file": "Exports/v028/SN-01.fbx",
+      "materials": [
+        "SN041_SN01_PlanetStone",
+        "SN041_SN01_WornStoneTrack"
+      ],
+      "colliderTriangles": 25664,
+      "dimensions": [
+        85.451686859130859,
+        88.145961761474609,
+        84.699893951416016
+      ],
+      "triangles": [
+        25664,
+        17664,
+        13664
+      ],
+      "name": "惑星地表",
+      "baselineSha256": "5fdce17e24edc1f229064b6e2f4a5509cc526099a76653c14fe2c0a8689a42c5",
+      "version": "v049-natural-smoothing",
+      "appearanceRepairReceipt": "Assets/Models/SnagonHomeworld/V042RoadRepairReceipt.json",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json",
+      "previousUnitySourceSha256": "58ad5a88af207937f0fc8f4921b75ea9f3b28de360f13a805a9726dbf10be061"
+    },
+    {
+      "sha256": "304e6252a8a963a817d21c801f8cbd7a9b7a98de48e1b42942adb35f4c1a1574",
+      "id": "SN-02",
+      "guid": "e4001532118e48b69aa4ae2538edadcd",
+      "file": "Exports/v028/SN-02.fbx",
+      "materials": [
+        "SN041_SN02_LayeredStone",
+        "SN_Atlas_Buildings"
+      ],
+      "colliderTriangles": 3392,
+      "dimensions": [
+        6.1980769634246826,
+        5.1583106517791748,
+        5.0693330764770508
+      ],
+      "triangles": [
+        9752,
+        4384,
+        2038
+      ],
+      "name": "暖石工房",
+      "previousUnitySourceSha256": "8aaf87df3d000549f047e46617795867cc17bed23bf87118f41b021148f1dc5f",
+      "previousRepairSourceSha256": "cf26186daae9eb48719c4b1f498bd56f5567ccfee23f472e204e69dae72c4d3a",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json",
+      "previousRepairReceipt": "Assets/Models/SnagonHomeworld/V046ShopClearanceReceipt.json"
+    },
+    {
+      "sha256": "d3e7d44e31190e06ca7bf4d3b3829106205f518aeaffbc910517177b49f336a7",
+      "id": "SN-03",
+      "guid": "ddb8ebebdd0f4b348a65298ed4edd2e4",
+      "file": "Exports/v028/SN-03.fbx",
+      "materials": [
+        "SN041_SN03_DryRushBundles",
+        "SN041_SN03_LayeredStone",
+        "SN_Atlas_Buildings"
+      ],
+      "colliderTriangles": 4388,
+      "dimensions": [
+        5.8038654327392578,
+        4.9532992839813232,
+        4.8352494239807129
+      ],
+      "triangles": [
+        11972,
+        5406,
+        2832
+      ],
+      "name": "鱗の手入れ店",
+      "previousUnitySourceSha256": "fcfe83b340701f47dc553ff409ae456464ca0d4d64a10c0e5102ada53aa8ade1",
+      "previousRepairSourceSha256": "276f577b29f68722f421805c7ce6d1007e4a6e9aa5b31ce089b87644fdc291fe",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json",
+      "previousRepairReceipt": "Assets/Models/SnagonHomeworld/V046ShopClearanceReceipt.json"
+    },
+    {
+      "sha256": "f56cfcd16fe73f8708ff4d7a5a7c66140b8c2de710391699bc67a6ad03c2b216",
+      "id": "SN-04",
+      "guid": "951399608a164c20a1bfcd41bac42da9",
+      "file": "Exports/v028/SN-04.fbx",
+      "materials": [
+        "SN041_SN04_LayeredStone",
+        "SN_Atlas_Buildings"
+      ],
+      "colliderTriangles": 3208,
+      "dimensions": [
+        6.0428426265716553,
+        5.1561720371246338,
+        5.7987118661403656
+      ],
+      "triangles": [
+        8132,
+        4100,
+        2228
+      ],
+      "name": "風読み道具店",
+      "previousUnitySourceSha256": "f8ca11a0dbf584823bbc1d8793b6b50894ba8f53ade7539c011f9dc329582ae4",
+      "previousRepairSourceSha256": "55f44e909c66993b21cf4d23744689e7af519c7b22cedc40c28c0e8e03f7c701",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json",
+      "previousRepairReceipt": "Assets/Models/SnagonHomeworld/V046ShopClearanceReceipt.json"
+    },
+    {
+      "sha256": "5544762e8a2a4a1c373571389f26b1039d015b22ba542cc2660423d137ee43d8",
+      "id": "SN-05",
+      "guid": "2ac72b4fe7b44b8c9dd5a0b32f22c212",
+      "file": "Exports/v028/SN-05.fbx",
+      "materials": [
+        "SN041_SN05_DryRushBundles",
+        "SN041_SN05_LayeredStone",
+        "SN_Atlas_Buildings"
+      ],
+      "colliderTriangles": 5008,
+      "dimensions": [
+        4.79047703742981,
+        4.2230658531188965,
+        4.1346335411071777
+      ],
+      "triangles": [
+        14738,
+        6792,
+        3852
+      ],
+      "name": "岩陰の共通住宅",
+      "baselineSha256": "5b0bc1741915ad340081239001d7ac20cfaca3ee2f51e3a96e2a996ef16471d5",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json",
+      "previousUnitySourceSha256": "b096fd09deac4ceac6dd03f6cfaedbb95b4dd96db158747ae9e4fada6fdd4f4f"
+    },
+    {
+      "sha256": "e3383b4e30faa3a4d096936a15c7004ac1b8c740ed6953b5902d821a4442a4d0",
+      "id": "SN-06",
+      "guid": "3a663614ea91452c8cc0de3d3b78b95d",
+      "file": "Exports/v028/SN-06.fbx",
+      "materials": [
+        "SN041_SN06_DryRushBundles",
+        "SN041_SN06_LayeredStone",
+        "SN_Atlas_Buildings"
+      ],
+      "colliderTriangles": 14186,
+      "dimensions": [
+        9.2783541679382324,
+        7.89267373085022,
+        4.0895576477050781
+      ],
+      "triangles": [
+        43716,
+        20096,
+        12452
+      ],
+      "name": "暖石を囲む語り場",
+      "baselineSha256": "34022f86422e86435cd214acdc1b56fd38a8efb216141b8a7e496e0e9652dc1b",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json",
+      "previousUnitySourceSha256": "47784439d15d64b06672ef6425c8a296fac792322d72bac540e94c4bcb13bd9c"
+    },
+    {
+      "sha256": "cd7dbd7832506d9f4582d211accfe4c0e686fa1c61fbc5539a503a5836117ba5",
+      "id": "SN-07",
+      "guid": "3f75fda8bf164f2a9330e07d2997c4b1",
+      "file": "Exports/v028/SN-07.fbx",
+      "materials": [
+        "SN_Atlas_WarmGoods"
+      ],
+      "colliderTriangles": 1294,
+      "dimensions": [
+        2.3999998569488525,
+        1.3999999761581421,
+        0.60000002384185791
+      ],
+      "triangles": [
+        4064,
+        1946,
+        892
+      ],
+      "name": "暖石寝床",
+      "previousUnitySourceSha256": "85217c742677e40fea5cbd0095c2f11b3e6f823cdc87f74eabb210905f53c234",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "ce20679ee75ba0bc6be7fbdfb8724d9fe678fe5ac7fd6c84aa70d2ea9a617f48",
+      "id": "SN-08",
+      "guid": "c0c278cbd3e94f6fa4121932457259d7",
+      "file": "Exports/v028/SN-08.fbx",
+      "materials": [
+        "SN_Atlas_WarmGoods"
+      ],
+      "colliderTriangles": 808,
+      "dimensions": [
+        0.788051962852478,
+        0.800000011920929,
+        0.64999997615814209
+      ],
+      "triangles": [
+        2628,
+        1668,
+        1186
+      ],
+      "name": "保温石鉢",
+      "previousUnitySourceSha256": "29133190bb658632cc0a39b0c1f1b6b9be654f1d5749fb9eec9a1face5a6388d",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "30a4ea7fc3dd7b67661cabeace8e02920348aed64b9570cc48e23d21677483fd",
+      "id": "SN-09",
+      "guid": "037df6f90057452cb6879d2462119d8c",
+      "file": "Exports/v028/SN-09.fbx",
+      "materials": [
+        "SN_Atlas_WarmGoods",
+        "WarmGoods_basket_0"
+      ],
+      "colliderTriangles": 770,
+      "dimensions": [
+        0.89999997615814209,
+        0.60000002384185791,
+        0.699999988079071
+      ],
+      "triangles": [
+        2528,
+        1368,
+        780
+      ],
+      "name": "暖石運び籠",
+      "previousUnitySourceSha256": "04dd48db392ccc256238f8f81d903d35014e6a285b940a8c56f2e9911efb9b34",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "c34f0a00d408b480330a11a77980010b1c961d260f583825c385d268e02354b9",
+      "id": "SN-10",
+      "guid": "7f48b0ead1664e6c9390481f3300c0a4",
+      "file": "Exports/v028/SN-10.fbx",
+      "materials": [
+        "SN_Atlas_Grooming"
+      ],
+      "colliderTriangles": 342,
+      "dimensions": [
+        1.3999999761581421,
+        0.800000011920929,
+        0.89999997615814209
+      ],
+      "triangles": [
+        1016,
+        644,
+        456
+      ],
+      "name": "鱗磨き台",
+      "previousUnitySourceSha256": "068bc6ed7bf968b449f1e413b8c53af6ef802b49ff2017d0692aee508c3f8d90",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "723d5de3e8f646c53cf9aed40d6a44bb136c1aae988f6db9d6b01f2e65d747fc",
+      "id": "SN-11",
+      "guid": "19da89ad1cdf4f739da1246530d61e8a",
+      "file": "Exports/v028/SN-11.fbx",
+      "materials": [
+        "Grooming_box_0",
+        "SN_Atlas_Grooming"
+      ],
+      "colliderTriangles": 428,
+      "dimensions": [
+        0.85000002384185791,
+        0.520577996969223,
+        0.550000011920929
+      ],
+      "triangles": [
+        1168,
+        624,
+        342
+      ],
+      "name": "手入れ道具箱",
+      "previousUnitySourceSha256": "02ba4dc54dd7806bdebcecf75d87275e38dc6001f984ee73099810e96a30db7e",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "93cfc6b3983d7fe45ac4462c254be06e377152965dd00a4072e420a57447c00e",
+      "id": "SN-12",
+      "guid": "fb907b6984eb4ef584d24ea7a66dc35f",
+      "file": "Exports/v028/SN-12.fbx",
+      "materials": [
+        "SN_Atlas_Grooming"
+      ],
+      "colliderTriangles": 1166,
+      "dimensions": [
+        1.3999999761581421,
+        1.2000000476837158,
+        1.1000000238418579
+      ],
+      "triangles": [
+        3664,
+        1756,
+        808
+      ],
+      "name": "日なた休み椅子",
+      "previousUnitySourceSha256": "bc7ccb6fb85234fc668e2776c5ee9f418852934817af9b1662c0928cf0f72ecd",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "5040182ca9bbbd842b9e1de95efa90cae136a68f59b31c7819afdb3e4f8e49f1",
+      "id": "SN-13",
+      "guid": "63b8572b7c53496582ef4e738c4ad262",
+      "file": "Exports/v028/SN-13.fbx",
+      "materials": [
+        "SN_Atlas_Wind"
+      ],
+      "colliderTriangles": 350,
+      "dimensions": [
+        0.84999996423721313,
+        0.550000011920929,
+        2.4000000953674316
+      ],
+      "triangles": [
+        596,
+        292,
+        140
+      ],
+      "name": "風読み羽根",
+      "previousUnitySourceSha256": "07c1ec78421e587b4363435b8c57998da2f44d3404bd18799c1c34d9a961095d",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "b714eb7fa4009154c13abcd340be96115e08925da331a383d24934dd90adf0cd",
+      "id": "SN-14",
+      "guid": "8499a834094b4d1ea1406adc1cd52608",
+      "file": "Exports/v028/SN-14.fbx",
+      "materials": [
+        "SN_Atlas_Wind"
+      ],
+      "colliderTriangles": 298,
+      "dimensions": [
+        1.1999999284744263,
+        0.550000011920929,
+        1.7999999523162842
+      ],
+      "triangles": [
+        1008,
+        738,
+        598
+      ],
+      "name": "風鳴り管",
+      "previousUnitySourceSha256": "e94e1440ef0018dac9ea41f0af09a6e16e048c722f196514672ff75be86a2b6c",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "5f0f592200af7c7657722bbccd5b077ef82427bda571e01dfbeba32165b0e403",
+      "id": "SN-15",
+      "guid": "1b53f93927c742b1b8672f9f29c1c4a0",
+      "file": "Exports/v028/SN-15.fbx",
+      "materials": [
+        "SN_Atlas_Wind",
+        "SN_Atlas_Wind_waystone_v024_0"
+      ],
+      "colliderTriangles": 1628,
+      "dimensions": [
+        1.3000000715255737,
+        0.89999997615814209,
+        1.5
+      ],
+      "triangles": [
+        3932,
+        2162,
+        1102
+      ],
+      "name": "道案内の鳴石",
+      "previousUnitySourceSha256": "646a6967bce905e1e095b76f9c88e319e9f4a04fe2d4443bb41cb81018345336",
+      "version": "v056-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V056NaturalSmoothingReceipt.json",
+      "surfaceMaterialRepair": [
+        {
+          "part": "SN-15_SoundingRock_LOD0",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN15_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN15_WornStone.mat",
+          "materialSha256": "663b5b6dfba8dfe07130fe54dba4fe84a197b73e8acfa8ddeb7f94f8b2ab7d54"
+        },
+        {
+          "part": "SN-15_SoundingRock_LOD1",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN15_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN15_WornStone.mat",
+          "materialSha256": "663b5b6dfba8dfe07130fe54dba4fe84a197b73e8acfa8ddeb7f94f8b2ab7d54"
+        },
+        {
+          "part": "SN-15_SoundingRock_LOD2",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN15_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN15_WornStone.mat",
+          "materialSha256": "663b5b6dfba8dfe07130fe54dba4fe84a197b73e8acfa8ddeb7f94f8b2ab7d54"
+        }
+      ]
+    },
+    {
+      "sha256": "c20ac4fe087e35e2ddde437474c8a2fe8c5bb45fb938ab3dd32776cb86bdf2de",
+      "id": "SN-16",
+      "guid": "16e6b113699f4a18812bf0484845e145",
+      "file": "Exports/v028/SN-16.fbx",
+      "materials": [
+        "Landscape_held_0"
+      ],
+      "colliderTriangles": 3600,
+      "dimensions": [
+        7.0,
+        3.79999971,
+        4.58512545
+      ],
+      "triangles": [
+        12000,
+        6000,
+        3000
+      ],
+      "name": "風鳴り岩門",
+      "previousUnitySourceSha256": "e750955d5b4cbeacccb3e362aa010eb78ee1f41a13414d51607224cc477b780a",
+      "version": "v056-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V056NaturalSmoothingReceipt.json",
+      "surfaceMaterialRepair": [
+        {
+          "part": "SN-16_WindArch_LOD0",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN16_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN16_WornStone.mat",
+          "materialSha256": "103022f60fa59617923a40f4b2bdecc9240c74c51033ca16217729d4d164bfdf"
+        },
+        {
+          "part": "SN-16_WindArch_LOD1",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN16_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN16_WornStone.mat",
+          "materialSha256": "103022f60fa59617923a40f4b2bdecc9240c74c51033ca16217729d4d164bfdf"
+        },
+        {
+          "part": "SN-16_WindArch_LOD2",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN16_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN16_WornStone.mat",
+          "materialSha256": "103022f60fa59617923a40f4b2bdecc9240c74c51033ca16217729d4d164bfdf"
+        }
+      ]
+    },
+    {
+      "sha256": "72fe8cf4e0ebd0e1f3cee31cadfca1552ffcdc44acb76ad4ec1a331f4f1b81bc",
+      "id": "SN-17",
+      "version": "v056-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V056NaturalSmoothingReceipt.json",
+      "baselineSha256": "34202215cd48b8a2ac80c50bb8329f178163aa9939764838ad857713e9b085c7",
+      "guid": "78dd4428365d4603b01ce8ca040390c9",
+      "file": "Exports/v028/SN-17.fbx",
+      "materials": [
+        "SN_Atlas_Landscape_held_v024_0"
+      ],
+      "colliderTriangles": 2304,
+      "dimensions": [
+        4.72892666,
+        3.14635515,
+        1.21737492
+      ],
+      "triangles": [
+        5760,
+        3168,
+        1612
+      ],
+      "name": "霜の岩棚",
+      "previousUnitySourceSha256": "59a103bbf5cb0ca3c4c6a537a72265ffa20ddb5e47d8de60cd2df93f28f1cae0",
+      "surfaceMaterialRepair": [
+        {
+          "part": "SN-17_BottomLayer_LOD0",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "materialSha256": "5acf8873b657275263c898fef81928eafaae0007c0c5bd0f3125e7e88d8be93c"
+        },
+        {
+          "part": "SN-17_BottomLayer_LOD1",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "materialSha256": "5acf8873b657275263c898fef81928eafaae0007c0c5bd0f3125e7e88d8be93c"
+        },
+        {
+          "part": "SN-17_BottomLayer_LOD2",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "materialSha256": "5acf8873b657275263c898fef81928eafaae0007c0c5bd0f3125e7e88d8be93c"
+        },
+        {
+          "part": "SN-17_UpperLayer_LOD0",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "materialSha256": "5acf8873b657275263c898fef81928eafaae0007c0c5bd0f3125e7e88d8be93c"
+        },
+        {
+          "part": "SN-17_UpperLayer_LOD1",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "materialSha256": "5acf8873b657275263c898fef81928eafaae0007c0c5bd0f3125e7e88d8be93c"
+        },
+        {
+          "part": "SN-17_UpperLayer_LOD2",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "materialSha256": "5acf8873b657275263c898fef81928eafaae0007c0c5bd0f3125e7e88d8be93c"
+        }
+      ]
+    },
+    {
+      "sha256": "cb97b0ac6db8beb9eea46b5de048399fa67b02c6287fb06d26d9601dd681bc11",
+      "id": "SN-18",
+      "guid": "1e3009e6284b48d2a3954bb05493dba1",
+      "file": "Exports/v028/SN-18.fbx",
+      "materials": [
+        "SN_Atlas_Landscape",
+        "SN_Atlas_Landscape_held_v024_0"
+      ],
+      "colliderTriangles": 1608,
+      "dimensions": [
+        2.74468946,
+        2.18585587,
+        1.69999993
+      ],
+      "triangles": [
+        4320,
+        2274,
+        1118
+      ],
+      "name": "暖石露頭",
+      "previousUnitySourceSha256": "f0ca0bf71c7173d93da89f3790c53bd5a4853362c8845afe6035d836e2b86cb9",
+      "version": "v057-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V057NaturalSmoothingReceipt.json",
+      "surfaceMaterialRepair": [
+        {
+          "part": "SN-18_RockMound_LOD0",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "materialSha256": "5acf8873b657275263c898fef81928eafaae0007c0c5bd0f3125e7e88d8be93c"
+        },
+        {
+          "part": "SN-18_RockMound_LOD1",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "materialSha256": "5acf8873b657275263c898fef81928eafaae0007c0c5bd0f3125e7e88d8be93c"
+        },
+        {
+          "part": "SN-18_RockMound_LOD2",
+          "before": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "after": "Assets/Materials/SnagonHomeworld/SN054_SN17_WornStone.mat",
+          "materialSha256": "5acf8873b657275263c898fef81928eafaae0007c0c5bd0f3125e7e88d8be93c"
+        }
+      ]
+    },
+    {
+      "sha256": "3ee1e212d85c0b8f1f63191df34958d2bbcf08bc828c0aa298e9fcd9fedcd44c",
+      "id": "SN-19",
+      "guid": "f718dd578f114b88b18bcdb2ea4d5775",
+      "file": "Exports/v028/SN-19.fbx",
+      "materials": [
+        "SN_Atlas_Landscape",
+        "SN_Atlas_Landscape_held_v024_0"
+      ],
+      "colliderTriangles": 614,
+      "dimensions": [
+        3.5999999046325684,
+        2.2000000476837158,
+        3.5999999046325684
+      ],
+      "triangles": [
+        1450,
+        852,
+        554
+      ],
+      "name": "低い霜木",
+      "previousUnitySourceSha256": "27bdc9ea79c1ca5dd566e6d386628787c9737597747bbeac4641f178c40c07b8",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "7f8ab05e682f84baf2319844a9d193841425303d4e17971c8a7e8216afeada9f",
+      "id": "SN-20",
+      "guid": "a16654e19be945b8950c6e260749ab2d",
+      "file": "Exports/v028/SN-20.fbx",
+      "materials": [
+        "SN_Atlas_Landscape"
+      ],
+      "colliderTriangles": 608,
+      "dimensions": [
+        0.89999997615814209,
+        0.699999988079071,
+        0.25
+      ],
+      "triangles": [
+        1920,
+        920,
+        416
+      ],
+      "name": "隙間の苔株",
+      "previousUnitySourceSha256": "1f058d7c1611d8d90e713b501ae567e896049ae95455d80b89647a57c22b0cbc",
+      "version": "v049-natural-smoothing",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "604dee03f5f08702575a15087b9cce07b1a8c51459057bc39c8105f58679676e",
+      "id": "SN-21",
+      "guid": "45730e957dd941918c3de532a2df0306",
+      "file": "Exports/v028/SN-21.fbx",
+      "materials": [
+        "SN_Atlas_Landscape"
+      ],
+      "colliderTriangles": 20,
+      "dimensions": [
+        1.2000000476837158,
+        0.800000011920929,
+        0.60000002384185791
+      ],
+      "triangles": [
+        356,
+        188,
+        104
+      ],
+      "name": "風乾草",
+      "version": "v049-natural-smoothing",
+      "appearanceRepairReceipt": "Assets/Models/SnagonHomeworld/V043GrassRepairReceipt.json",
+      "previousUnitySourceSha256": "96c9cb7de3bc33241f921353709fcde111825d3988deab25090a84a7ecd92ce9",
+      "repairReceipt": "Assets/Models/SnagonHomeworld/V049NaturalSmoothingReceipt.json"
+    },
+    {
+      "sha256": "0f072343d8e0835d0a40c28800bfd0994b64c4dd74337326c52346848d6cab4a",
+      "id": "SN-22",
+      "guid": "0bbee886440242bd963547b3353706b3",
+      "file": "Exports/v028/SN-22.fbx",
+      "materials": [
+        "SN_Atlas_Landscape"
+      ],
+      "colliderTriangles": 56,
+      "dimensions": [
+        3.5999999046325684,
+        3.5999999046325684,
+        0.079999998211860657
+      ],
+      "triangles": [
+        188,
+        94,
+        46
+      ],
+      "name": "霜と砂紋の地面パッチ"
+    }
+  ],
+  "textures": [
+    {
+      "guid": "befd59cc7141409284682049efd32b30",
+      "sha256": "7c937ca7eddc8d5e4b4f9e8f40eaf8e9c67186acedaa4ee3abc30c8c6ce3b4a9",
+      "file": "Textures/v021/Buildings_BaseColor.png"
+    },
+    {
+      "guid": "fbe0498bb3b84bf2888afcf40691e83b",
+      "sha256": "4c5594a36a6803868245d2b793f1773c2720fa66697901f730a873c24fb72cf8",
+      "file": "Textures/v021/Buildings_Height.png"
+    },
+    {
+      "guid": "223842e41955487d803f0d852ba9927c",
+      "sha256": "e8d7b153c4bec4d21ffdb2db913e8013a9973d586b51a6be9afce6968b543ca8",
+      "file": "Textures/v021/Buildings_Mask.png"
+    },
+    {
+      "guid": "fd4ff7421ad94b1e80240568970ba1f1",
+      "sha256": "9c0184f9b188aa5ee9f9919fed91875d3cee3d37674c8146778aad0db0ece324",
+      "file": "Textures/v021/Buildings_Normal.png"
+    },
+    {
+      "guid": "6ab94ff703a94b1b84932237b020ce83",
+      "sha256": "e6f445d2d4e62bc99dfc9dd6e594a2ee7f80d13782f2a31331c959e162e19345",
+      "file": "Textures/v021/Grooming_BaseColor.png"
+    },
+    {
+      "guid": "4b8b5412053f417f8d7efecc1c89b6de",
+      "sha256": "8a4be4a4de53fc03b0d4e4f0bf3025e8405b434f5a302c58beaff8b6746d900e",
+      "file": "Textures/v021/Grooming_Height.png"
+    },
+    {
+      "guid": "5a57d5bb5b5a4d49a27b2b624ac733b4",
+      "sha256": "a92bbe6eb742d8482f74f285eaf4da4152c2db9dd92e19466c7273995b8db33f",
+      "file": "Textures/v021/Grooming_Mask.png"
+    },
+    {
+      "guid": "7438b994dd0847868fc305bb693e88f4",
+      "sha256": "1a4121e204e38e9d7655d1323a4ea79e7a4487c8852635031508dfd03c647306",
+      "file": "Textures/v021/Grooming_Normal.png"
+    },
+    {
+      "guid": "8d83e539707d484088abd0f42db5cdcd",
+      "sha256": "319252d061952800386dda59b99af2036819859aaa5e12c97889b213e9f7d567",
+      "file": "Textures/v021/Landscape_BaseColor.png"
+    },
+    {
+      "guid": "50088cfe1cf94a5eb2f311cee37bd5f7",
+      "sha256": "bff323d64b67780761cbede6306c91a7ce37959df5d70cd25e2656c43d70dc6d",
+      "file": "Textures/v021/Landscape_Height.png"
+    },
+    {
+      "guid": "1381bdb3b1874d648b8bd112a476482d",
+      "sha256": "575edd0c8a7962de2272cedd2eaa65d6e47614c39b06669309880a36007dcd8a",
+      "file": "Textures/v021/Landscape_Mask.png"
+    },
+    {
+      "guid": "5a904740b997477d8d83cdd17da513fa",
+      "sha256": "bed5223c14f52dcf31ac888e40726fe0ae5eb91e6b7dfed198020134391a5b38",
+      "file": "Textures/v021/Landscape_Normal.png"
+    },
+    {
+      "guid": "121b86a274724af8aaed96437eee18d3",
+      "sha256": "b11ab48912a7d486fa65e6314a25ac8a5339ae653d70a46f2db5fdf06c8ba1fe",
+      "file": "Textures/v021/WarmGoods_BaseColor.png"
+    },
+    {
+      "guid": "5fadf49ce88c4e03a0730e932cb9e26f",
+      "sha256": "754c69feb5200afad956c3572bc35c99afa9ceae0166b4f30be2b175029d0895",
+      "file": "Textures/v021/WarmGoods_Height.png"
+    },
+    {
+      "guid": "392dd5cd8a854b48a5061611bdb079d2",
+      "sha256": "a7a3c77ab049bec02dc7df3699c129407d5dfb10ae631f0b3e87a8a247deedc9",
+      "file": "Textures/v021/WarmGoods_Mask.png"
+    },
+    {
+      "guid": "bb47d7537e7a4d889faf170cffc43c54",
+      "sha256": "17adcbc37b7547c7492cd91f19fb3bac4440f423804186e3a16d03a4803aa14f",
+      "file": "Textures/v021/WarmGoods_Normal.png"
+    },
+    {
+      "guid": "9983f8d47d2a4525a025b5048e9aaced",
+      "sha256": "c92c8106ca97e041b7641e7678096ee2fd2446e3599492e26900ec39c53d8796",
+      "file": "Textures/v021/Wind_BaseColor.png"
+    },
+    {
+      "guid": "0fe4f7083cdf4f26a5cd3d52314fc6ac",
+      "sha256": "8e337c1268b7d912c7bce35c47da620c0ad8b3a5f3ad92f32caa0dfabe1fe0c7",
+      "file": "Textures/v021/Wind_Height.png"
+    },
+    {
+      "guid": "bbbac27ebbb64bb38a8aa561d9aa6733",
+      "sha256": "1d1a9f888370bb590f7704338f6d0a33aedffd089fa203bd0ab7a92e3f7d7e78",
+      "file": "Textures/v021/Wind_Mask.png"
+    },
+    {
+      "guid": "6c6cf92f09c441b0815e1aa25248823f",
+      "sha256": "799aff7bfe27713274c34bf57fdb973ba9d05954a2602f371e47b9093a4b1063",
+      "file": "Textures/v021/Wind_Normal.png"
+    },
+    {
+      "guid": "508c3ea185184c099ec9c4a0620757ca",
+      "sha256": "232fd9cfed80fcd9728991768b9fcf788e6d9d9b6c6e3ef06761d91def2a877e",
+      "file": "Textures/v022/Buildings_held_BaseColor.png"
+    },
+    {
+      "guid": "8cfa487ffc904d26bfc5e4a7bf9ea793",
+      "sha256": "3db6c2ff7f8cbdd7495080cbbaca59e5b26a84e8d8b30b652b0226bd625c4b6b",
+      "file": "Textures/v022/Grooming_box_BaseColor.png"
+    },
+    {
+      "guid": "aa1b6586cd9f4260a1713e75f3444a80",
+      "sha256": "f3fe7e072f2973a94fa658466b696d3bfa7844e301f9d3c4d8c4dc13afff2e33",
+      "file": "Textures/v022/Grooming_box_Height.png"
+    },
+    {
+      "guid": "64d0bce7963a4ab9a46b50d2ca278c9f",
+      "sha256": "cd975dba1d54d4fc2f281c01d65f2ba4bcc0ec23a7e97bcd1c78cb114ce91e8b",
+      "file": "Textures/v022/Grooming_box_Normal.png"
+    },
+    {
+      "guid": "962f80c8d8ed4b718686251870b09a21",
+      "sha256": "284ac6ebbb6d74e39ddec0c01f838cb885b2369bf12f3e20c6faff60495b2833",
+      "file": "Textures/v022/Landscape_held_BaseColor.png"
+    },
+    {
+      "guid": "b6ca9b76f14542689c4558c569fcdcf5",
+      "sha256": "cb2bcb27f13d483544f73026d11f70fe77ba7da391d8791acd0fc8851dd4a68f",
+      "file": "Textures/v022/WarmGoods_basket_BaseColor.png"
+    },
+    {
+      "guid": "49501d6021714fd9a52cbaecf65a5602",
+      "sha256": "d650a3928583ca340105b4d56f9ad82d1174a9d632f5df3ce8cf9b18afa5bcc1",
+      "file": "Textures/v022/WarmGoods_basket_Height.png"
+    },
+    {
+      "guid": "20d305b128eb4d7d83c59487b180f060",
+      "sha256": "3f0438b70f45eccf8c5c7613ef031008c53e87d7ce795b15d847e998c651b588",
+      "file": "Textures/v022/WarmGoods_basket_Normal.png"
+    },
+    {
+      "guid": "97ed12c189c74bf092bd1dc40afc4e28",
+      "sha256": "920c8103013ad5baf91412f9bc6156abe7fa71f9e834b4e11b6b49a72cec3cb7",
+      "file": "Textures/v023/Terrain_BaseColor.png"
+    },
+    {
+      "guid": "f566eceab46141789d57dec9f62e6eeb",
+      "sha256": "0a2e2ef5eed8eb1eb9a298e5e58f23a4d9b6bcc5328aa25fc827704f8f6819cb",
+      "file": "Textures/v023/Terrain_Height.png"
+    },
+    {
+      "guid": "0209a37fe1e846619f7017507abbdebf",
+      "sha256": "2bba06244dfa4d8ff17075a9c7c3e36d051aed64db04d9e81092d6e73e8a00ca",
+      "file": "Textures/v023/Terrain_Mask.png"
+    },
+    {
+      "guid": "280c68d815914ddf8001484addc47da6",
+      "sha256": "5d5c29316e275550480d7a79a24f7f108953792b2af4a268b64b1499af3c1398",
+      "file": "Textures/v023/Terrain_Normal.png"
+    },
+    {
+      "guid": "d0e61fc9be584dfeae2e297d891eba41",
+      "sha256": "e2235b45a57c7ff77be944675182effd00dfbcf109746051b91854c41dd350bd",
+      "file": "Textures/v024/Landscape_held_BaseColor.png"
+    },
+    {
+      "guid": "30c2cb4db13b47c48a90e79caf877103",
+      "sha256": "200ec5ca1503e8f2a69d0055eb9d7bcff2660a5f5a7c768c81faf67cd221c1c6",
+      "file": "Textures/v024/Wind_waystone_BaseColor.png"
+    },
+    {
+      "guid": "e8723e4ff8e54fdf8c64b4a22769fc7b",
+      "sha256": "b85bab3753618cb8610e088da8d118855e9bc674767d0d8c07ce5a80a683a4c6",
+      "file": "Textures/v024/Wind_waystone_Height.png"
+    },
+    {
+      "guid": "5faad204664142fdb428d34d80d1d6cf",
+      "sha256": "08bb1ee3dc0fdf7cfa9c2933df0fe1800caa4c3655ca66c9e0e352707ff30176",
+      "file": "Textures/v024/Wind_waystone_Mask.png"
+    },
+    {
+      "guid": "71866ad77b434782a4994acd95fdd056",
+      "sha256": "19a0532956e287a96516ea3f672fcb12107fafb8a79ca15bd0948aad8f2a1ba5",
+      "file": "Textures/v024/Wind_waystone_Normal.png"
+    },
+    {
+      "guid": "f68616ec7bde4ee99ad1de3ae2e57c63",
+      "sha256": "e391a010f16628bb29a0a59abea0d4e6fef93ebf009b83335c15ca873e0faff7",
+      "file": "Textures/v028/Terrain_BaseColor.png"
+    },
+    {
+      "guid": "534c63ec757a489d8434082e0a760c0b",
+      "sha256": "67878d9b838de0cfb452995d6444c207bd579a518328d5eeea5cd359fc7cf25d",
+      "file": "Textures/v028/Terrain_Height.png"
+    },
+    {
+      "guid": "bafa8ff3ab084a13b327c0c346fa0019",
+      "sha256": "c70d9c9561c8de9d2f893de1e5ec07e7893c5b2c66ac83003ba8c1822d404d8b",
+      "file": "Textures/v028/Terrain_Mask.png"
+    },
+    {
+      "guid": "37345f907afe491a8da1d24a62632b13",
+      "sha256": "3d5cf96cae17d8fa38908de2c8fa622b1b3699d26bb2fc5926f412f269f89ee4",
+      "file": "Textures/v028/Terrain_Normal.png"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN01_WornStoneTrack_BaseColor.png",
+      "sha256": "f3de31ffb5cd79e0e7d37faaa4c4f6f755b564fea52d8a1ae89de0bb6248c97f",
+      "guid": "d7c20bd3501444d3881b5a56d92e95be"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN01_WornStoneTrack_Normal.png",
+      "sha256": "5e28a86a8fd63bfe69119061b1c9d718d9587145d8445ec6014cfd50fca1b1be",
+      "guid": "eb02172c34c04112a6b75d208d6dd620"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_StoneMask.png",
+      "sha256": "b51f041192aa31418b281d3cbe0907dbf1e45b697553385620d38692351b16d6",
+      "guid": "8e597f3755ee4c3d9d3c61bfb7be4388"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN03_DryRushBundles_BaseColor.png",
+      "sha256": "136cca775fd310ffb621e825c14d2c14c25d62ad7203f7a20b052a381ad12101",
+      "guid": "3d739bf154244b24bdc4dbbd1b61468a"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN03_DryRushBundles_Normal.png",
+      "sha256": "e367087e78b6c6e1d49ab66ac7d7f593b5d45a423be81a56ada400d593bae94a",
+      "guid": "9bedfce906844c0489a6d5f1815883a4"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_RushMask.png",
+      "sha256": "ae4a507e1034a067a0fc5885757299446ec7a9437c62ffdc77d2cf489f94abe1",
+      "guid": "9d230c74fb574243941a8a8e09387b42"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN04_LayeredStone_BaseColor.png",
+      "sha256": "ff5b8fda3f186ada38392012acd91a6281448266d7c1b6d1a88b9a8548c79f0c",
+      "guid": "401caf580d7049a8b06c6d8257165571"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN04_LayeredStone_Normal.png",
+      "sha256": "0133b386358f476f54f9e1b1b2763eb0c9e6e176e6742eee650ebf5cf5b7e4a9",
+      "guid": "dd6f900e94a642de8b92f2d6caebf130"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN05_LayeredStone_BaseColor.png",
+      "sha256": "b784c260821cf7965ec48197b56344a5a56b997b1097f94059dcf833b182a0c5",
+      "guid": "c100aec05f934b77a759873590cd3b2b"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN05_LayeredStone_Normal.png",
+      "sha256": "bc9c6026a9f0b6818f1a6312152e1e40c861ee70ec36d9341a96a5bfe831d005",
+      "guid": "387ee57af76a4790ba81429d083d9eb4"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN01_PlanetStone_BaseColor.png",
+      "sha256": "964cdf6ca43d01e09ce0e620456e81c21f8441a9712c6234bc8e22b4a93c985a",
+      "guid": "2dd1d7a2c75542e38937d72456b6f15e"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN01_PlanetStone_Normal.png",
+      "sha256": "799e9b83a72fd8906ef5e3ea0970424f182e7712b7873299b607a0951a77b52f",
+      "guid": "4c4a75d866b24dcb8fa893cef07ac6c9"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN02_LayeredStone_BaseColor.png",
+      "sha256": "13c6d6db6f8a65dbdffe02c732672acb42ead46d3976dd82f735959906e70a44",
+      "guid": "01575355c5ba4eefb7fea9d76680b562"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN02_LayeredStone_Normal.png",
+      "sha256": "ab8a87b49daf8810a7c29d7a846936156e59e4c9b9163d935ef642a96d363cb0",
+      "guid": "5fa82a862de243f8908f875f59136ef6"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN03_LayeredStone_BaseColor.png",
+      "sha256": "df79cac100b1a555a01060d003693bbe8cffe5c1aa86185c293e38efa9fb1982",
+      "guid": "30712d3030b8496f9f934af982aebfeb"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN03_LayeredStone_Normal.png",
+      "sha256": "799dbde97feda6a4676885c950ad9e6e58d5a56c378c8fdda6e29a798b86b395",
+      "guid": "d34e840e84d749079d441c04d1ad7eda"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN05_DryRushBundles_BaseColor.png",
+      "sha256": "7cabc58f02c8308ed9c70b1ea647713e21600d3c53a3021888c629cb9d46d3d2",
+      "guid": "2e3de19f411d4067a35a87bac2d24bc9"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN05_DryRushBundles_Normal.png",
+      "sha256": "7c50856010de60b7d47a62dcf7aaa5952d77d9b812e232035307afcf693052c4",
+      "guid": "4afb032047594c2f9a5cfaaf75f21846"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN06_LayeredStone_BaseColor.png",
+      "sha256": "0bfcb09a7bfacfdbae47e01c768f708b5076fd180e956572f153bc448fbbe9f3",
+      "guid": "45625d7af18340d59bf4b9ee1687da97"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN06_LayeredStone_Normal.png",
+      "sha256": "bf38ae8a6e1f991b22a78ece5c9f565240801222ee65e0520a985d23330f517f",
+      "guid": "777971ce429b4b07b92d8da1622dd53f"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN06_DryRushBundles_BaseColor.png",
+      "sha256": "5986627934896726d674776c425e0ca06d1f5cd2c43914cc93a92ddd9f192202",
+      "guid": "070c69bf26d84671bdf0f8e9be1d7929"
+    },
+    {
+      "file": "Textures/v041Unity/SN041_SN06_DryRushBundles_Normal.png",
+      "sha256": "f738254d92ceeb3c456fc22a346b1a0462d3d8f541cb2a2269a3b45cdd8702b6",
+      "guid": "7ccb0c02cc82416aa46148d2cd5d06fc"
+    }
+  ],
+  "materials": [
+    {
+      "normal": "Textures/v021/Buildings_Normal.png",
+      "mask": "Textures/v021/Buildings_Mask.png",
+      "height": "Textures/v021/Buildings_Height.png",
+      "baseColor": "Textures/v022/Buildings_held_BaseColor.png",
+      "name": "Buildings_held_0"
+    },
+    {
+      "normal": "Textures/v022/Grooming_box_Normal.png",
+      "mask": "Textures/v021/Grooming_Mask.png",
+      "height": "Textures/v022/Grooming_box_Height.png",
+      "baseColor": "Textures/v022/Grooming_box_BaseColor.png",
+      "name": "Grooming_box_0"
+    },
+    {
+      "normal": "Textures/v021/Landscape_Normal.png",
+      "mask": "Textures/v021/Landscape_Mask.png",
+      "height": "Textures/v021/Landscape_Height.png",
+      "baseColor": "Textures/v022/Landscape_held_BaseColor.png",
+      "name": "Landscape_held_0"
+    },
+    {
+      "normal": "Textures/v021/Buildings_Normal.png",
+      "mask": "Textures/v021/Buildings_Mask.png",
+      "height": "Textures/v021/Buildings_Height.png",
+      "baseColor": "Textures/v021/Buildings_BaseColor.png",
+      "name": "SN_Atlas_Buildings"
+    },
+    {
+      "normal": "Textures/v021/Grooming_Normal.png",
+      "mask": "Textures/v021/Grooming_Mask.png",
+      "height": "Textures/v021/Grooming_Height.png",
+      "baseColor": "Textures/v021/Grooming_BaseColor.png",
+      "name": "SN_Atlas_Grooming"
+    },
+    {
+      "normal": "Textures/v021/Landscape_Normal.png",
+      "mask": "Textures/v021/Landscape_Mask.png",
+      "height": "Textures/v021/Landscape_Height.png",
+      "baseColor": "Textures/v021/Landscape_BaseColor.png",
+      "name": "SN_Atlas_Landscape"
+    },
+    {
+      "normal": "Textures/v021/Landscape_Normal.png",
+      "mask": "Textures/v021/Landscape_Mask.png",
+      "height": "Textures/v021/Landscape_Height.png",
+      "baseColor": "Textures/v024/Landscape_held_BaseColor.png",
+      "name": "SN_Atlas_Landscape_held_v024_0"
+    },
+    {
+      "normal": "Textures/v023/Terrain_Normal.png",
+      "mask": "Textures/v023/Terrain_Mask.png",
+      "height": "Textures/v023/Terrain_Height.png",
+      "baseColor": "Textures/v023/Terrain_BaseColor.png",
+      "name": "SN_Atlas_Terrain_v023_0"
+    },
+    {
+      "normal": "Textures/v028/Terrain_Normal.png",
+      "mask": "Textures/v028/Terrain_Mask.png",
+      "height": "Textures/v028/Terrain_Height.png",
+      "baseColor": "Textures/v028/Terrain_BaseColor.png",
+      "name": "SN_Atlas_Terrain_v028"
+    },
+    {
+      "normal": "Textures/v021/WarmGoods_Normal.png",
+      "mask": "Textures/v021/WarmGoods_Mask.png",
+      "height": "Textures/v021/WarmGoods_Height.png",
+      "baseColor": "Textures/v021/WarmGoods_BaseColor.png",
+      "name": "SN_Atlas_WarmGoods"
+    },
+    {
+      "normal": "Textures/v021/Wind_Normal.png",
+      "mask": "Textures/v021/Wind_Mask.png",
+      "height": "Textures/v021/Wind_Height.png",
+      "baseColor": "Textures/v021/Wind_BaseColor.png",
+      "name": "SN_Atlas_Wind"
+    },
+    {
+      "normal": "Textures/v024/Wind_waystone_Normal.png",
+      "mask": "Textures/v024/Wind_waystone_Mask.png",
+      "height": "Textures/v024/Wind_waystone_Height.png",
+      "baseColor": "Textures/v024/Wind_waystone_BaseColor.png",
+      "name": "SN_Atlas_Wind_waystone_v024_0"
+    },
+    {
+      "normal": "Textures/v022/WarmGoods_basket_Normal.png",
+      "mask": "Textures/v021/WarmGoods_Mask.png",
+      "height": "Textures/v022/WarmGoods_basket_Height.png",
+      "baseColor": "Textures/v022/WarmGoods_basket_BaseColor.png",
+      "name": "WarmGoods_basket_0"
+    },
+    {
+      "name": "SN041_SN01_WornStoneTrack",
+      "baseColor": "Textures/v041Unity/SN041_SN01_WornStoneTrack_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN01_WornStoneTrack_Normal.png",
+      "mask": "Textures/v041Unity/SN041_StoneMask.png",
+      "height": null
+    },
+    {
+      "name": "SN041_SN03_DryRushBundles",
+      "baseColor": "Textures/v041Unity/SN041_SN03_DryRushBundles_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN03_DryRushBundles_Normal.png",
+      "mask": "Textures/v041Unity/SN041_RushMask.png",
+      "height": null
+    },
+    {
+      "name": "SN041_SN04_LayeredStone",
+      "baseColor": "Textures/v041Unity/SN041_SN04_LayeredStone_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN04_LayeredStone_Normal.png",
+      "mask": "Textures/v041Unity/SN041_StoneMask.png",
+      "height": null
+    },
+    {
+      "name": "SN041_SN05_LayeredStone",
+      "baseColor": "Textures/v041Unity/SN041_SN05_LayeredStone_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN05_LayeredStone_Normal.png",
+      "mask": "Textures/v041Unity/SN041_StoneMask.png",
+      "height": null
+    },
+    {
+      "name": "SN041_SN01_PlanetStone",
+      "baseColor": "Textures/v041Unity/SN041_SN01_PlanetStone_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN01_PlanetStone_Normal.png",
+      "mask": "Textures/v041Unity/SN041_StoneMask.png",
+      "height": null
+    },
+    {
+      "name": "SN041_SN02_LayeredStone",
+      "baseColor": "Textures/v041Unity/SN041_SN02_LayeredStone_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN02_LayeredStone_Normal.png",
+      "mask": "Textures/v041Unity/SN041_StoneMask.png",
+      "height": null
+    },
+    {
+      "name": "SN041_SN03_LayeredStone",
+      "baseColor": "Textures/v041Unity/SN041_SN03_LayeredStone_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN03_LayeredStone_Normal.png",
+      "mask": "Textures/v041Unity/SN041_StoneMask.png",
+      "height": null
+    },
+    {
+      "name": "SN041_SN05_DryRushBundles",
+      "baseColor": "Textures/v041Unity/SN041_SN05_DryRushBundles_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN05_DryRushBundles_Normal.png",
+      "mask": "Textures/v041Unity/SN041_RushMask.png",
+      "height": null
+    },
+    {
+      "name": "SN041_SN06_LayeredStone",
+      "baseColor": "Textures/v041Unity/SN041_SN06_LayeredStone_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN06_LayeredStone_Normal.png",
+      "mask": "Textures/v041Unity/SN041_StoneMask.png",
+      "height": null
+    },
+    {
+      "name": "SN041_SN06_DryRushBundles",
+      "baseColor": "Textures/v041Unity/SN041_SN06_DryRushBundles_BaseColor.png",
+      "normal": "Textures/v041Unity/SN041_SN06_DryRushBundles_Normal.png",
+      "mask": "Textures/v041Unity/SN041_RushMask.png",
+      "height": null
+    }
+  ],
+  "unityV041": {
+    "sourceSha256": "4d64fec3d628429bebd1cce2ccec3ec2ca3929868623604a48c6e6e11f92b563",
+    "manifest": "Assets/Models/SnagonHomeworld/V041UnityManifest.json",
+    "integrationTool": "SpaceCasino.EditorTools.SnagonV041Integration.Apply"
+  }
+}

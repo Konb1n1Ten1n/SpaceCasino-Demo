@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: BuildObj_BarCounter_Name
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: BuildObj_BarCounter_Name
+  translations:
+  - language: 0
+    text: "\u30D0\u30FC\u30AB\u30A6\u30F3\u30BF\u30FC"
+  - language: 1
+    text: Bar Counter
+  - language: 2
+    text: "\u5427\u53F0"
+  - language: 3
+    text: "\u0411\u0430\u0440\u043D\u0430\u044F \u0441\u0442\u043E\u0439\u043A\u0430"
+  - language: 4
+    text: "\uBC14 \uCE74\uC6B4\uD130"

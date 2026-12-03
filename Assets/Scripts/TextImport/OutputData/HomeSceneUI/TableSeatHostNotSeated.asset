@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: TableSeatHostNotSeated
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: TableSeatHostNotSeated
+  translations:
+  - language: 0
+    text: "\u30DB\u30B9\u30C8\u304C\u3053\u306E\u5353\u306B\u7740\u304F\u307E\u3067\u59CB\u3081\u3089\u308C\u307E\u305B\u3093"
+  - language: 1
+    text: This table cannot start until the host sits down
+  - language: 2
+    text: "\u9700\u7B49\u5F85\u623F\u4E3B\u5165\u5EA7\u6B64\u684C"
+  - language: 3
+    text: "\u0418\u0433\u0440\u0430 \u043D\u0430\u0447\u043D\u0451\u0442\u0441\u044F
+      \u043A\u043E\u0433\u0434\u0430 \u0445\u043E\u0437\u044F\u0438\u043D \u0441\u044F\u0434\u0435\u0442
+      \u0437\u0430 \u044D\u0442\u043E\u0442 \u0441\u0442\u043E\u043B"
+  - language: 4
+    text: "\uD638\uC2A4\uD2B8\uAC00 \uC774 \uD14C\uC774\uBE14\uC5D0 \uC549\uC744
+      \uB54C\uAE4C\uC9C0 \uC2DC\uC791\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4"

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70363aa1898b56442bde545268c7c89d, type: 3}
+  m_Name: CandyArmadilloData
+  m_EditorClassIdentifier: SpaceCasino.Runtime::NpcDataSO
+  NpcId: npcid_candyarmadillo
+  NameJP: "\u30AD\u30E3\u30F3\u30C7\u30A3\u30A2\u30EB\u30DE\u30B8\u30ED"
+  NameEN: Candy Armadillo
+  NameCN: "\u7CD6\u679C\u72B0\u72F3"
+  NameRU: "\u041B\u0435\u0434\u0435\u043D\u0446\u043E\u0432\u044B\u0439 \u0431\u0440\u043E\u043D\u0435\u043D\u043E\u0441\u0435\u0446"
+  NameKO: "\uC0AC\uD0D5 \uC544\uB974\uB9C8\uB51C\uB85C"
+  NpcPrefab: {fileID: 6417336325706887872, guid: 8bfa5e99c6ddabb4d9dec6105d5aa77c, type: 3}
+  MoveSpeed: 0.41320756
+  Condition: {fileID: 11400000, guid: 3bfa96ab2efaa4d4e895813b31f59cf8, type: 2}
+  DialogueCsv: {fileID: 4900000, guid: 34c468c2f1db4624787101fd2cae0daa, type: 3}
+  AnimParamIsWalk: isWalk
+  AnimParamIsTiredWalk: isTiredWalk
+  AnimParamIsTired: isTired
+  AnimParamHappy: Happy
+  AnimParamCapture: Capture
+  MiningIcon: {fileID: 21300000, guid: 9fee280a73a8d94449c056ed7bc296b0, type: 3}
+  CrimeTextData: {fileID: 11400000, guid: 6aa46c99cd37f334e88e3a5bc93d729e, type: 2}
+  MinChip: 40
+  MaxChip: 50
+  MinDurationSec: 100
+  MaxDurationSec: 120
+  MinLifespanHour: 48
+  MaxLifespanHour: 56
+  MinLifespanMin: 0
+  MaxLifespanMin: 59
+  MinLifespanSec: 0
+  MaxLifespanSec: 59
+  MiningDialogueJP: "\u5C11\u3057\u4F11\u3093\u3067\u3001\u6BBB\u3092\u3074\u304B\u3074\u304B\u306B\u3057\u3066\u304F\u308B\u306D\u3002"
+  MiningDialogueEN: I'll take a short break and polish my shell.
+  MiningDialogueCN: 
+  MiningDialogueRU: 
+  MiningDialogueKO: 

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: BOD_CrystalCluster_M
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 41
+  BuildObjPrefab: {fileID: 2287617834423772679, guid: 2aa20bdf0bbcad8408f54de50ae4ae0b, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 26b262bc685b21148a3e7d79e2a1b1b4, type: 3}
+  BuildObjNameText: {fileID: 11400000, guid: 152cf7af13ef3e046af942a70af50367, type: 2}
+  BuildObjDescriptionText: {fileID: 11400000, guid: 6b2e6fbf3b103414fab56aa202f5efe6, type: 2}
+  Rarity: 2
+  Price: 260
+  GreenPointCategory: 2
+  GreenPointOverride: 0
+  MinStock: 1
+  MaxStock: 3

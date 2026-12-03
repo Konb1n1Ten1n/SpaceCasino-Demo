@@ -1,0 +1,280 @@
+{
+  "path": "Assets/VFX/SkyFireball.vfx",
+  "overwrite": true,
+
+  "_comment": [
+    "火球（ファイアボール）。SkyMeteorDirector が Event 'OnShootingStar' を送るたびに1本流れる。",
+    "露出プロパティ名・Event 名は SkyShootingStar.vfx と完全に同じにしてあるので、",
+    "ディレクター側は「どの VisualEffect に送るか」を替えるだけで済む。",
+    "",
+    "SkyShootingStar.vfx との違いは終端の破裂だけ:",
+    "  Trigger Event On Die を 2 本置き、片方を火の粉のバースト（48粒）、",
+    "  もう片方を一瞬の閃光（1粒）へ繋いでいる。",
+    "",
+    "⚠️ 破裂の火の粉は Set Velocity(Source:Source) で親の速度を継承してから",
+    "   Set Velocity(Composition:Add, Random:PerComponent) で散らす。継承しないと",
+    "   40〜70m/s で飛んでいた火球が死んだ瞬間に火の粉だけ空中で静止して見える。",
+    "⚠️ Additive は Blend SrcAlpha One。テクスチャの RGB は乗算済みにしないこと。",
+    "⚠️ 色は Update ではなく Initialize で焼く。露出プロパティは 1 セットしか無いので、",
+    "   Update に置くと放出のたびに飛行中の粒まで塗り替わる。",
+    "⚠️ 火の粉の色は Source 継承。露出プロパティを見ると次の放出で",
+    "   『飛行中の古い火球の火の粉だけ』色が変わる。",
+    "⚠️ Turbulence の FieldTransform は World。Local だとホストのワープでノイズ座標が飛ぶ。",
+    "⚠️ SparkRate だけは C# が上書きしない（Update 側の値なので飛行中の粒まで巻き添えになる）。",
+    "   この 3.0 が火球の火の粉密度の権威。",
+    "⚠️ SparkRate 以外の parameters の既定値は、放出のたびに SkyMeteorDirector が全部上書きする。",
+    "   見た目の調整は SkyMeteorSettings.asset のプリセット側で行うこと。ここを触っても実行時は変わらない。",
+    "⚠️ 出力は sort:Off で indirectDraw も無いため、描画コストは生存数ではなく capacity で決まる。",
+    "   capacity は実際の同時生存数から決めてある。飛跡の火の粉は 3.0/m × 70m/s × 1.8s ≒ 378/本。",
+    "   火球は稀（41秒に1回程度）だが同時に2本飛ぶことはあるので、その2本分を見込んで 1024。",
+    "   ここを 512 に下げると2本同時のときに後発の尾が無言で間引かれる。",
+    "⚠️ 破裂の火の粉は道中の火の粉よりずっと大きくしてある。火球が死ぬのはカメラから",
+    "   160〜470m 先なので、道中と同じ 0.1〜0.5m では 1px 前後にしかならず破裂に見えない。"
+  ],
+
+  "parameters": [
+    { "id": "pCount",     "name": "BurstCount",   "type": "float",   "value": 1,          "position": [-1900, -420] },
+    { "id": "pLifeMin",   "name": "LifetimeMin",  "type": "float",   "value": 4.0,        "position": [-1900, -340] },
+    { "id": "pLifeMax",   "name": "LifetimeMax",  "type": "float",   "value": 7.0,        "position": [-1900, -260] },
+    { "id": "pRadius",    "name": "SpawnRadius",  "type": "float",   "value": 5.0,        "position": [-1900, -180] },
+    { "id": "pVelMin",    "name": "VelocityMin",  "type": "Vector3", "value": [0, 0, 40], "position": [-1900, -100] },
+    { "id": "pVelMax",    "name": "VelocityMax",  "type": "Vector3", "value": [0, 0, 70], "position": [-1900,  -20] },
+    { "id": "pSizeMin",   "name": "SizeMin",      "type": "float",   "value": 7.0,        "position": [-1900,   60] },
+    { "id": "pSizeMax",   "name": "SizeMax",      "type": "float",   "value": 11.0,       "position": [-1900,  140] },
+    { "id": "pWidth",     "name": "StreakWidth",  "type": "float",   "value": 0.45,       "position": [-1900,  220] },
+    { "id": "pLength",    "name": "StreakLength", "type": "float",   "value": 6.0,        "position": [-1900,  300] },
+    { "id": "pColor",     "name": "MeteorColor",  "type": "Vector3", "value": [1, 1, 1],  "position": [-1900,  380] },
+    { "id": "pAlpha",     "name": "MeteorAlpha",  "type": "float",   "value": 1.0,        "position": [-1900,  460] },
+    { "id": "pSparkRate", "name": "SparkRate",    "type": "float",   "value": 3.0,        "position": [-1900,  540] }
+  ],
+
+  "contexts": [
+    {
+      "id": "fbEvent", "type": "VFXBasicEvent", "position": [-1300, -520],
+      "settings": { "eventName": "OnShootingStar" }
+    },
+    {
+      "id": "fbSpawn", "type": "VFXBasicSpawner", "position": [-1300, -400],
+      "blocks": [
+        { "id": "fbBurst", "type": "Single Burst", "slots": { "Count": 1 } }
+      ]
+    },
+    {
+      "id": "fbInit", "type": "Initialize Particle", "position": [-1300, -220],
+      "space": "World",
+      "settings": { "capacity": 64, "boundsMode": "Manual" },
+      "slots": { "bounds": { "center": [0, 0, 0], "size": [3000, 3000, 3000] } },
+      "blocks": [
+        { "id": "fbLife", "type": "Set Lifetime", "settings": { "Random": "Uniform" },
+          "slots": { "A": 4.0, "B": 7.0 } },
+        { "id": "fbPos", "type": "Set Position Shape Sphere",
+          "settings": { "shape": "Sphere", "positionMode": "ThicknessAbsolute", "spawnMode": "Random" },
+          "slots": { "arcSphere": { "$space": "Local", "sphere": { "radius": 5.0 } }, "Thickness": 5.0 } },
+        { "id": "fbVel", "type": "Set Velocity", "settings": { "Random": "Uniform" },
+          "slots": { "A": { "$space": "World", "vector": [0, 0, 40] },
+                     "B": { "$space": "World", "vector": [0, 0, 70] } } },
+        { "id": "fbSize", "type": "Set Size", "settings": { "Random": "Uniform" },
+          "slots": { "A": 7.0, "B": 11.0 } },
+        { "id": "fbScale", "type": "Set Scale", "slots": { "_Scale": [0.45, 6.0, 1.0] } },
+        { "id": "fbTint", "type": "Set Color", "slots": { "_Color": [1, 1, 1] } }
+      ]
+    },
+    {
+      "id": "fbUpdate", "type": "Update Particle", "position": [-1300, 160],
+      "blocks": [
+        { "id": "fbTurb", "type": "Turbulence",
+          "settings": { "Mode": "Absolute" },
+          "slots": { "Intensity": 6.0, "frequency": 0.30, "octaves": 2,
+                     "FieldTransform": { "$space": "World", "scale": [60, 60, 60] } } },
+        { "id": "fbFade", "type": "Set Alpha Over Life",
+          "settings": { "Composition": "Overwrite" },
+          "slots": { "Alpha": [[0, 0], [0.07, 1], [0.35, 0.9], [0.75, 0.45], [1, 0]] } },
+        { "id": "fbAlphaMul", "type": "Set Alpha", "settings": { "Composition": "Multiply" },
+          "slots": { "_Alpha": 1.0 } },
+        { "id": "fbSpark", "type": "Trigger Event Over Distance",
+          "settings": { "clampToOne": false }, "slots": { "Rate": 3.0 } },
+        { "id": "fbBurstTrig", "type": "Trigger Event On Die", "slots": { "count": 48 } },
+        { "id": "fbFlashTrig", "type": "Trigger Event On Die", "slots": { "count": 1 } }
+      ]
+    },
+    {
+      "id": "fbOut", "type": "Output Particle Unlit Quad", "position": [-1300, 700],
+      "settings": { "blendMode": "Additive", "useSoftParticle": false, "castShadows": false,
+                    "sort": "Off", "vfxSystemSortPriority": 0 },
+      "slots": { "mainTexture": "Assets/VFX/Textures/tex_MeteorStreak.png" },
+      "blocks": [ { "id": "fbOrient", "type": "Orient Along Velocity" } ]
+    },
+
+    {
+      "id": "sparkEvent", "type": "VFXBasicGPUEvent", "position": [-760, 160]
+    },
+    {
+      "id": "sparkInit", "type": "Initialize Particle", "position": [-760, 300],
+      "space": "World",
+      "settings": { "capacity": 1024, "boundsMode": "Manual" },
+      "slots": { "bounds": { "center": [0, 0, 0], "size": [3000, 3000, 3000] } },
+      "blocks": [
+        { "id": "sparkPos", "type": "Set Position", "settings": { "Source": "Source" } },
+        { "id": "sparkLife", "type": "Set Lifetime", "settings": { "Random": "Uniform" },
+          "slots": { "A": 0.90, "B": 1.80 } },
+        { "id": "sparkVel", "type": "Set Velocity", "settings": { "Random": "PerComponent" },
+          "slots": { "A": { "$space": "World", "vector": [-2.0, -2.0, -2.0] },
+                     "B": { "$space": "World", "vector": [2.0, 2.0, 2.0] } } },
+        { "id": "sparkSize", "type": "Set Size", "settings": { "Random": "Uniform" },
+          "slots": { "A": 0.10, "B": 0.40 } },
+        { "id": "sparkColor", "type": "Set Color", "settings": { "Source": "Source" } },
+        { "id": "sparkEmber", "type": "Set Color",
+          "settings": { "Composition": "Multiply", "Random": "Uniform" },
+          "slots": { "A": [1.00, 0.94, 0.78], "B": [1.00, 0.36, 0.10] } }
+      ]
+    },
+    {
+      "id": "sparkUpdate", "type": "Update Particle", "position": [-760, 620],
+      "blocks": [
+        { "id": "sparkFade", "type": "Set Alpha Over Life",
+          "settings": { "Composition": "Overwrite" },
+          "slots": { "Alpha": [[0, 1.0], [0.3, 0.45], [1, 0]] } },
+        { "id": "sparkAlphaMul", "type": "Set Alpha", "settings": { "Composition": "Multiply" },
+          "slots": { "_Alpha": 1.0 } }
+      ]
+    },
+    {
+      "id": "sparkOut", "type": "Output Particle Unlit Quad", "position": [-760, 900],
+      "settings": { "blendMode": "Additive", "useSoftParticle": false, "castShadows": false,
+                    "sort": "Off", "vfxSystemSortPriority": 0 },
+      "slots": { "mainTexture": "Packages/com.unity.visualeffectgraph/Textures/DefaultDot.tga" },
+      "blocks": [ { "id": "sparkOrient", "type": "Orient Face Camera Plane" } ]
+    },
+
+    {
+      "id": "burstEvent", "type": "VFXBasicGPUEvent", "position": [-220, 160]
+    },
+    {
+      "id": "burstInit", "type": "Initialize Particle", "position": [-220, 300],
+      "space": "World",
+      "settings": { "capacity": 128, "boundsMode": "Manual" },
+      "slots": { "bounds": { "center": [0, 0, 0], "size": [3000, 3000, 3000] } },
+      "blocks": [
+        { "id": "burstPos", "type": "Set Position", "settings": { "Source": "Source" } },
+        { "id": "burstInherit", "type": "Set Velocity", "settings": { "Source": "Source" } },
+        { "id": "burstScatter", "type": "Set Velocity",
+          "settings": { "Composition": "Add", "Random": "PerComponent" },
+          "slots": { "A": { "$space": "World", "vector": [-22.0, -22.0, -22.0] },
+                     "B": { "$space": "World", "vector": [22.0, 22.0, 22.0] } } },
+        { "id": "burstLife", "type": "Set Lifetime", "settings": { "Random": "Uniform" },
+          "slots": { "A": 0.50, "B": 1.50 } },
+        { "id": "burstSize", "type": "Set Size", "settings": { "Random": "Uniform" },
+          "slots": { "A": 0.60, "B": 2.20 } },
+        { "id": "burstColor", "type": "Set Color", "settings": { "Source": "Source" } },
+        { "id": "burstEmber", "type": "Set Color",
+          "settings": { "Composition": "Multiply", "Random": "Uniform" },
+          "slots": { "A": [1.00, 0.95, 0.80], "B": [1.00, 0.32, 0.06] } }
+      ]
+    },
+    {
+      "id": "burstUpdate", "type": "Update Particle", "position": [-220, 660],
+      "blocks": [
+        { "id": "burstDrag", "type": "Linear Drag",
+          "settings": { "UseParticleSize": false }, "slots": { "dragCoefficient": 1.6 } },
+        { "id": "burstFade", "type": "Set Alpha Over Life",
+          "settings": { "Composition": "Overwrite" },
+          "slots": { "Alpha": [[0, 1.0], [0.25, 0.8], [1, 0]] } },
+        { "id": "burstAlphaMul", "type": "Set Alpha", "settings": { "Composition": "Multiply" },
+          "slots": { "_Alpha": 1.0 } }
+      ]
+    },
+    {
+      "id": "burstOut", "type": "Output Particle Unlit Quad", "position": [-220, 940],
+      "settings": { "blendMode": "Additive", "useSoftParticle": false, "castShadows": false,
+                    "sort": "Off", "vfxSystemSortPriority": 0 },
+      "slots": { "mainTexture": "Packages/com.unity.visualeffectgraph/Textures/DefaultDot.tga" },
+      "blocks": [ { "id": "burstOrient", "type": "Orient Face Camera Plane" } ]
+    },
+
+    {
+      "id": "flashEvent", "type": "VFXBasicGPUEvent", "position": [320, 160]
+    },
+    {
+      "id": "flashInit", "type": "Initialize Particle", "position": [320, 300],
+      "space": "World",
+      "settings": { "capacity": 16, "boundsMode": "Manual" },
+      "slots": { "bounds": { "center": [0, 0, 0], "size": [3000, 3000, 3000] } },
+      "blocks": [
+        { "id": "flashPos", "type": "Set Position", "settings": { "Source": "Source" } },
+        { "id": "flashVel", "type": "Set Velocity", "settings": { "Source": "Source" } },
+        { "id": "flashLife", "type": "Set Lifetime", "slots": { "_Lifetime": 0.30 } },
+        { "id": "flashSize", "type": "Set Size", "slots": { "_Size": 11.0 } },
+        { "id": "flashScale", "type": "Set Scale", "slots": { "_Scale": [2.0, 2.0, 1.0] } },
+        { "id": "flashColor", "type": "Set Color", "settings": { "Source": "Source" } },
+        { "id": "flashHot", "type": "Set Color", "settings": { "Composition": "Multiply" },
+          "slots": { "_Color": [1.6, 1.4, 1.1] } }
+      ]
+    },
+    {
+      "id": "flashUpdate", "type": "Update Particle", "position": [320, 660],
+      "blocks": [
+        { "id": "flashFade", "type": "Set Alpha Over Life",
+          "settings": { "Composition": "Overwrite" },
+          "slots": { "Alpha": [[0, 0], [0.08, 1.0], [0.35, 0.5], [1, 0]] } },
+        { "id": "flashAlphaMul", "type": "Set Alpha", "settings": { "Composition": "Multiply" },
+          "slots": { "_Alpha": 1.0 } }
+      ]
+    },
+    {
+      "id": "flashOut", "type": "Output Particle Unlit Quad", "position": [320, 900],
+      "settings": { "blendMode": "Additive", "useSoftParticle": false, "castShadows": false,
+                    "sort": "Off", "vfxSystemSortPriority": 0 },
+      "slots": { "mainTexture": "Packages/com.unity.visualeffectgraph/Textures/DefaultDot.tga" },
+      "blocks": [ { "id": "flashOrient", "type": "Orient Face Camera Plane" } ]
+    }
+  ],
+
+  "links": [
+    { "from": "fbEvent",     "to": "fbSpawn" },
+    { "from": "fbSpawn",     "to": "fbInit" },
+    { "from": "fbInit",      "to": "fbUpdate" },
+    { "from": "fbUpdate",    "to": "fbOut" },
+
+    { "from": "sparkEvent",  "to": "sparkInit" },
+    { "from": "sparkInit",   "to": "sparkUpdate" },
+    { "from": "sparkUpdate", "to": "sparkOut" },
+
+    { "from": "burstEvent",  "to": "burstInit" },
+    { "from": "burstInit",   "to": "burstUpdate" },
+    { "from": "burstUpdate", "to": "burstOut" },
+
+    { "from": "flashEvent",  "to": "flashInit" },
+    { "from": "flashInit",   "to": "flashUpdate" },
+    { "from": "flashUpdate", "to": "flashOut" }
+  ],
+
+  "slotLinks": [
+    { "from": { "node": "fbUpdate", "block": "fbSpark",     "slot": "evt" },
+      "to":   { "node": "sparkEvent", "slot": "evt" } },
+    { "from": { "node": "fbUpdate", "block": "fbBurstTrig", "slot": "evt" },
+      "to":   { "node": "burstEvent", "slot": "evt" } },
+    { "from": { "node": "fbUpdate", "block": "fbFlashTrig", "slot": "evt" },
+      "to":   { "node": "flashEvent", "slot": "evt" } },
+
+    { "from": { "node": "pCount"     }, "to": { "node": "fbSpawn",     "block": "fbBurst",       "slot": "Count" } },
+    { "from": { "node": "pLifeMin"   }, "to": { "node": "fbInit",      "block": "fbLife",        "slot": "A" } },
+    { "from": { "node": "pLifeMax"   }, "to": { "node": "fbInit",      "block": "fbLife",        "slot": "B" } },
+    { "from": { "node": "pRadius"    }, "to": { "node": "fbInit",      "block": "fbPos",         "slot": "arcSphere.sphere.radius" } },
+    { "from": { "node": "pRadius"    }, "to": { "node": "fbInit",      "block": "fbPos",         "slot": "Thickness" } },
+    { "from": { "node": "pVelMin"    }, "to": { "node": "fbInit",      "block": "fbVel",         "slot": "A.vector" } },
+    { "from": { "node": "pVelMax"    }, "to": { "node": "fbInit",      "block": "fbVel",         "slot": "B.vector" } },
+    { "from": { "node": "pSizeMin"   }, "to": { "node": "fbInit",      "block": "fbSize",        "slot": "A" } },
+    { "from": { "node": "pSizeMax"   }, "to": { "node": "fbInit",      "block": "fbSize",        "slot": "B" } },
+    { "from": { "node": "pWidth"     }, "to": { "node": "fbInit",      "block": "fbScale",       "slot": "_Scale.x" } },
+    { "from": { "node": "pLength"    }, "to": { "node": "fbInit",      "block": "fbScale",       "slot": "_Scale.y" } },
+    { "from": { "node": "pColor"     }, "to": { "node": "fbInit",      "block": "fbTint",        "slot": "_Color" } },
+    { "from": { "node": "pAlpha"     }, "to": { "node": "fbUpdate",    "block": "fbAlphaMul",    "slot": "_Alpha" } },
+    { "from": { "node": "pSparkRate" }, "to": { "node": "fbUpdate",    "block": "fbSpark",       "slot": "Rate" } },
+
+    { "from": { "node": "pAlpha"     }, "to": { "node": "sparkUpdate", "block": "sparkAlphaMul", "slot": "_Alpha" } },
+    { "from": { "node": "pAlpha"     }, "to": { "node": "burstUpdate", "block": "burstAlphaMul", "slot": "_Alpha" } },
+    { "from": { "node": "pAlpha"     }, "to": { "node": "flashUpdate", "block": "flashAlphaMul", "slot": "_Alpha" } },
+
+    { "from": { "node": "pSizeMax"   }, "to": { "node": "flashInit",   "block": "flashSize",     "slot": "_Size" } }
+  ]
+}

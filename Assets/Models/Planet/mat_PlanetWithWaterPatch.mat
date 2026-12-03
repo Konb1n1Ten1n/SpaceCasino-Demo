@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: mat_PlanetWithWaterPatch
+  m_Shader: {fileID: 4800000, guid: 49bbb792fbe8f274788e8a156ca51156, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _FoamIntensity: 1
+    - _FoamSpeed: 2
+    - _FoamWidth: 1.5
+    - _Glossiness: 0.5
+    - _Metallic: 0
+    - _NormalStrength: 1
+    - _ReflectionStrength: 0.532
+    - _WaterCenterLat: 0
+    - _WaterCenterLon: 0
+    - _WaterEdgeSoftness: 2
+    - _WaterMetallic: 0.05
+    - _WaterSmoothness: 0.95
+    - _WaterWidthLat: 30
+    - _WaterWidthLon: 30
+    - _WaveFrequency1: 1
+    - _WaveFrequency2: 1.7
+    - _WaveHeight: 0.02
+    - _WaveScale: 10
+    - _WaveSpeed: 1
+    m_Colors:
+    - _Color: {r: 0.5, g: 0.39999998, b: 0.29999998, a: 1}
+    - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
+    - _WaterColor: {r: 0.09999997, g: 0.29999998, b: 0.5, a: 0.8}
+    - _WaterDeepColor: {r: 0.049999982, g: 0.14999998, b: 0.29999998, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

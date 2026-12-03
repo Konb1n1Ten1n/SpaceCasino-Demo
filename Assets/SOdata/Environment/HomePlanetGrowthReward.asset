@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41eb87a8f065fb343bd729142df3e2b7, type: 3}
+  m_Name: HomePlanetGrowthReward
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.PlanetEnvironment.HomePlanet.HomePlanetGrowthRewardSO
+  _rewards:
+  - StageIndex: 1
+    StageName: "\u82BD\u5439\u304D"
+    Items:
+    - {fileID: 11400000, guid: e8889c107fc41ba45a52cec6db8ada21, type: 2}
+    - {fileID: 11400000, guid: e8889c107fc41ba45a52cec6db8ada21, type: 2}
+    StarChip: 500
+  - StageIndex: 2
+    StageName: "\u8349\u539F"
+    Items:
+    - {fileID: 11400000, guid: 52678dab934955d47a3dc2bea6d76475, type: 2}
+    - {fileID: 11400000, guid: 52678dab934955d47a3dc2bea6d76475, type: 2}
+    - {fileID: 11400000, guid: e0b70b8640f720244b6a6bdc98a48029, type: 2}
+    StarChip: 1000
+  - StageIndex: 3
+    StageName: "\u68EE"
+    Items:
+    - {fileID: 11400000, guid: d5ffbb036aa37be4facaf27e5fd4b61b, type: 2}
+    - {fileID: 11400000, guid: a2f475d533715d2498cc3a35584a2abe, type: 2}
+    StarChip: 2000
+  - StageIndex: 4
+    StageName: "\u7DD1\u306E\u661F"
+    Items:
+    - {fileID: 11400000, guid: 7b972417f99702049a5738f2f1c0a0e8, type: 2}
+    StarChip: 5000
+  _defaultStageNames:
+  - "\u8352\u91CE"
+  - "\u82BD\u5439\u304D"
+  - "\u8349\u539F"
+  - "\u68EE"
+  - "\u7DD1\u306E\u661F"

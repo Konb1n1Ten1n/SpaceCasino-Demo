@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51ea72cd0c664624a3278fce030153b7, type: 3}
+  m_Name: SlotPresentationProfile
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.Casino.Result.SlotPresentationProfileSO
+  m_Entries:
+  - m_Icon: {fileID: 11400000, guid: 254bb88a504531941bcc90cfaf0c6515, type: 2}
+    m_VfxAsset: {fileID: 8926484042661614526, guid: f1f0e882f06b9034e938a30ef815226f, type: 3}
+    m_PrimaryColor: {r: 1, g: 0.23921569, b: 0.3529412, a: 1}
+    m_AccentColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Duration: 0.8
+    m_WinSe: {fileID: 8300000, guid: cd0a8ae00f2b568c9da9bcfc45c30956, type: 3}
+    m_AccentSe: {fileID: 0}
+    m_FovPunch: 0
+    m_CabinetOpen01: 0.35
+  - m_Icon: {fileID: 11400000, guid: b5ce147bb14842b4fb607a43604cafea, type: 2}
+    m_VfxAsset: {fileID: 8926484042661614526, guid: 9ddc09c07db060a47801a42716d42823, type: 3}
+    m_PrimaryColor: {r: 0.62352943, g: 0.9098039, b: 0.4392157, a: 1}
+    m_AccentColor: {r: 0.9098039, g: 1, b: 0.84705883, a: 1}
+    m_Duration: 0.9
+    m_WinSe: {fileID: 8300000, guid: ffb430cfd34a586bbf04ccef57a99f71, type: 3}
+    m_AccentSe: {fileID: 0}
+    m_FovPunch: 0
+    m_CabinetOpen01: 0.4
+  - m_Icon: {fileID: 11400000, guid: fd99f76a76df85242a00a5317d0c7889, type: 2}
+    m_VfxAsset: {fileID: 8926484042661614526, guid: 9573f88c7dea53a4bbb2facc527ecc73, type: 3}
+    m_PrimaryColor: {r: 0.24313726, g: 0.54509807, b: 1, a: 1}
+    m_AccentColor: {r: 0.8666667, g: 0.9490196, b: 1, a: 1}
+    m_Duration: 0.9
+    m_WinSe: {fileID: 8300000, guid: 9b498bf4bbbb546697aa848ba9ae60f4, type: 3}
+    m_AccentSe: {fileID: 0}
+    m_FovPunch: 0
+    m_CabinetOpen01: 0.45
+  - m_Icon: {fileID: 11400000, guid: e2f9d6c7cd096e448b586437f2ab2613, type: 2}
+    m_VfxAsset: {fileID: 8926484042661614526, guid: bffc464684a7b8947943973cbfad20ca, type: 3}
+    m_PrimaryColor: {r: 0.38431373, g: 0.9098039, b: 1, a: 1}
+    m_AccentColor: {r: 0.60784316, g: 0.36078432, b: 1, a: 1}
+    m_Duration: 1
+    m_WinSe: {fileID: 8300000, guid: aa4429de60865082acb897cae863bfd9, type: 3}
+    m_AccentSe: {fileID: 0}
+    m_FovPunch: 0
+    m_CabinetOpen01: 0.5
+  - m_Icon: {fileID: 11400000, guid: bc229e32482e8a34080513cb47620974, type: 2}
+    m_VfxAsset: {fileID: 8926484042661614526, guid: af8cb1f3afb8e0444b9caee17563a22c, type: 3}
+    m_PrimaryColor: {r: 1, g: 0.6039216, b: 0.8352941, a: 1}
+    m_AccentColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Duration: 1
+    m_WinSe: {fileID: 8300000, guid: 43b0213e4d2e563096a49feb316a523a, type: 3}
+    m_AccentSe: {fileID: 0}
+    m_FovPunch: 0
+    m_CabinetOpen01: 0.5
+  - m_Icon: {fileID: 11400000, guid: cf65d8bc5fc609c4eb0e5396f75915da, type: 2}
+    m_VfxAsset: {fileID: 8926484042661614526, guid: a5f6c2ed23f894c428ee9d6b7975983c, type: 3}
+    m_PrimaryColor: {r: 0.21960784, g: 0.8392157, b: 0.78039217, a: 1}
+    m_AccentColor: {r: 0.6627451, g: 1, b: 0.95686275, a: 1}
+    m_Duration: 1.1
+    m_WinSe: {fileID: 8300000, guid: 8085004787055f82ab5608f046d6e0ae, type: 3}
+    m_AccentSe: {fileID: 0}
+    m_FovPunch: 0
+    m_CabinetOpen01: 0.55
+  - m_Icon: {fileID: 11400000, guid: 1f027464aa0dc6141bc238a17033a78c, type: 2}
+    m_VfxAsset: {fileID: 8926484042661614526, guid: 52be2dc81c983e744aa07c334fa45789, type: 3}
+    m_PrimaryColor: {r: 1, g: 0.8, b: 0.3019608, a: 1}
+    m_AccentColor: {r: 0.6666667, g: 0.105882354, b: 0.12941177, a: 1}
+    m_Duration: 1.3
+    m_WinSe: {fileID: 8300000, guid: 5fceaeecd4e8570e8e2c1e16edc1f144, type: 3}
+    m_AccentSe: {fileID: 0}
+    m_FovPunch: -1
+    m_CabinetOpen01: 0.7
+  - m_Icon: {fileID: 11400000, guid: 001f33e43a4f6864fb3526724759f1e3, type: 2}
+    m_VfxAsset: {fileID: 8926484042661614526, guid: 433c085bb21e0794c9bf231227b41a91, type: 3}
+    m_PrimaryColor: {r: 1, g: 0.9490196, b: 0.6901961, a: 1}
+    m_AccentColor: {r: 1, g: 0.7058824, b: 0.36862746, a: 1}
+    m_Duration: 1.5
+    m_WinSe: {fileID: 8300000, guid: fed555fa6a5a56bda2f778c78e7ce906, type: 3}
+    m_AccentSe: {fileID: 0}
+    m_FovPunch: -1.5
+    m_CabinetOpen01: 0.85
+  - m_Icon: {fileID: 11400000, guid: 15cf3aeff6d2ecd49b1795ae257c6330, type: 2}
+    m_VfxAsset: {fileID: 8926484042661614526, guid: 02a74895d3beb6a4ab546278ce826272, type: 3}
+    m_PrimaryColor: {r: 1, g: 0.7058824, b: 0.36862746, a: 1}
+    m_AccentColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Duration: 3.2
+    m_WinSe: {fileID: 8300000, guid: 3b5355a880da5ab4b039d4bad42eec8d, type: 3}
+    m_AccentSe: {fileID: 8300000, guid: 15aeb9c52af95da2bdfcb9b1511e99f5, type: 3}
+    m_FovPunch: -2.5
+    m_CabinetOpen01: 1

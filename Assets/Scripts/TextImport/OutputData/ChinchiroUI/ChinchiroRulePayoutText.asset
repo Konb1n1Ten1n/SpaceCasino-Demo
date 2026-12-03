@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: ChinchiroRulePayoutText
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: ChinchiroRulePayoutText
+  translations:
+  - language: 0
+    text: "\u500D\u7387\u306F\u52DD\u3066\u3070\u53D7\u53D6\u30FB\u8CA0\u3051\u308C\u3070\u652F\u6255\u3044\u3002\u52D5\u304F\u984D\u306F
+      \u8CED\u3051\u91D1\xD7\u500D\u7387"
+  - language: 1
+    text: 'The multiplier works both ways: you receive or pay bet x multiplier'
+  - language: 2
+    text: "\u500D\u7387\u65E2\u662F\u6536\u53D6\u4E5F\u662F\u652F\u4ED8\u3002\u53D8\u52A8\u989D\u4E3A
+      \u4E0B\u6CE8\u989D\xD7\u500D\u7387"
+  - language: 3
+    text: "\u041C\u043D\u043E\u0436\u0438\u0442\u0435\u043B\u044C \u0440\u0430\u0431\u043E\u0442\u0430\u0435\u0442
+      \u0432 \u043E\u0431\u0435 \u0441\u0442\u043E\u0440\u043E\u043D\u044B: \u0432\u044B
+      \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0442\u0435 \u0438\u043B\u0438 \u043F\u043B\u0430\u0442\u0438\u0442\u0435
+      \u0441\u0442\u0430\u0432\u043A\u0430 x \u043C\u043D\u043E\u0436\u0438\u0442\u0435\u043B\u044C"
+  - language: 4
+    text: "\uBC30\uC728\uC740 \uBC1B\uC744 \uB54C\uB3C4 \uB0BC \uB54C\uB3C4 \uC801\uC6A9\uB429\uB2C8\uB2E4.
+      \uC6C0\uC9C1\uC774\uB294 \uAE08\uC561\uC740 \uBCA0\uD305\uC561\xD7\uBC30\uC728"

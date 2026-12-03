@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: BuildObj_PottedPlantB_Description
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: BuildObj_PottedPlantB_Description
+  translations:
+  - language: 0
+    text: "\u5B58\u5728\u611F\u306E\u3042\u308B\u5927\u304D\u3081\u306E\u9262\u690D\u3048\u3002"
+  - language: 1
+    text: A larger potted plant with real presence.
+  - language: 2
+    text: "\u5B58\u5728\u611F\u5341\u8DB3\u7684\u5927\u76C6\u683D\u3002"
+  - language: 3
+    text: "\u041A\u0440\u0443\u043F\u043D\u043E\u0435 \u0433\u043E\u0440\u0448\u0435\u0447\u043D\u043E\u0435
+      \u0440\u0430\u0441\u0442\u0435\u043D\u0438\u0435 \u0441 \u0445\u0430\u0440\u0430\u043A\u0442\u0435\u0440\u043E\u043C."
+  - language: 4
+    text: "\uC874\uC7AC\uAC10 \uC788\uB294 \uD070 \uD654\uBD84."

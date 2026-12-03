@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: NPC_TABLE_PAIRUCA_CARD_S1_05
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: NPC_TABLE_PAIRUCA_CARD_S1_05
+  translations:
+  - language: 0
+    text: "\u521D\u3081\u3066\u306E\u65B9\u306B\u306F\u3001\u30EB\u30FC\u30EB\u3092\u3054\u6848\u5185"
+  - language: 1
+    text: For first-time visitors, please allow me to explain the rules
+  - language: 2
+    text: "\u5BF9\u4E8E\u521D\u6B21\u4F53\u9A8C\u7684\u5BA2\u4EBA\uFF0C\u8BF7\u5411\u5176\u8BF4\u660E\u89C4\u5219"
+  - language: 3
+    text: "\u041D\u043E\u0432\u044B\u043C \u043F\u043E\u0441\u0435\u0442\u0438\u0442\u0435\u043B\u044F\u043C
+      \u043C\u044B \u0440\u0430\u0441\u0441\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u043C
+      \u043E \u043F\u0440\u0430\u0432\u0438\u043B\u0430\u0445"
+  - language: 4
+    text: "\uCC98\uC74C \uC624\uC2E0 \uBD84\uAED8\uB294 \uADDC\uCE59\uC744 \uC548\uB0B4\uD574
+      \uB4DC\uB9BD\uB2C8\uB2E4"

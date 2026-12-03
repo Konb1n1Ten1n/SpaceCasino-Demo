@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Friend_Dialogue_Description
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Friend_Dialogue_Description
+  translations:
+  - language: 0
+    text: "\u300C\u62DB\u5F85\u3059\u308B\u300D\uFF1A\u3042\u306A\u305F\u304C\u30DB\u30B9\u30C8\u306B\u306A\u308ASteam\u3067\u30D5\u30EC\u30F3\u30C9\u3092\u62DB\u5F85\u3057\u307E\u3059\u3002\u300C\u53C2\u52A0\u3059\u308B\u300D\uFF1A\u30D5\u30EC\u30F3\u30C9\u304B\u3089\u306E\u62DB\u5F85\u3092\u5F85\u3063\u3066\u53C2\u52A0\u3057\u307E\u3059\u3002"
+  - language: 1
+    text: 'Invite: become the host and invite friends via Steam. Join: wait for an
+      invitation from a friend.'
+  - language: 2
+    text: "\u9080\u8BF7\uFF1A\u4F60\u5C06\u6210\u4E3A\u4E3B\u673A\u5E76\u901A\u8FC7Steam\u9080\u8BF7\u597D\u53CB\u3002\u52A0\u5165\uFF1A\u7B49\u5F85\u597D\u53CB\u7684\u9080\u8BF7\u540E\u52A0\u5165\u3002"
+  - language: 3
+    text: "\u041F\u0440\u0438\u0433\u043B\u0430\u0441\u0438\u0442\u044C: \u0441\u0442\u0430\u043D\u044C\u0442\u0435
+      \u0445\u043E\u0441\u0442\u043E\u043C \u0438 \u043F\u0440\u0438\u0433\u043B\u0430\u0441\u0438\u0442\u0435
+      \u0434\u0440\u0443\u0437\u0435\u0439 \u0447\u0435\u0440\u0435\u0437 Steam.
+      \u041F\u0440\u0438\u0441\u043E\u0435\u0434\u0438\u043D\u0438\u0442\u044C\u0441\u044F:
+      \u0434\u043E\u0436\u0434\u0438\u0442\u0435\u0441\u044C \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u044F
+      \u0434\u0440\u0443\u0433\u0430."
+  - language: 4
+    text: "\uCD08\uB300\uD558\uAE30: \uB0B4\uAC00 \uD638\uC2A4\uD2B8\uAC00 \uB418\uC5B4
+      Steam\uC73C\uB85C \uCE5C\uAD6C\uB97C \uCD08\uB300\uD569\uB2C8\uB2E4. \uCC38\uAC00\uD558\uAE30:
+      \uCE5C\uAD6C\uC758 \uCD08\uB300\uB97C \uAE30\uB2E4\uB838\uB2E4\uAC00 \uCC38\uAC00\uD569\uB2C8\uB2E4."

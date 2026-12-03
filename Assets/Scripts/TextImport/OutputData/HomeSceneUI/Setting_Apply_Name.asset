@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Setting_Apply_Name
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: Setting_Apply_Name
+  translations:
+  - language: 0
+    text: "\u9069\u7528"
+  - language: 1
+    text: Apply
+  - language: 2
+    text: "\u5E94\u7528"
+  - language: 3
+    text: "\u041F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C"
+  - language: 4
+    text: "\uC801\uC6A9"

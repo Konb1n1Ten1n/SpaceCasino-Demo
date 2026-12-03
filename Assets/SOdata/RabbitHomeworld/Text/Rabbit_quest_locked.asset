@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Rabbit_quest_locked
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Rabbit_quest_locked
+  translations:
+  - language: 0
+    text: "\u983C\u307F\u4E8B\u306E\u5831\u544A\u3067\u89E3\u7981"
+  - language: 1
+    text: Unlocks after reporting the task
+  - language: 2
+    text: "\u62A5\u544A\u59D4\u6258\u5B8C\u6210\u540E\u89E3\u9501"
+  - language: 3
+    text: "\u041E\u0442\u043A\u0440\u043E\u0435\u0442\u0441\u044F \u043F\u043E\u0441\u043B\u0435
+      \u043E\u0442\u0447\u0451\u0442\u0430"
+  - language: 4
+    text: "\uBD80\uD0C1 \uC644\uB8CC \uBCF4\uACE0 \uC2DC \uAC1C\uBC29"

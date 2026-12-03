@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: House_Occupied
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: House_Occupied
+  translations:
+  - language: 0
+    text: "\u5BB6\u306E\u4E2D\u306B\u4EBA\u304C\u3044\u307E\u3059"
+  - language: 1
+    text: Someone is inside the house
+  - language: 2
+    text: "\u5C4B\u91CC\u6709\u4EBA"
+  - language: 3
+    text: "\u0412 \u0434\u043E\u043C\u0435 \u043A\u0442\u043E-\u0442\u043E \u0435\u0441\u0442\u044C"
+  - language: 4
+    text: "\uC9D1 \uC548\uC5D0 \uC0AC\uB78C\uC774 \uC788\uC2B5\uB2C8\uB2E4"

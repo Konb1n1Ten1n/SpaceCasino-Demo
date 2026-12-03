@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: BuildObj_Crystal_L_Name
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: BuildObj_Crystal_L_Name
+  translations:
+  - language: 0
+    text: "\u5927\u304D\u306A\u30AF\u30EA\u30B9\u30BF\u30EB"
+  - language: 1
+    text: Large crystal
+  - language: 2
+    text: "\u5927\u578B\u6C34\u6676"
+  - language: 3
+    text: "\u0411\u043E\u043B\u044C\u0448\u043E\u0439 \u043A\u0440\u0438\u0441\u0442\u0430\u043B\u043B"
+  - language: 4
+    text: "\uCEE4\uB2E4\uB780 \uD06C\uB9AC\uC2A4\uD0C8"

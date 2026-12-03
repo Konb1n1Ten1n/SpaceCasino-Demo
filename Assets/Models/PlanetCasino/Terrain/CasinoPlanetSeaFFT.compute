@@ -1,0 +1,322 @@
+// カジノ惑星の海（FFT版）のシミュレーション。
+// Tessendorf の FFT 海洋。Phillips スペクトルから初期振幅 h0(k) を作り、
+// 毎フレーム時間発展させて逆FFTし、変位・微分・泡（Jacobian）のマップを生成する。
+//
+// カスケードは 2 段（大うねり用の広いタイルと、ディテール用の細かいタイル）。
+// 作業バッファは Texture2DArray の 8 スライス（カスケード2 × 複素FFT4本）にまとめてあるので、
+// バタフライ 1 段につきディスパッチ 1 回で全スライスを同時に処理できる。
+//
+// スライスの割り当て: index = cascade * 4 + buffer
+//   buffer 0 : Dx  + i*Dz    水平変位
+//   buffer 1 : Dy  + i*Dxz   高さ ＋ Jacobian 交差項
+//   buffer 2 : Dyx + i*Dyz   傾き（解析的）
+//   buffer 3 : Dxx + i*Dzz   Jacobian 対角項
+
+#pragma kernel InitializeSpectrum
+#pragma kernel PackSpectrumConjugate
+#pragma kernel PrecomputeTwiddleFactors
+#pragma kernel UpdateSpectrumForFFT
+#pragma kernel HorizontalStepInverseFFT
+#pragma kernel VerticalStepInverseFFT
+#pragma kernel PermuteFFT
+#pragma kernel AssembleMaps
+
+static const float CASINO_SEA_PI = 3.1415926535897932384626433832795;
+static const float CASINO_SEA_G  = 9.81;
+
+// ── 共通パラメータ ───────────────────────────────────────────
+uint  _Size;            // N（256）
+uint  _LogSize;         // log2(N)（8）
+uint  _CascadeCount;    // 2
+
+float4 _LengthScales;   // 各カスケードのタイル長[m]。x=cascade0, y=cascade1
+float4 _CutoffsLow;     // 各カスケードが担当する波数の下限
+float4 _CutoffsHigh;    // 各カスケードが担当する波数の上限
+
+float  _Amplitude;              // Phillips の定数 A
+float  _WindSpeed;              // 風速[m/s]
+float2 _WindDirection;          // 正規化済みの風向（XZ平面）
+float  _Directionality;         // 風向への集中度（cos の指数）
+float  _BackwardSuppression;    // 逆風side の波を残す割合（0〜1）
+float  _SmallWaveLength;        // これ以下の波長を抑制する長さ[m]
+float  _WaterDepth;             // 有限深度の分散関係に使う水深[m]
+float  _RepeatTime;             // アニメーションが完全ループする周期[s]
+
+float  _SimulationTime;         // 経過時間[s]
+float  _DeltaTime;              // 前フレームからの経過[s]
+float  _Lambda;                 // 水平変位の強さ（choppiness）
+float  _FoamThreshold;          // Jacobian がこの値を下回ると泡が出る
+float  _FoamStrength;           // 泡の出やすさ
+float  _FoamDecay;              // 泡が消える速さ[1/s]
+
+uint   _Step;                   // バタフライの段
+uint   _PingPong;               // 0 なら Buffer→Ping、1 なら Ping→Buffer
+
+// ── リソース ─────────────────────────────────────────────────
+RWTexture2DArray<float4> _InitialSpectrum;  // rg = h0(k), ba = h0(-k)*
+RWTexture2DArray<float4> _WavesData;        // x=kx, y=1/|k|, z=kz, w=omega
+RWTexture2DArray<float2> _FourierBuffer;    // 作業バッファ（8スライス）
+RWTexture2DArray<float2> _FourierPing;      // ピンポン相手（8スライス）
+RWTexture2D<float4>      _TwiddleFactors;   // (twiddle.x, twiddle.y, indexA, indexB)
+
+RWTexture2DArray<float4> _Displacement;     // 出力: xyz = 変位[m]
+RWTexture2DArray<float4> _Derivatives;      // 出力: xy = 傾き, zw = Dxx, Dzz（λ適用済み）
+RWTexture2DArray<float2> _Turbulence;       // 出力: r = 泡の蓄積
+
+// ── 複素数ヘルパ ─────────────────────────────────────────────
+float2 ComplexMult(float2 a, float2 b)
+{
+    return float2(a.x * b.x - a.y * b.y, a.x * b.y + a.y * b.x);
+}
+
+// exp(a.x + i*a.y)
+float2 ComplexExp(float2 a)
+{
+    return float2(cos(a.y), sin(a.y)) * exp(a.x);
+}
+
+// ── 決定論的な擬似乱数（テクセルとカスケードから一意に決まる） ──
+uint WangHash(uint seed)
+{
+    seed = (seed ^ 61u) ^ (seed >> 16);
+    seed *= 9u;
+    seed = seed ^ (seed >> 4);
+    seed *= 0x27d4eb2du;
+    seed = seed ^ (seed >> 15);
+    return seed;
+}
+
+float RandomFloat01(inout uint state)
+{
+    state = WangHash(state);
+    return float(state) * (1.0 / 4294967296.0);
+}
+
+// 一様乱数2つを標準正規分布2つへ（Box-Muller）
+float2 UniformToGaussian(float u1, float u2)
+{
+    float radius = sqrt(-2.0 * log(max(u1, 1e-6)));
+    float theta = 2.0 * CASINO_SEA_PI * u2;
+    return float2(radius * cos(theta), radius * sin(theta));
+}
+
+// ── Phillips スペクトル ──────────────────────────────────────
+float PhillipsSpectrum(float2 waveVector, float waveNumber)
+{
+    // 風速で決まる最大波長
+    float largestWave = _WindSpeed * _WindSpeed / CASINO_SEA_G;
+    float k2 = waveNumber * waveNumber;
+    float k4 = k2 * k2;
+
+    float2 waveDirection = waveVector / max(waveNumber, 1e-6);
+    float alignment = dot(waveDirection, _WindDirection);
+
+    // 風向への集中。逆風側は完全に消さず _BackwardSuppression だけ残す
+    float directional = pow(abs(alignment), _Directionality);
+    if (alignment < 0.0)
+    {
+        directional *= _BackwardSuppression;
+    }
+
+    float spectrum = _Amplitude * exp(-1.0 / (k2 * largestWave * largestWave)) / k4 * directional;
+
+    // 微小波の抑制。これが無いと高周波が暴れて法線がざらつく
+    spectrum *= exp(-k2 * _SmallWaveLength * _SmallWaveLength);
+    return max(spectrum, 0.0);
+}
+
+// ── カーネル1: 初期スペクトル h0(k) と波数データを作る ───────
+[numthreads(8, 8, 1)]
+void InitializeSpectrum(uint3 id : SV_DispatchThreadID)
+{
+    uint cascade = id.z;
+    float lengthScale = _LengthScales[cascade];
+    float cutoffLow = _CutoffsLow[cascade];
+    float cutoffHigh = _CutoffsHigh[cascade];
+
+    float deltaK = 2.0 * CASINO_SEA_PI / lengthScale;
+    int halfSize = (int)_Size / 2;
+    float2 waveVector = float2((int)id.x - halfSize, (int)id.y - halfSize) * deltaK;
+    float waveNumber = length(waveVector);
+
+    // 分散関係（有限深度）。tanh の引数は飽和させて数値を安定させる
+    float omega = sqrt(CASINO_SEA_G * waveNumber * tanh(min(waveNumber * _WaterDepth, 20.0)));
+
+    // 位相を _RepeatTime で周期化する。これでアニメーションが完全にループする
+    float omegaStep = 2.0 * CASINO_SEA_PI / max(_RepeatTime, 1.0);
+    omega = floor(omega / omegaStep) * omegaStep;
+
+    _WavesData[id] = float4(waveVector.x, 1.0 / max(waveNumber, 1e-6), waveVector.y, omega);
+
+    // このカスケードの担当外の波数、および原点は捨てる
+    if (waveNumber <= cutoffLow || waveNumber > cutoffHigh || waveNumber < 1e-6)
+    {
+        _InitialSpectrum[id] = float4(0.0, 0.0, 0.0, 0.0);
+        return;
+    }
+
+    uint seed = id.x + _Size * id.y + _Size * _Size * cascade + 1u;
+    seed = WangHash(seed);
+    float u1 = RandomFloat01(seed);
+    float u2 = RandomFloat01(seed);
+    float2 gaussian = UniformToGaussian(u1, u2);
+
+    // h0(k) = (1/√2)(ξr + i ξi)√P(k) · Δk
+    float2 h0 = gaussian * sqrt(2.0 * PhillipsSpectrum(waveVector, waveNumber) * abs(deltaK) * abs(deltaK)) * 0.5;
+    _InitialSpectrum[id] = float4(h0.x, h0.y, 0.0, 0.0);
+}
+
+// ── カーネル2: h0(-k)* を BA へ詰める ────────────────────────
+[numthreads(8, 8, 1)]
+void PackSpectrumConjugate(uint3 id : SV_DispatchThreadID)
+{
+    float2 h0 = _InitialSpectrum[id].xy;
+    uint3 mirrored = uint3((_Size - id.x) % _Size, (_Size - id.y) % _Size, id.z);
+    float2 h0Mirrored = _InitialSpectrum[mirrored].xy;
+    _InitialSpectrum[id] = float4(h0.x, h0.y, h0Mirrored.x, -h0Mirrored.y);
+}
+
+// ── カーネル3: バタフライの係数と入力添字を事前計算する ──────
+// Dispatch(_LogSize, _Size / 2 / 8, 1) で呼ぶこと
+[numthreads(1, 8, 1)]
+void PrecomputeTwiddleFactors(uint3 id : SV_DispatchThreadID)
+{
+    uint blockSize = _Size >> (id.x + 1);
+    float2 multiplier = 2.0 * CASINO_SEA_PI * float2(0.0, 1.0) / _Size;
+    uint inputIndex = (2 * blockSize * (id.y / blockSize) + id.y % blockSize) % _Size;
+    float2 twiddle = ComplexExp(-multiplier * ((id.y / blockSize) * blockSize));
+
+    _TwiddleFactors[uint2(id.x, id.y)] =
+        float4(twiddle.x, twiddle.y, inputIndex, inputIndex + blockSize);
+    _TwiddleFactors[uint2(id.x, id.y + _Size / 2)] =
+        float4(-twiddle.x, -twiddle.y, inputIndex, inputIndex + blockSize);
+}
+
+// ── カーネル4: 時間発展させて4本の複素信号へ詰める ───────────
+[numthreads(8, 8, 1)]
+void UpdateSpectrumForFFT(uint3 id : SV_DispatchThreadID)
+{
+    uint cascade = id.z;
+    uint baseSlice = cascade * 4;
+
+    float4 wave = _WavesData[id];
+    float2 waveVector = float2(wave.x, wave.z);
+    float inverseWaveNumber = wave.y;
+    float omega = wave.w;
+
+    float4 initial = _InitialSpectrum[id];
+    float2 phase = ComplexExp(float2(0.0, omega * _SimulationTime));
+
+    // h(k,t) = h0(k)·e^{iωt} + h0*(-k)·e^{-iωt}
+    float2 h = ComplexMult(initial.xy, phase)
+             + ComplexMult(initial.zw, float2(phase.x, -phase.y));
+    float2 ih = float2(-h.y, h.x);
+
+    float2 displacementX = ih * waveVector.x * inverseWaveNumber;
+    float2 displacementY = h;
+    float2 displacementZ = ih * waveVector.y * inverseWaveNumber;
+
+    float2 displacementYdx = ih * waveVector.x;
+    float2 displacementYdz = ih * waveVector.y;
+    float2 displacementXdx = -h * waveVector.x * waveVector.x * inverseWaveNumber;
+    float2 displacementZdz = -h * waveVector.y * waveVector.y * inverseWaveNumber;
+    float2 displacementZdx = -h * waveVector.x * waveVector.y * inverseWaveNumber;
+
+    // 実信号2つを複素信号1つへ詰める（a + i·b の形にして1回のFFTで両方復元する）
+    _FourierBuffer[uint3(id.xy, baseSlice + 0)] = float2(
+        displacementX.x - displacementZ.y,
+        displacementX.y + displacementZ.x);
+    _FourierBuffer[uint3(id.xy, baseSlice + 1)] = float2(
+        displacementY.x - displacementZdx.y,
+        displacementY.y + displacementZdx.x);
+    _FourierBuffer[uint3(id.xy, baseSlice + 2)] = float2(
+        displacementYdx.x - displacementYdz.y,
+        displacementYdx.y + displacementYdz.x);
+    _FourierBuffer[uint3(id.xy, baseSlice + 3)] = float2(
+        displacementXdx.x - displacementZdz.y,
+        displacementXdx.y + displacementZdz.x);
+}
+
+// ── カーネル5: 横方向のバタフライ1段 ─────────────────────────
+[numthreads(8, 8, 1)]
+void HorizontalStepInverseFFT(uint3 id : SV_DispatchThreadID)
+{
+    float4 data = _TwiddleFactors[uint2(_Step, id.x)];
+    uint2 inputIndices = (uint2)data.zw;
+    float2 twiddle = float2(data.x, -data.y);
+
+    if (_PingPong == 0)
+    {
+        _FourierPing[id] =
+              _FourierBuffer[uint3(inputIndices.x, id.y, id.z)]
+            + ComplexMult(twiddle, _FourierBuffer[uint3(inputIndices.y, id.y, id.z)]);
+    }
+    else
+    {
+        _FourierBuffer[id] =
+              _FourierPing[uint3(inputIndices.x, id.y, id.z)]
+            + ComplexMult(twiddle, _FourierPing[uint3(inputIndices.y, id.y, id.z)]);
+    }
+}
+
+// ── カーネル6: 縦方向のバタフライ1段 ─────────────────────────
+[numthreads(8, 8, 1)]
+void VerticalStepInverseFFT(uint3 id : SV_DispatchThreadID)
+{
+    float4 data = _TwiddleFactors[uint2(_Step, id.y)];
+    uint2 inputIndices = (uint2)data.zw;
+    float2 twiddle = float2(data.x, -data.y);
+
+    if (_PingPong == 0)
+    {
+        _FourierPing[id] =
+              _FourierBuffer[uint3(id.x, inputIndices.x, id.z)]
+            + ComplexMult(twiddle, _FourierBuffer[uint3(id.x, inputIndices.y, id.z)]);
+    }
+    else
+    {
+        _FourierBuffer[id] =
+              _FourierPing[uint3(id.x, inputIndices.x, id.z)]
+            + ComplexMult(twiddle, _FourierPing[uint3(id.x, inputIndices.y, id.z)]);
+    }
+}
+
+// ── カーネル7: 符号の入れ替え（周波数原点をテクスチャ中心へ戻す） ──
+[numthreads(8, 8, 1)]
+void PermuteFFT(uint3 id : SV_DispatchThreadID)
+{
+    _FourierBuffer[id] = _FourierBuffer[id] * (1.0 - 2.0 * ((id.x + id.y) % 2));
+}
+
+// ── カーネル8: 出力マップを組み立てる ────────────────────────
+[numthreads(8, 8, 1)]
+void AssembleMaps(uint3 id : SV_DispatchThreadID)
+{
+    uint cascade = id.z;
+    uint baseSlice = cascade * 4;
+
+    float2 dxdz   = _FourierBuffer[uint3(id.xy, baseSlice + 0)];
+    float2 dydxz  = _FourierBuffer[uint3(id.xy, baseSlice + 1)];
+    float2 dyxdyz = _FourierBuffer[uint3(id.xy, baseSlice + 2)];
+    float2 dxxdzz = _FourierBuffer[uint3(id.xy, baseSlice + 3)];
+
+    float lambda = _Lambda;
+
+    // xyz = 変位[m]。水平成分にだけ choppiness を掛ける
+    _Displacement[id] = float4(lambda * dxdz.x, dydxz.x, lambda * dxdz.y, 0.0);
+
+    // xy = 高さ場の傾き、zw = 水平変位の対角微分（λ適用済み）
+    _Derivatives[id] = float4(dyxdyz.x, dyxdyz.y, lambda * dxxdzz.x, lambda * dxxdzz.y);
+
+    // Jacobian が小さいほど「折り畳まれている」＝波が砕けている
+    float jacobian =
+          (1.0 + lambda * dxxdzz.x) * (1.0 + lambda * dxxdzz.y)
+        - (lambda * dydxz.y) * (lambda * dydxz.y);
+
+    float foamNow = saturate(-(jacobian - _FoamThreshold) * _FoamStrength);
+    float previous = _Turbulence[id].r;
+    float decayed = max(previous - _FoamDecay * _DeltaTime, 0.0);
+
+    // 泡は瞬時に立ち上がり、ゆっくり消える
+    _Turbulence[id] = float2(max(decayed, foamNow), jacobian);
+}

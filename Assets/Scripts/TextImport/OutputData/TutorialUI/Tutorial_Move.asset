@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Tutorial_Move
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Tutorial_Move
+  translations:
+  - language: 0
+    text: "\u60D1\u661F\u3092\u6B69\u3044\u3066\u307F\u3088\u3046"
+  - language: 1
+    text: Take a walk around the planet
+  - language: 2
+    text: "\u5728\u661F\u7403\u4E0A\u8D70\u8D70\u770B"
+  - language: 3
+    text: "\u041F\u0440\u043E\u0433\u0443\u043B\u044F\u0439\u0442\u0435\u0441\u044C
+      \u043F\u043E \u043F\u043B\u0430\u043D\u0435\u0442\u0435"
+  - language: 4
+    text: "\uD589\uC131\uC744 \uAC78\uC5B4 \uBCF4\uC790"

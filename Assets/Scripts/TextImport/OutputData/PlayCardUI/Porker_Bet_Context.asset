@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Porker_Bet_Context
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: Porker_Bet_Raise_Context
+  translations:
+  - language: 0
+    text: "\u3053\u306E\u30E9\u30A6\u30F3\u30C9\u3067\u6700\u521D\u306B\u30C1\u30C3\u30D7\u3092\u8CED\u3051\u308B"
+  - language: 1
+    text: First chip bet of the round
+  - language: 2
+    text: "\u672C\u8F6E\u7B2C\u4E00\u4E2A\u7B79\u7801\u4E0B\u6CE8"
+  - language: 3
+    text: "\u041F\u0435\u0440\u0432\u0430\u044F \u0441\u0442\u0430\u0432\u043A\u0430
+      \u043D\u0430 \u0444\u0438\u0448\u043A\u0438 \u0432 \u044D\u0442\u043E\u043C
+      \u0440\u0430\u0443\u043D\u0434\u0435"
+  - language: 4
+    text: "\uC774 \uB77C\uC6B4\uB4DC\uC5D0\uC11C \uBA3C\uC800 \uCE69\uC744 \uBCA0\uD305\uD569\uB2C8\uB2E4"

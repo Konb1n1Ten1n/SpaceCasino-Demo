@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: ChinchiroRerollPromptFormat
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: ChinchiroRerollPromptFormat
+  translations:
+  - language: 0
+    text: "\u632F\u308A\u76F4\u3057 {0}/{1}"
+  - language: 1
+    text: Reroll {0}/{1}
+  - language: 2
+    text: "\u91CD\u63B7 {0}/{1}"
+  - language: 3
+    text: "\u041F\u043E\u0432\u0442\u043E\u0440\u043D\u044B\u0435 \u0431\u0440\u043E\u0441\u043A\u0438
+      {0}/{1}"
+  - language: 4
+    text: "\uB2E4\uC2DC \uAD74\uB9AC\uAE30 {0}/{1}"

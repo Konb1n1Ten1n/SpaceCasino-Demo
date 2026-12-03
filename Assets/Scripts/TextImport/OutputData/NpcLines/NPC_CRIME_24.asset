@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: NPC_CRIME_24
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: NPC_CRIME_24
+  translations:
+  - language: 0
+    text: "\u4F11\u61A9\u6642\u9593\u3092\u8D85\u904E\u3057\u305F\u7F6A"
+  - language: 1
+    text: The crime of exceeding break time
+  - language: 2
+    text: "\u8D85\u65F6\u4F11\u606F\u7F6A"
+  - language: 3
+    text: "\u041F\u0440\u0435\u0432\u044B\u0448\u0435\u043D\u0438\u0435 \u0432\u0440\u0435\u043C\u0435\u043D\u0438
+      \u043F\u0435\u0440\u0435\u0440\u044B\u0432\u0430"
+  - language: 4
+    text: "\uD734\uC2DD \uC2DC\uAC04\uC744 \uCD08\uACFC\uD55C \uC8C4"

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17bddcefceb84ee4ca0f878caae1916b, type: 3}
+  m_Name: BgmDataSO
+  m_EditorClassIdentifier: Assembly-CSharp::BgmDataSO
+  _entries:
+  - _type: 1
+    _clip: {fileID: 8300000, guid: 0dc66ec385c465b4c962ea6f90e7c2e3, type: 3}
+    _volumeScale: 1
+  - _type: 2
+    _clip: {fileID: 8300000, guid: 4ac4a5bb36ad28244a80d1d62bcd51ec, type: 3}
+    _volumeScale: 0.8071755
+  - _type: 3
+    _clip: {fileID: 8300000, guid: c4ef0fbf6dba47a4794db4f9a80ace34, type: 3}
+    _volumeScale: 0.447318

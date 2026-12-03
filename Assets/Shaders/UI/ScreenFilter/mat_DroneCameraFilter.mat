@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: mat_DroneCameraFilter
+  m_Shader: {fileID: 4800000, guid: aa10c0de5c1a4b0e9a3f2d6c8b7e100a, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BandIntensity: 0.01
+    - _BandSpeed: 0.3
+    - _BandWidth: 0.16
+    - _ColorMask: 15
+    - _GrainFps: 24
+    - _GrainIntensity: 0.005
+    - _GrainSize: 4.29
+    - _MarkerInset: 26
+    - _MarkerLength: 79.5
+    - _MarkerThickness: 3.43
+    - _ScanlineDrift: 6
+    - _ScanlineIntensity: 0.094
+    - _ScanlineSpacing: 3
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _VignetteIntensity: 0.365
+    - _VignetteRoundness: 2.6
+    - _VignetteSmoothness: 0.45
+    m_Colors:
+    - _MarkerColor: {r: 1, g: 0.77370155, b: 0.5490196, a: 0}
+    - _VignetteColor: {r: 0, g: 0.01, b: 0.02, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

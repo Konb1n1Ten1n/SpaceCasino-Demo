@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: ChinchiroRollPromptLabel
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: ChinchiroRollPromptLabel
+  translations:
+  - language: 0
+    text: "\u30B5\u30A4\u30B3\u30ED\u3092\u632F\u308B"
+  - language: 1
+    text: Roll the dice
+  - language: 2
+    text: "\u63B7\u9AB0\u5B50"
+  - language: 3
+    text: "\u0411\u0440\u043E\u0441\u0438\u0442\u044C \u043A\u0443\u0431\u0438\u043A"
+  - language: 4
+    text: "\uC8FC\uC0AC\uC704 \uB358\uC9C0\uAE30"

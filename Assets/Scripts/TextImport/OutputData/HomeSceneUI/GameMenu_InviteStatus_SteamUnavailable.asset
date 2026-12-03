@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: GameMenu_InviteStatus_SteamUnavailable
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: GameMenu_InviteStatus_SteamUnavailable
+  translations:
+  - language: 0
+    text: "Steam\u306B\u63A5\u7D9A\u3067\u304D\u307E\u305B\u3093\u3002Steam\u30AF\u30E9\u30A4\u30A2\u30F3\u30C8\u3092\u78BA\u8A8D\u3057\u3066\u304F\u3060\u3055\u3044"
+  - language: 1
+    text: Cannot connect to Steam. Check the Steam client
+  - language: 2
+    text: "\u65E0\u6CD5\u8FDE\u63A5\u5230 Steam\u3002\u8BF7\u68C0\u67E5 Steam \u5BA2\u6237\u7AEF"
+  - language: 3
+    text: "\u041D\u0435\u0442 \u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u044F
+      \u043A Steam. \u041F\u0440\u043E\u0432\u0435\u0440\u044C\u0442\u0435 \u043A\u043B\u0438\u0435\u043D\u0442
+      Steam"
+  - language: 4
+    text: "Steam\uC5D0 \uC5F0\uACB0\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4. Steam
+      \uD074\uB77C\uC774\uC5B8\uD2B8\uB97C \uD655\uC778\uD574 \uC8FC\uC138\uC694"

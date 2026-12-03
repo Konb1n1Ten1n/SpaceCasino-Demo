@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70363aa1898b56442bde545268c7c89d, type: 3}
+  m_Name: PandangoData
+  m_EditorClassIdentifier: SpaceCasino.Runtime::NpcDataSO
+  NpcId: npcid_pandango
+  NameJP: "\u30D1\u30F3\u30C0\u30F3\u30B4"
+  NameEN: Pandango
+  NameCN: "\u718A\u732B\u56E2\u5B50"
+  NameRU: "\u041F\u0430\u043D\u0434\u0430\u043D\u0433\u043E"
+  NameKO: "\uD310\uB2F9\uACE0"
+  NpcPrefab: {fileID: 8339694277766771643, guid: fb920206fdb5de24daf08a0609487e7a, type: 3}
+  MoveSpeed: 0.5031447
+  Condition: {fileID: 11400000, guid: b85cb2f4a3920af4fadff5bcb49d4e65, type: 2}
+  DialogueCsv: {fileID: 4900000, guid: f399eb0be5d364f43975a6c33ec00d6c, type: 3}
+  AnimParamIsWalk: isWalk
+  AnimParamIsTiredWalk: isTiredWalk
+  AnimParamIsTired: isTired
+  AnimParamHappy: Happy
+  AnimParamCapture: Capture
+  MiningIcon: {fileID: 21300000, guid: 998a889292786f64bba9b3e2ec8addb3, type: 3}
+  CrimeTextData: {fileID: 11400000, guid: 6aa46c99cd37f334e88e3a5bc93d729e, type: 2}
+  MinChip: 40
+  MaxChip: 50
+  MinDurationSec: 100
+  MaxDurationSec: 120
+  MinLifespanHour: 48
+  MaxLifespanHour: 56
+  MinLifespanMin: 0
+  MaxLifespanMin: 59
+  MinLifespanSec: 0
+  MaxLifespanSec: 59
+  MiningDialogueJP: "\u3061\u3087\u3063\u3068\u4F11\u61A9\u3057\u3066\u3082\u3044\u3044\uFF1F
+    \u304A\u3082\u3061\u307F\u305F\u3044\u306B\u529B\u304C\u629C\u3051\u3066\u304D\u305F\u3088\u3002"
+  MiningDialogueEN: May I take a break? I feel as soft as mochi.
+  MiningDialogueCN: 
+  MiningDialogueRU: 
+  MiningDialogueKO: 

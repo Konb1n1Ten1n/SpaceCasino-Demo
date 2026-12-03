@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: NPC_CRIME_08
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: NPC_CRIME_08
+  translations:
+  - language: 0
+    text: "\u8A31\u53EF\u306A\u304F\u4F11\u606F\u3092\u6C42\u3081\u305F\u7F6A"
+  - language: 1
+    text: The crime of requesting a break without permission
+  - language: 2
+    text: "\u672A\u7ECF\u8BB8\u53EF\u8981\u6C42\u4F11\u606F\u7684\u7F6A"
+  - language: 3
+    text: "\u041F\u0440\u0435\u0441\u0442\u0443\u043F\u043B\u0435\u043D\u0438\u0435,
+      \u0437\u0430\u043A\u043B\u044E\u0447\u0430\u044E\u0449\u0435\u0435\u0441\u044F
+      \u0432 \u0442\u043E\u043C, \u0447\u0442\u043E \u0431\u0435\u0437 \u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u0438\u044F
+      \u043F\u043E\u0442\u0440\u0435\u0431\u043E\u0432\u0430\u043B \u043F\u0435\u0440\u0435\u0440\u044B\u0432\u0430"
+  - language: 4
+    text: "\uD5C8\uAC00 \uC5C6\uC774 \uD734\uC2DD\uC744 \uC694\uAD6C\uD55C \uC8C4"

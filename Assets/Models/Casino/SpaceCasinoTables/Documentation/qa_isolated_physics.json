@@ -1,0 +1,2031 @@
+{
+    "unity": "6000.3.19f1",
+    "timestep": 0.008333333767950535,
+    "imports": [
+        {
+            "file": "SC_PlayCard_Collision.fbx",
+            "body": "static",
+            "meshes": 1,
+            "colliders": 1,
+            "triangles": 784,
+            "passed": true
+        },
+        {
+            "file": "SC_Roulette_Collision.fbx",
+            "body": "static",
+            "meshes": 3,
+            "colliders": 3,
+            "triangles": 3588,
+            "passed": true
+        },
+        {
+            "file": "SC_Chinchiro_Collision.fbx",
+            "body": "static",
+            "meshes": 1,
+            "colliders": 1,
+            "triangles": 796,
+            "passed": true
+        },
+        {
+            "file": "SC_RouletteRotor_Collision.fbx",
+            "body": "dynamic_rotor",
+            "meshes": 88,
+            "colliders": 88,
+            "triangles": 2376,
+            "passed": true
+        },
+        {
+            "file": "SC_ChinchiroBowl_Collision.fbx",
+            "body": "dynamic_bowl",
+            "meshes": 97,
+            "colliders": 97,
+            "triangles": 1852,
+            "passed": true
+        },
+        {
+            "file": "SC_RouletteBall_Collision.fbx",
+            "body": "dynamic_ball",
+            "meshes": 1,
+            "colliders": 1,
+            "triangles": 80,
+            "passed": true
+        },
+        {
+            "file": "SC_ChinchiroDie1_Collision.fbx",
+            "body": "dynamic_die",
+            "meshes": 1,
+            "colliders": 1,
+            "triangles": 108,
+            "passed": true
+        },
+        {
+            "file": "SC_ChinchiroDie2_Collision.fbx",
+            "body": "dynamic_die",
+            "meshes": 1,
+            "colliders": 1,
+            "triangles": 108,
+            "passed": true
+        },
+        {
+            "file": "SC_ChinchiroDie3_Collision.fbx",
+            "body": "dynamic_die",
+            "meshes": 1,
+            "colliders": 1,
+            "triangles": 108,
+            "passed": true
+        }
+    ],
+    "roulette": [
+        {
+            "name": "rest_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177528291940689,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0017097563249990345,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 0,
+            "final_position": [
+                0.6122541427612305,
+                1.0649995803833008,
+                -0.00825522467494011
+            ]
+        },
+        {
+            "name": "rest_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21776729822158814,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0023071966134011747,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 32,
+            "final_position": [
+                0.6151057481765747,
+                1.0649995803833008,
+                0.025257067754864694
+            ]
+        },
+        {
+            "name": "rest_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772807836532594,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012551365653052927,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 15,
+            "final_position": [
+                0.624028742313385,
+                1.0649995803833008,
+                0.06057879701256752
+            ]
+        },
+        {
+            "name": "rest_3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.217767596244812,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.002307184739038348,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 19,
+            "final_position": [
+                0.6406557559967041,
+                1.0649995803833008,
+                0.09757085144519806
+            ]
+        },
+        {
+            "name": "rest_4",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772807836532594,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012532611144706607,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 4,
+            "final_position": [
+                0.6593064069747925,
+                1.0649995803833008,
+                0.12516367435455323
+            ]
+        },
+        {
+            "name": "rest_5",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21776758134365083,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.002309647388756275,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 21,
+            "final_position": [
+                0.6873069405555725,
+                1.0649995803833008,
+                0.15450353920459748
+            ]
+        },
+        {
+            "name": "rest_6",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177281528711319,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012571013066917658,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 2,
+            "final_position": [
+                0.7176100015640259,
+                1.0649995803833008,
+                0.17647798359394074
+            ]
+        },
+        {
+            "name": "rest_7",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177281379699707,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012579060858115554,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 25,
+            "final_position": [
+                0.7469026446342468,
+                1.0649995803833008,
+                0.19124704599380494
+            ]
+        },
+        {
+            "name": "rest_8",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772818267345429,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012568214442580939,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 17,
+            "final_position": [
+                0.782109260559082,
+                1.0649995803833008,
+                0.2023959457874298
+            ]
+        },
+        {
+            "name": "rest_9",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772803366184236,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.001254678820259869,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 34,
+            "final_position": [
+                0.8186911344528198,
+                1.0649995803833008,
+                0.20743413269519807
+            ]
+        },
+        {
+            "name": "rest_10",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21776746213436128,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0023053332697600128,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 6,
+            "final_position": [
+                0.8592156767845154,
+                1.0649995803833008,
+                0.20579877495765687
+            ]
+        },
+        {
+            "name": "rest_11",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21776705980300904,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0023045786656439306,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 27,
+            "final_position": [
+                0.8922654986381531,
+                1.0649995803833008,
+                0.19867557287216187
+            ]
+        },
+        {
+            "name": "rest_12",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772806346416474,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012564754579216242,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 13,
+            "final_position": [
+                0.9261691570281982,
+                1.0649995803833008,
+                0.18533815443515778
+            ]
+        },
+        {
+            "name": "rest_13",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772810816764832,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012595419539138675,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 36,
+            "final_position": [
+                0.9577984809875488,
+                1.0649995803833008,
+                0.16627554595470429
+            ]
+        },
+        {
+            "name": "rest_14",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177295684814453,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.001280968077480793,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 11,
+            "final_position": [
+                0.9886025190353394,
+                1.0649995803833008,
+                0.13916903734207154
+            ]
+        },
+        {
+            "name": "rest_15",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177281528711319,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012530331732705236,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 30,
+            "final_position": [
+                1.0115423202514649,
+                1.0649995803833008,
+                0.11019953340291977
+            ]
+        },
+        {
+            "name": "rest_16",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177671492099762,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.002307517221197486,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 8,
+            "final_position": [
+                1.0290769338607789,
+                1.0649995803833008,
+                0.07826607674360275
+            ]
+        },
+        {
+            "name": "rest_17",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772843599319459,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012585556833073497,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 23,
+            "final_position": [
+                1.040172815322876,
+                1.0649995803833008,
+                0.046859949827194217
+            ]
+        },
+        {
+            "name": "rest_18",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772843599319459,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012532167602330447,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 10,
+            "final_position": [
+                1.0467585325241089,
+                1.0649995803833008,
+                0.010528041049838066
+            ]
+        },
+        {
+            "name": "rest_19",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772848069667817,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012554189888760448,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 5,
+            "final_position": [
+                1.046758770942688,
+                1.0649995803833008,
+                -0.030526017770171167
+            ]
+        },
+        {
+            "name": "rest_20",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177296280860901,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012827030150219799,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 24,
+            "final_position": [
+                1.0401779413223267,
+                1.0649995803833008,
+                -0.06684552878141403
+            ]
+        },
+        {
+            "name": "rest_21",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772849559783936,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012616105377674103,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 16,
+            "final_position": [
+                1.0275415182113648,
+                1.0649995803833008,
+                -0.10155892372131348
+            ]
+        },
+        {
+            "name": "rest_22",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21776683628559113,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.002303074114024639,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 33,
+            "final_position": [
+                1.009538173675537,
+                1.0649995803833008,
+                -0.13324135541915894
+            ]
+        },
+        {
+            "name": "rest_23",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21776679158210755,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.002305887173861265,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 1,
+            "final_position": [
+                0.986128032207489,
+                1.0649995803833008,
+                -0.16181044280529023
+            ]
+        },
+        {
+            "name": "rest_24",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21776680648326875,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.002304706024006009,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 20,
+            "final_position": [
+                0.9607498645782471,
+                1.0649995803833008,
+                -0.18414606153964997
+            ]
+        },
+        {
+            "name": "rest_25",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177286148071289,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012644458329305053,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 14,
+            "final_position": [
+                0.9261765480041504,
+                1.0649995803833008,
+                -0.20533514022827149
+            ]
+        },
+        {
+            "name": "rest_26",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772915124893189,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012724165571853519,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 31,
+            "final_position": [
+                0.8957186341285706,
+                1.0649995803833008,
+                -0.21757419407367707
+            ]
+        },
+        {
+            "name": "rest_27",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177518606185913,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0016895182197913528,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 9,
+            "final_position": [
+                0.8559138774871826,
+                1.0649995803833008,
+                -0.22620441019535066
+            ]
+        },
+        {
+            "name": "rest_28",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772925555706025,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012764170533046127,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 22,
+            "final_position": [
+                0.8187076449394226,
+                1.0649995803833008,
+                -0.22743622958660127
+            ]
+        },
+        {
+            "name": "rest_29",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772809326648713,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.001256298623047769,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 18,
+            "final_position": [
+                0.7821087837219238,
+                1.0649995803833008,
+                -0.22239576280117036
+            ]
+        },
+        {
+            "name": "rest_30",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21775232255458833,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0016993392491713167,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 29,
+            "final_position": [
+                0.7471868395805359,
+                1.0649995803833008,
+                -0.21139031648635865
+            ]
+        },
+        {
+            "name": "rest_31",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21775132417678834,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0016817342257127166,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 7,
+            "final_position": [
+                0.7173380255699158,
+                1.0649995803833008,
+                -0.1963408887386322
+            ]
+        },
+        {
+            "name": "rest_32",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772833168506623,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012596016749739647,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 28,
+            "final_position": [
+                0.6846076250076294,
+                1.0649995803833008,
+                -0.17207001149654389
+            ]
+        },
+        {
+            "name": "rest_33",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21777108311653138,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.002356239128857851,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 12,
+            "final_position": [
+                0.6596165299415588,
+                1.0649995803833008,
+                -0.14562346041202546
+            ]
+        },
+        {
+            "name": "rest_34",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177673727273941,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0023072015028446914,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 35,
+            "final_position": [
+                0.6391257643699646,
+                1.0649995803833008,
+                -0.1148315891623497
+            ]
+        },
+        {
+            "name": "rest_35",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.21772852540016175,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012620618799701334,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 3,
+            "final_position": [
+                0.6240302324295044,
+                1.0649995803833008,
+                -0.08058450371026993
+            ]
+        },
+        {
+            "name": "rest_36",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.258333444595337,
+            "radius_m": 0.2177293598651886,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.0012794336071237922,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 26,
+            "final_position": [
+                0.6157588958740234,
+                1.0649995803833008,
+                -0.04881793260574341
+            ]
+        },
+        {
+            "name": "rolling_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.7500001192092896,
+            "radius_m": 0.22272175550460816,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.004991841968148947,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 7,
+            "final_position": [
+                0.7108255624771118,
+                1.0649995803833008,
+                -0.19815535843372346
+            ]
+        },
+        {
+            "name": "rolling_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.5500001907348635,
+            "radius_m": 0.2400958091020584,
+            "height_m": 0.03799855709075928,
+            "speed_m_s": 0.00923295971006155,
+            "rotor_angle_deg": 4.546450614929199,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 32,
+            "final_position": [
+                0.8995726108551025,
+                1.0649985074996949,
+                0.21979479491710664
+            ]
+        },
+        {
+            "name": "rolling_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 3.5583336353302,
+            "radius_m": 0.24014049768447877,
+            "height_m": 0.03799939155578613,
+            "speed_m_s": 0.001540248398669064,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 13,
+            "final_position": [
+                0.5926988124847412,
+                1.0649993419647217,
+                -0.04681864380836487
+            ]
+        },
+        {
+            "name": "rolling_3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.9250000715255738,
+            "radius_m": 0.2401549369096756,
+            "height_m": 0.037998318672180179,
+            "speed_m_s": 0.00000861992248246679,
+            "rotor_angle_deg": 8.524734497070313,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 22,
+            "final_position": [
+                0.7002798914909363,
+                1.0649982690811158,
+                0.19210663437843324
+            ]
+        },
+        {
+            "name": "rolling_4",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.7250001430511475,
+            "radius_m": 0.21769197285175324,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.00043737460509873927,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 30,
+            "final_position": [
+                1.0112407207489014,
+                1.0649995803833008,
+                0.11058852821588516
+            ]
+        },
+        {
+            "name": "rolling_5",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 3.200000286102295,
+            "radius_m": 0.24010205268859864,
+            "height_m": 0.037998199462890628,
+            "speed_m_s": 0.011741497553884983,
+            "rotor_angle_deg": 4.546450614929199,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 15,
+            "final_position": [
+                1.0043174028396607,
+                1.0649981498718262,
+                0.15511339902877809
+            ]
+        },
+        {
+            "name": "rolling_6",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.1000001430511476,
+            "radius_m": 0.24014531075954438,
+            "height_m": 0.037999868392944339,
+            "speed_m_s": 0.000014638257198384963,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 30,
+            "final_position": [
+                0.7177091240882874,
+                1.0649998188018799,
+                0.20227466523647309
+            ]
+        },
+        {
+            "name": "rolling_7",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 3.9750001430511476,
+            "radius_m": 0.24010291695594788,
+            "height_m": 0.03799867630004883,
+            "speed_m_s": 0.009256324730813504,
+            "rotor_angle_deg": 8.524734497070313,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 14,
+            "final_position": [
+                1.0153058767318726,
+                1.0649986267089844,
+                0.1426798403263092
+            ]
+        },
+        {
+            "name": "rolling_8",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.1083333492279054,
+            "radius_m": 0.21766318380832673,
+            "height_m": 0.037999629974365237,
+            "speed_m_s": 0.000003686343461595243,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 18,
+            "final_position": [
+                0.7879500985145569,
+                1.0649995803833008,
+                -0.2235628068447113
+            ]
+        },
+        {
+            "name": "rolling_9",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.4083335399627687,
+            "radius_m": 0.24010901153087617,
+            "height_m": 0.03799784183502197,
+            "speed_m_s": 0.006170718465000391,
+            "rotor_angle_deg": 4.546450614929199,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 27,
+            "final_position": [
+                1.0567786693572999,
+                1.0649977922439576,
+                -0.08889082819223404
+            ]
+        },
+        {
+            "name": "rolling_10",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.616666793823242,
+            "radius_m": 0.2401161640882492,
+            "height_m": 0.03799796104431152,
+            "speed_m_s": 0.002062618499621749,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 35,
+            "final_position": [
+                0.9775403738021851,
+                1.064997911453247,
+                -0.19944025576114655
+            ]
+        },
+        {
+            "name": "rolling_11",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.9000000953674318,
+            "radius_m": 0.24015165865421296,
+            "height_m": 0.03799903392791748,
+            "speed_m_s": 0.0001598991802893579,
+            "rotor_angle_deg": 8.524734497070313,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 8,
+            "final_position": [
+                0.5898863077163696,
+                1.064998984336853,
+                -0.014271024614572525
+            ]
+        },
+        {
+            "name": "boundary_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.516666889190674,
+            "radius_m": 0.2401297390460968,
+            "height_m": 0.037998318672180179,
+            "speed_m_s": 0.003561791032552719,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 7,
+            "final_position": [
+                1.045356035232544,
+                1.0649982690811158,
+                -0.11622647941112519
+            ]
+        },
+        {
+            "name": "boundary_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.5333335399627687,
+            "radius_m": 0.24012848734855653,
+            "height_m": 0.03799784183502197,
+            "speed_m_s": 0.0037232739850878717,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 3,
+            "final_position": [
+                0.9328793883323669,
+                1.0649977922439576,
+                -0.2269735485315323
+            ]
+        },
+        {
+            "name": "boundary_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.5333335399627687,
+            "radius_m": 0.2401285022497177,
+            "height_m": 0.03799784183502197,
+            "speed_m_s": 0.0037344868760555984,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 15,
+            "final_position": [
+                0.7737342119216919,
+                1.0649977922439576,
+                -0.24344348907470704
+            ]
+        },
+        {
+            "name": "boundary_3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.7250001430511476,
+            "radius_m": 0.24012328684329987,
+            "height_m": 0.037998318672180179,
+            "speed_m_s": 0.004306660499423742,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 2,
+            "final_position": [
+                0.655960202217102,
+                1.0649982690811158,
+                -0.1754368543624878
+            ]
+        },
+        {
+            "name": "boundary_4",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.7166666984558107,
+            "radius_m": 0.24011556804180146,
+            "height_m": 0.03799903392791748,
+            "speed_m_s": 0.005222772713750601,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 6,
+            "final_position": [
+                0.5906265377998352,
+                1.064998984336853,
+                -0.028863776475191118
+            ]
+        },
+        {
+            "name": "boundary_5",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.2250001430511476,
+            "radius_m": 0.24009975790977479,
+            "height_m": 0.037999868392944339,
+            "speed_m_s": 0.012756680138409138,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 23,
+            "final_position": [
+                0.7816541194915772,
+                1.0649998188018799,
+                0.22518199682235719
+            ]
+        },
+        {
+            "name": "boundary_6",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.5833334922790529,
+            "radius_m": 0.2401074320077896,
+            "height_m": 0.03800010681152344,
+            "speed_m_s": 0.006291370373219252,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 10,
+            "final_position": [
+                0.7771258354187012,
+                1.065000057220459,
+                0.2242133617401123
+            ]
+        },
+        {
+            "name": "boundary_7",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 2.2250001430511476,
+            "radius_m": 0.2400997132062912,
+            "height_m": 0.03799915313720703,
+            "speed_m_s": 0.0127309774979949,
+            "rotor_angle_deg": 4.5466227531433109,
+            "sleep_threshold": 9.999999974752428e-7,
+            "pocket": 14,
+            "final_position": [
+                1.04972243309021,
+                1.0649991035461426,
+                0.08679834008216858
+            ]
+        }
+    ],
+    "dice": [
+        {
+            "name": "throw_0_die_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.3333333730697632,
+            "radius_m": 0.018817972391843797,
+            "height_m": 0.04950004816055298,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.01870376616716385,
+                0.9755000472068787,
+                0.002070076297968626
+            ]
+        },
+        {
+            "name": "throw_0_die_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.3333333730697632,
+            "radius_m": 0.07844925671815872,
+            "height_m": 0.04949980974197388,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.033112574368715289,
+                0.9754998087882996,
+                0.07111851871013642
+            ]
+        },
+        {
+            "name": "throw_0_die_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.3333333730697632,
+            "radius_m": 0.08482404053211212,
+            "height_m": 0.049522459506988528,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.03475204482674599,
+                0.9755224585533142,
+                -0.07737837731838227
+            ]
+        },
+        {
+            "name": "throw_1_die_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.125,
+            "radius_m": 0.0390450656414032,
+            "height_m": 0.04950058460235596,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.020104074850678445,
+                0.9755005836486816,
+                0.03347152844071388
+            ]
+        },
+        {
+            "name": "throw_1_die_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.125,
+            "radius_m": 0.0736146867275238,
+            "height_m": 0.049501776695251468,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.0019116876646876336,
+                0.9755017757415772,
+                0.07358986139297486
+            ]
+        },
+        {
+            "name": "throw_1_die_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.125,
+            "radius_m": 0.08893462270498276,
+            "height_m": 0.05230671167373657,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.006327691022306681,
+                0.9783067107200623,
+                -0.08870922774076462
+            ]
+        },
+        {
+            "name": "throw_2_die_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.183333396911621,
+            "radius_m": 0.03003913350403309,
+            "height_m": 0.04950833320617676,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.016098443418741227,
+                0.9755083322525024,
+                0.025361184030771257
+            ]
+        },
+        {
+            "name": "throw_2_die_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.183333396911621,
+            "radius_m": 0.06240680813789368,
+            "height_m": 0.04950118064880371,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.005736354738473892,
+                0.9755011796951294,
+                0.06214261054992676
+            ]
+        },
+        {
+            "name": "throw_2_die_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.183333396911621,
+            "radius_m": 0.08977943658828736,
+            "height_m": 0.05358409881591797,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.0059787072241306309,
+                0.9795840978622437,
+                -0.08958014100790024
+            ]
+        },
+        {
+            "name": "throw_3_die_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.1500000953674317,
+            "radius_m": 0.08819714933633805,
+            "height_m": 0.05344265699386597,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.02335989847779274,
+                0.9794426560401917,
+                0.08504735678434372
+            ]
+        },
+        {
+            "name": "throw_3_die_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.1500000953674317,
+            "radius_m": 0.05285739153623581,
+            "height_m": 0.04950016736984253,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.022335605695843698,
+                0.9755001664161682,
+                0.04790641367435455
+            ]
+        },
+        {
+            "name": "throw_3_die_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.1500000953674317,
+            "radius_m": 0.08455869555473328,
+            "height_m": 0.051058411598205569,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.007640339899808168,
+                0.9770584106445313,
+                -0.08421281725168228
+            ]
+        },
+        {
+            "name": "throw_4_die_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.3666667938232422,
+            "radius_m": 0.08010848611593247,
+            "height_m": 0.04950004816055298,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.005016960669308901,
+                0.9755000472068787,
+                0.07995123416185379
+            ]
+        },
+        {
+            "name": "throw_4_die_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.3666667938232422,
+            "radius_m": 0.03476554900407791,
+            "height_m": 0.0494999885559082,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.013734295964241028,
+                0.9754999876022339,
+                0.03193763270974159
+            ]
+        },
+        {
+            "name": "throw_4_die_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.3666667938232422,
+            "radius_m": 0.07936763763427735,
+            "height_m": 0.0494999885559082,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.00044947161222808063,
+                0.9754999876022339,
+                -0.07936636358499527
+            ]
+        },
+        {
+            "name": "throw_5_die_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.408333420753479,
+            "radius_m": 0.08800482749938965,
+            "height_m": 0.053481996059417728,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.012043246999382973,
+                0.9794819951057434,
+                0.08717688918113709
+            ]
+        },
+        {
+            "name": "throw_5_die_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.408333420753479,
+            "radius_m": 0.04162456840276718,
+            "height_m": 0.049549996852874759,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.035661038011312488,
+                0.9755499958992004,
+                -0.021468468010425569
+            ]
+        },
+        {
+            "name": "throw_5_die_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.408333420753479,
+            "radius_m": 0.08242332935333252,
+            "height_m": 0.049517035484313968,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.03892108425498009,
+                0.9755170345306397,
+                -0.07265503704547882
+            ]
+        },
+        {
+            "name": "throw_6_die_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.2083333730697632,
+            "radius_m": 0.0692981407046318,
+            "height_m": 0.04949682950973511,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.013665573671460152,
+                0.9754968285560608,
+                0.06793735921382904
+            ]
+        },
+        {
+            "name": "throw_6_die_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.2083333730697632,
+            "radius_m": 0.08194523304700852,
+            "height_m": 0.0494999885559082,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.059654444456100467,
+                0.9754999876022339,
+                -0.05618157237768173
+            ]
+        },
+        {
+            "name": "throw_6_die_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.2083333730697632,
+            "radius_m": 0.03459756821393967,
+            "height_m": 0.0494999885559082,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.032857682555913928,
+                0.9754999876022339,
+                -0.01083348598331213
+            ]
+        },
+        {
+            "name": "throw_7_die_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.1500000953674317,
+            "radius_m": 0.06118370592594147,
+            "height_m": 0.04946446418762207,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.013824570924043656,
+                0.9754644632339478,
+                0.059601400047540668
+            ]
+        },
+        {
+            "name": "throw_7_die_1",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.1500000953674317,
+            "radius_m": 0.05015411227941513,
+            "height_m": 0.04949444532394409,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.012940827757120133,
+                0.9754944443702698,
+                -0.0484558567404747
+            ]
+        },
+        {
+            "name": "throw_7_die_2",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 1.1500000953674317,
+            "radius_m": 0.0497739352285862,
+            "height_m": 0.049507200717926028,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.03627021238207817,
+                0.9755071997642517,
+                -0.03408689424395561
+            ]
+        }
+    ],
+    "tables": [
+        {
+            "name": "SC_PlayCard_0_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0440000295639039,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -1.1987140169367195e-9,
+                1.0440000295639039,
+                -1.1750671546906233e-9
+            ]
+        },
+        {
+            "name": "SC_PlayCard_0.8_0.3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0440000295639039,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.800000011920929,
+                1.0440000295639039,
+                -0.30000001192092898
+            ]
+        },
+        {
+            "name": "SC_PlayCard_-0.8_0.3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0440000295639039,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.800000011920929,
+                1.0440000295639039,
+                -0.30000001192092898
+            ]
+        },
+        {
+            "name": "SC_PlayCard_0.8_-0.3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0440000295639039,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.800000011920929,
+                1.0440000295639039,
+                0.30000001192092898
+            ]
+        },
+        {
+            "name": "SC_PlayCard_-0.8_-0.3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0440000295639039,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.800000011920929,
+                1.0440000295639039,
+                0.30000001192092898
+            ]
+        },
+        {
+            "name": "SC_Roulette_0.52_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0509999990463257,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.5199999809265137,
+                1.0509999990463257,
+                2.4883775040507318e-9
+            ]
+        },
+        {
+            "name": "SC_Roulette_1_0.3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0509999990463257,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.9999999403953552,
+                1.0509999990463257,
+                -0.30000001192092898
+            ]
+        },
+        {
+            "name": "SC_Roulette_0.15_0.3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0509999990463257,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.15000000596046449,
+                1.0509999990463257,
+                -0.30000001192092898
+            ]
+        },
+        {
+            "name": "SC_Roulette_1_-0.3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0509999990463257,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.9999999403953552,
+                1.0509999990463257,
+                0.30000001192092898
+            ]
+        },
+        {
+            "name": "SC_Roulette_0.15_-0.3",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 1.0509999990463257,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.15000000596046449,
+                1.0509999990463257,
+                0.30000001192092898
+            ]
+        },
+        {
+            "name": "SC_Chinchiro_0_0",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 0.9440000057220459,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                9.809809853322804e-9,
+                0.9440000057220459,
+                1.2732925824820996e-11
+            ]
+        },
+        {
+            "name": "SC_Chinchiro_0.5_0.15",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 0.9440000057220459,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.5,
+                0.9440000057220459,
+                -0.15000000596046449
+            ]
+        },
+        {
+            "name": "SC_Chinchiro_-0.5_0.15",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 0.9440000057220459,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.5,
+                0.9440000057220459,
+                -0.15000000596046449
+            ]
+        },
+        {
+            "name": "SC_Chinchiro_0.5_-0.15",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 0.9440000057220459,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                -0.5,
+                0.9440000057220459,
+                0.15000000596046449
+            ]
+        },
+        {
+            "name": "SC_Chinchiro_-0.5_-0.15",
+            "passed": true,
+            "ball_sleeping": false,
+            "time_s": 0.0,
+            "radius_m": 0.0,
+            "height_m": 0.9440000057220459,
+            "speed_m_s": 0.0,
+            "rotor_angle_deg": 0.0,
+            "sleep_threshold": 0.0,
+            "pocket": 0,
+            "final_position": [
+                0.5,
+                0.9440000057220459,
+                0.15000000596046449
+            ]
+        }
+    ],
+    "bowls": [
+        {
+            "name": "drop_0",
+            "passed": true,
+            "kinematic_motion": false,
+            "dice_satisfied": 3,
+            "time_s": 1.100000023841858,
+            "max_bowl_travel_m": 0.08007451146841049,
+            "max_bowl_tilt_deg": 7.2070441246032719,
+            "final_bowl_position": [
+                0.0031604506075382234,
+                0.9260004162788391,
+                -0.0014136838726699353
+            ]
+        },
+        {
+            "name": "drop_1",
+            "passed": true,
+            "kinematic_motion": false,
+            "dice_satisfied": 3,
+            "time_s": 1.2000000476837159,
+            "max_bowl_travel_m": 0.1000760942697525,
+            "max_bowl_tilt_deg": 6.323380470275879,
+            "final_bowl_position": [
+                0.0015778245870023966,
+                0.9259999394416809,
+                -0.0035663072485476734
+            ]
+        },
+        {
+            "name": "drop_2",
+            "passed": true,
+            "kinematic_motion": false,
+            "dice_satisfied": 3,
+            "time_s": 1.2166666984558106,
+            "max_bowl_travel_m": 0.1200195774435997,
+            "max_bowl_tilt_deg": 8.767191886901856,
+            "final_bowl_position": [
+                -0.0006143540958873928,
+                0.9260008335113525,
+                -0.0020856750197708608
+            ]
+        },
+        {
+            "name": "drop_3",
+            "passed": true,
+            "kinematic_motion": false,
+            "dice_satisfied": 3,
+            "time_s": 1.3333333730697632,
+            "max_bowl_travel_m": 0.1400875449180603,
+            "max_bowl_tilt_deg": 11.64616584777832,
+            "final_bowl_position": [
+                -0.0020986569579690696,
+                0.9260000586509705,
+                -0.004487227648496628
+            ]
+        },
+        {
+            "name": "slide_0",
+            "passed": true,
+            "kinematic_motion": false,
+            "dice_satisfied": 3,
+            "time_s": 1.1500000953674317,
+            "max_bowl_travel_m": 0.014992589130997658,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.014991980977356434,
+                0.9259999990463257,
+                -0.000023619939383934252
+            ]
+        },
+        {
+            "name": "slide_1",
+            "passed": true,
+            "kinematic_motion": false,
+            "dice_satisfied": 3,
+            "time_s": 1.0250000953674317,
+            "max_bowl_travel_m": 0.015453984029591084,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                -0.015453113242983818,
+                0.9260000586509705,
+                0.00015168068057391793
+            ]
+        },
+        {
+            "name": "slide_2",
+            "passed": true,
+            "kinematic_motion": false,
+            "dice_satisfied": 3,
+            "time_s": 1.033333420753479,
+            "max_bowl_travel_m": 0.014962621033191681,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.014961669221520424,
+                0.9260000586509705,
+                -0.00001743580105539877
+            ]
+        },
+        {
+            "name": "slide_3",
+            "passed": true,
+            "kinematic_motion": false,
+            "dice_satisfied": 3,
+            "time_s": 0.9250000715255737,
+            "max_bowl_travel_m": 0.015385402366518975,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                -0.015384349040687085,
+                0.9260001182556152,
+                0.00014935116632841527
+            ]
+        },
+        {
+            "name": "carry_0",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 3.8500001430511476,
+            "max_bowl_travel_m": 0.08819829672574997,
+            "max_bowl_tilt_deg": 7.999933242797852,
+            "final_bowl_position": [
+                -0.017601564526557924,
+                0.9260007739067078,
+                -0.000027422483981354162
+            ]
+        },
+        {
+            "name": "carry_1",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 3.891666889190674,
+            "max_bowl_travel_m": 0.08819829672574997,
+            "max_bowl_tilt_deg": 9.999909400939942,
+            "final_bowl_position": [
+                -0.017613697797060014,
+                0.9260008335113525,
+                0.000010756622032204177
+            ]
+        },
+        {
+            "name": "carry_2",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 3.891666889190674,
+            "max_bowl_travel_m": 0.08819829672574997,
+            "max_bowl_tilt_deg": 11.999910354614258,
+            "final_bowl_position": [
+                -0.017431223765015603,
+                0.9260000586509705,
+                -0.00000972731413639849
+            ]
+        },
+        {
+            "name": "pour_0",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 3.741666793823242,
+            "max_bowl_travel_m": 1.1920928955078126e-7,
+            "max_bowl_tilt_deg": 120.00000762939453,
+            "final_bowl_position": [
+                0.0,
+                1.3199999332427979,
+                0.0
+            ]
+        },
+        {
+            "name": "wall_0",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 1.3583333492279053,
+            "max_bowl_travel_m": 0.0,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.0,
+                1.1799999475479127,
+                0.0
+            ]
+        },
+        {
+            "name": "wall_1",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 1.2333333492279053,
+            "max_bowl_travel_m": 0.0,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.0,
+                1.1799999475479127,
+                0.0
+            ]
+        },
+        {
+            "name": "wall_2",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 1.225000023841858,
+            "max_bowl_travel_m": 0.0,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.0,
+                1.1799999475479127,
+                0.0
+            ]
+        },
+        {
+            "name": "wall_3",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 1.3250000476837159,
+            "max_bowl_travel_m": 0.0,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.0,
+                1.1799999475479127,
+                0.0
+            ]
+        },
+        {
+            "name": "wall_4",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 1.283333420753479,
+            "max_bowl_travel_m": 0.0,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.0,
+                1.1799999475479127,
+                0.0
+            ]
+        },
+        {
+            "name": "wall_5",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 1.283333420753479,
+            "max_bowl_travel_m": 0.0,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.0,
+                1.1799999475479127,
+                0.0
+            ]
+        },
+        {
+            "name": "wall_6",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 1.558333396911621,
+            "max_bowl_travel_m": 0.0,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.0,
+                1.1799999475479127,
+                0.0
+            ]
+        },
+        {
+            "name": "wall_7",
+            "passed": true,
+            "kinematic_motion": true,
+            "dice_satisfied": 3,
+            "time_s": 1.4666666984558106,
+            "max_bowl_travel_m": 0.0,
+            "max_bowl_tilt_deg": 0.0,
+            "final_bowl_position": [
+                0.0,
+                1.1799999475479127,
+                0.0
+            ]
+        }
+    ],
+    "missing_floor_control": {
+        "name": "missing_pocket_floor",
+        "passed": false,
+        "ball_sleeping": true,
+        "time_s": 12.008334159851075,
+        "radius_m": 0.23000001907348634,
+        "height_m": 0.01900005340576172,
+        "speed_m_s": 0.0,
+        "rotor_angle_deg": 0.0,
+        "sleep_threshold": 9.999999974752428e-7,
+        "pocket": -1,
+        "final_position": [
+            0.5999999642372131,
+            1.0460000038146973,
+            -0.009999999776482582
+        ]
+    },
+    "missing_bowl_wall_control": {
+        "name": "wall_0_missing_walls",
+        "passed": false,
+        "kinematic_motion": true,
+        "dice_satisfied": 0,
+        "time_s": 12.008334159851075,
+        "max_bowl_travel_m": 0.0,
+        "max_bowl_tilt_deg": 0.0,
+        "final_bowl_position": [
+            0.0,
+            1.1799999475479127,
+            0.0
+        ]
+    },
+    "errors": [],
+    "passed": true
+}

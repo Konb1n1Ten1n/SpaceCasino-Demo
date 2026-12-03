@@ -1,0 +1,2849 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8246885404689329812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: SN-12
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 88
+  BuildObjPrefab: {fileID: 1270878557087452896, guid: e2d94b7ffda400f05099028e82d87994, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 2106fec0d53f14d82dc71e2c8d428f8c, type: 3}
+  BuildObjNameText: {fileID: -5828404182469873546}
+  BuildObjDescriptionText: {fileID: 218338844654534213}
+  Rarity: 2
+  Price: 480
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3
+--- !u!114 &-8067713249797870455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: description_7
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_description_7
+  translations:
+  - language: 0
+    text: "\u9577\u3055\u306E\u9055\u3046\u7BA1\u3092\u675F\u306D\u305F\u9053\u5177\u3002\u98A8\u304C\u901A\u308B\u3068\u97F3\u304C\u5909\u308F\u308B\u3002"
+  - language: 1
+    text: Pipes of different lengths in a single frame. Their notes change as the
+      wind passes through.
+  - language: 2
+    text: "\u628A\u957F\u77ED\u4E0D\u540C\u7684\u7BA1\u5B50\u56FA\u5B9A\u5728\u4E00\u8D77\uFF0C\u98CE\u5439\u8FC7\u65F6\u97F3\u8C03\u4F1A\u53D8\u3002"
+  - language: 3
+    text: "\u0422\u0440\u0443\u0431\u044B \u0440\u0430\u0437\u043D\u043E\u0439 \u0434\u043B\u0438\u043D\u044B
+      \u0432 \u043E\u0434\u043D\u043E\u0439 \u0440\u0430\u043C\u0435. \u041A\u043E\u0433\u0434\u0430
+      \u043F\u0440\u043E\u0445\u043E\u0434\u0438\u0442 \u0432\u0435\u0442\u0435\u0440,
+      \u0438\u0445 \u0437\u0432\u0443\u0447\u0430\u043D\u0438\u0435 \u043C\u0435\u043D\u044F\u0435\u0442\u0441\u044F."
+  - language: 4
+    text: "\uAE38\uC774\uAC00 \uB2E4\uB978 \uAD00\uC744 \uBB36\uC740 \uB3C4\uAD6C.
+      \uBC14\uB78C\uC774 \uC9C0\uB098\uAC00\uBA74 \uC18C\uB9AC\uAC00 \uB2EC\uB77C\uC9C4\uB2E4."
+--- !u!114 &-7879110132566526097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: description_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_description_1
+  translations:
+  - language: 0
+    text: "\u539A\u3044\u7E01\u306E\u77F3\u9262\u3002\u4E2D\u306B\u6696\u77F3\u3092\u7F6E\u3044\u3066\u624B\u3092\u6E29\u3081\u308B\u3002"
+  - language: 1
+    text: A thick-rimmed bowl. Set a warmstone inside to warm your hands.
+  - language: 2
+    text: "\u539A\u6CBF\u77F3\u94B5\uFF0C\u91CC\u9762\u653E\u4E0A\u6696\u77F3\u5C31\u80FD\u6696\u624B\u3002"
+  - language: 3
+    text: "\u0427\u0430\u0448\u0430 \u0441 \u0442\u043E\u043B\u0441\u0442\u044B\u043C
+      \u043A\u0440\u0430\u0435\u043C. \u041F\u043E\u043B\u043E\u0436\u0438 \u0432\u043D\u0443\u0442\u0440\u044C
+      \u0442\u0451\u043F\u043B\u044B\u0439 \u043A\u0430\u043C\u0435\u043D\u044C,
+      \u0447\u0442\u043E\u0431\u044B \u0441\u043E\u0433\u0440\u0435\u0442\u044C \u0440\u0443\u043A\u0438."
+  - language: 4
+    text: "\uAC00\uC7A5\uC790\uB9AC\uAC00 \uB450\uAEBC\uC6B4 \uB3CC\uADF8\uB987.
+      \uC628\uAE30\uB3CC\uC744 \uC548\uC5D0 \uB193\uC73C\uBA74 \uC190\uC744 \uB370\uC6B0\uAE30
+      \uC88B\uB2E4."
+--- !u!114 &-7283976482444175769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: description_3
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_description_3
+  translations:
+  - language: 0
+    text: "\u8EAB\u652F\u5EA6\u306E\u5E03\u3084\u9053\u5177\u3092\u307E\u3068\u3081\u3066\u7F6E\u3051\u308B\u4F4E\u3044\u53F0\u3002"
+  - language: 1
+    text: A low bench that keeps cloths and grooming tools together.
+  - language: 2
+    text: "\u7528\u6765\u6446\u653E\u64E6\u5E03\u548C\u62A4\u7406\u5DE5\u5177\u7684\u77EE\u53F0\u3002"
+  - language: 3
+    text: "\u041D\u0438\u0437\u043A\u0438\u0439 \u0441\u0442\u043E\u043B\u0438\u043A
+      \u0434\u043B\u044F \u0442\u043A\u0430\u043D\u0438 \u0438 \u043F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u043D\u043E\u0441\u0442\u0435\u0439
+      \u0434\u043B\u044F \u0443\u0445\u043E\u0434\u0430."
+  - language: 4
+    text: "\uC190\uC9C8\uC6A9 \uCC9C\uACFC \uB3C4\uAD6C\uB97C \uD55C\uACF3\uC5D0
+      \uB193\uC744 \uC218 \uC788\uB294 \uB0AE\uC740 \uC791\uC5C5\uB300."
+--- !u!114 &-7219441721271562213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_3_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_3_0
+  translations:
+  - language: 0
+    text: "\u663C\u524D\u306F\u6905\u5B50\u306B\u65E5\u304C\u5F53\u305F\u3063\u3066\u3044\u305F\u3002\u5E03\u3092\u53D6\u308A\u306B\u623B\u3063\u305F\u9593\u306B\u3001\u65E5\u306A\u305F\u306F\u5E8A\u3078\u79FB\u3063\u3066\u3044\u305F\u3002"
+  - language: 1
+    text: Before noon the chair was in the sun. By the time I fetched my cloth, the
+      sunny patch had moved to the floor.
+  - language: 2
+    text: "\u5348\u524D\u6905\u5B50\u8FD8\u6652\u5F97\u5230\u592A\u9633\u3002\u56DE\u53BB\u62FF\u5757\u5E03\u7684\u5DE5\u592B\uFF0C\u9633\u5149\u5C31\u632A\u5230\u4E86\u5730\u677F\u4E0A\u3002"
+  - language: 3
+    text: "\u0414\u043E \u043F\u043E\u043B\u0443\u0434\u043D\u044F \u0441\u043E\u043B\u043D\u0446\u0435
+      \u0441\u0432\u0435\u0442\u0438\u043B\u043E \u043D\u0430 \u043A\u0440\u0435\u0441\u043B\u043E.
+      \u041F\u043E\u043A\u0430 \u044F \u0441\u0445\u043E\u0434\u0438\u043B \u0437\u0430
+      \u0442\u043A\u0430\u043D\u044C\u044E, \u043F\u044F\u0442\u043D\u043E \u043F\u0435\u0440\u0435\u0431\u0440\u0430\u043B\u043E\u0441\u044C
+      \u043D\u0430 \u043F\u043E\u043B."
+  - language: 4
+    text: "\uC815\uC624 \uC804\uC5D0\uB294 \uC758\uC790\uC5D0 \uBCD5\uC774 \uB4E4\uC5C8\uB2E4.
+      \uCC9C\uC744 \uAC00\uC9C0\uB7EC \uB2E4\uB140\uC624\uB294 \uC0AC\uC774 \uD587\uBCD5\uC774
+      \uBC14\uB2E5\uC73C\uB85C \uC62E\uACA8 \uAC14\uB2E4."
+--- !u!114 &-7073358067258788631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: name_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_name_0
+  translations:
+  - language: 0
+    text: "\u6696\u77F3\u5BDD\u5E8A"
+  - language: 1
+    text: Warmstone Bed
+  - language: 2
+    text: "\u6696\u77F3\u5367\u5E8A"
+  - language: 3
+    text: "\u041B\u0435\u0436\u0430\u043D\u043A\u0430 \u0441 \u0442\u0451\u043F\u043B\u044B\u043C
+      \u043A\u0430\u043C\u043D\u0435\u043C"
+  - language: 4
+    text: "\uC628\uAE30\uB3CC \uC7A0\uC790\uB9AC"
+--- !u!114 &-7021707302047607460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: SN-14
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 90
+  BuildObjPrefab: {fileID: 7817681898803564636, guid: 85c7b4d182a8008d9ab79d384c6348b6, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 791e97932999432346f3849a0f460a10, type: 3}
+  BuildObjNameText: {fileID: -159635152833242987}
+  BuildObjDescriptionText: {fileID: -8067713249797870455}
+  Rarity: 1
+  Price: 400
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3
+--- !u!114 &-6833728930260818395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: shop1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_shop1
+  translations:
+  - language: 0
+    text: "\u9C57\u306E\u624B\u5165\u308C\u5E97"
+  - language: 1
+    text: Scale Care Shop
+  - language: 2
+    text: "\u9CDE\u7247\u62A4\u7406\u5E97"
+  - language: 3
+    text: "\u041B\u0430\u0432\u043A\u0430 \u0443\u0445\u043E\u0434\u0430 \u0437\u0430
+      \u0447\u0435\u0448\u0443\u0451\u0439"
+  - language: 4
+    text: "\uBE44\uB298 \uC190\uC9C8\uC810"
+--- !u!114 &-6650334255648498246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest0_3
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest0_3
+  translations:
+  - language: 0
+    text: "\u3042\u306E\u5E97\u306F\u5915\u65B9\u304C\u51B7\u3048\u308B\u304B\u3089\u306D\u3002\u6696\u77F3\u3092\u904B\u3076\u7C60\u3082\u5E97\u306B\u4E26\u3079\u3066\u304A\u3044\u305F\u3088"
+  - language: 1
+    text: That shop gets cold in the evening. I put a warmstone basket up for sale,
+      too.
+  - language: 2
+    text: "\u90A3\u5BB6\u5E97\u4E00\u5230\u508D\u665A\u5C31\u51B7\u3002\u6211\u4E5F\u628A\u8FD0\u6696\u77F3\u7684\u7BEE\u5B50\u6446\u51FA\u6765\u5356\u4E86\u3002"
+  - language: 3
+    text: "\u041A \u0432\u0435\u0447\u0435\u0440\u0443 \u0432 \u0442\u043E\u0439
+      \u043B\u0430\u0432\u043A\u0435 \u0445\u043E\u043B\u043E\u0434\u043D\u043E.
+      \u042F \u0432\u044B\u0441\u0442\u0430\u0432\u0438\u043B \u043D\u0430 \u043F\u0440\u043E\u0434\u0430\u0436\u0443
+      \u0438 \u043A\u043E\u0440\u0437\u0438\u043D\u0443 \u0434\u043B\u044F \u0442\u0451\u043F\u043B\u044B\u0445
+      \u043A\u0430\u043C\u043D\u0435\u0439."
+  - language: 4
+    text: "\uADF8 \uAC00\uAC8C\uB294 \uC800\uB141\uC774\uBA74 \uCD94\uC6CC\uC838\uC694.
+      \uC628\uAE30\uB3CC\uC744 \uB098\uB974\uB294 \uBC14\uAD6C\uB2C8\uB3C4 \uC9C4\uC5F4\uD574
+      \uB480\uC5B4\uC694."
+--- !u!114 &-6538916150906341270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_4_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_4_2
+  translations:
+  - language: 0
+    text: "\u8377\u7269\u3092\u7F6E\u3044\u3066\u3044\u3063\u305F\u6905\u5B50\u306E\u4E0B\u306B\u3001\u5C0F\u7BB1\u3092\u6B8B\u3057\u305F\u3002\u898B\u3064\u3051\u305F\u5BA2\u306F\u6301\u3063\u3066\u3044\u3063\u3066\u3044\u3044\u3002"
+  - language: 1
+    text: I left a small box under the stool where the parcel was set down. A guest
+      who finds it may take it.
+  - language: 2
+    text: "\u5305\u88F9\u653E\u8FC7\u7684\u51F3\u5B50\u5E95\u4E0B\u7559\u4E86\u4E2A\u5C0F\u76D2\u3002\u54EA\u4F4D\u5BA2\u4EBA\u627E\u5230\u4E86\u5C31\u62FF\u8D70\u5427\u3002"
+  - language: 3
+    text: "\u041F\u043E\u0434 \u0442\u0430\u0431\u0443\u0440\u0435\u0442\u043E\u043C,
+      \u0433\u0434\u0435 \u043B\u0435\u0436\u0430\u043B\u0430 \u043F\u043E\u0441\u044B\u043B\u043A\u0430,
+      \u043E\u0441\u0442\u0430\u0432\u0438\u043B \u043A\u043E\u0440\u043E\u0431\u043E\u0447\u043A\u0443.
+      \u041A\u0442\u043E \u0438\u0437 \u0433\u043E\u0441\u0442\u0435\u0439 \u043D\u0430\u0439\u0434\u0451\u0442,
+      \u043F\u0443\u0441\u0442\u044C \u0431\u0435\u0440\u0451\u0442."
+  - language: 4
+    text: "\uC9D0\uC744 \uC62C\uB824 \uB450\uC5C8\uB358 \uC758\uC790 \uC544\uB798\uC5D0
+      \uC791\uC740 \uC0C1\uC790\uB97C \uB0A8\uACBC\uB2E4. \uCC3E\uC740 \uC190\uB2D8\uC740
+      \uAC00\uC838\uAC00\uB3C4 \uB41C\uB2E4."
+--- !u!114 &-6308527342836538463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_3_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_3_2
+  translations:
+  - language: 0
+    text: "\u7D50\u5C40\u3001\u5915\u65B9\u307E\u3067\u6696\u77F3\u306E\u305D\u3070\u306B\u3044\u305F\u3002\u98A8\u304C\u5F31\u307E\u308B\u9803\u306B\u306F\u3001\u3059\u3063\u304B\u308A\u7720\u6C17\u3082\u629C\u3051\u3066\u3044\u305F\u3002"
+  - language: 1
+    text: In the end I stayed by the warmstone until evening. By the time the wind
+      eased, I was wide awake.
+  - language: 2
+    text: "\u6700\u540E\u5728\u6696\u77F3\u8FB9\u5F85\u5230\u4E86\u508D\u665A\u3002\u7B49\u98CE\u5C0F\u4E86\uFF0C\u778C\u7761\u4E5F\u5168\u6CA1\u4E86\u3002"
+  - language: 3
+    text: "\u0412 \u0438\u0442\u043E\u0433\u0435 \u043F\u0440\u043E\u0441\u0438\u0434\u0435\u043B
+      \u0443 \u0442\u0451\u043F\u043B\u043E\u0433\u043E \u043A\u0430\u043C\u043D\u044F
+      \u0434\u043E \u0432\u0435\u0447\u0435\u0440\u0430. \u041A\u043E\u0433\u0434\u0430
+      \u0432\u0435\u0442\u0435\u0440 \u0441\u0442\u0438\u0445, \u0441\u043E\u043D
+      \u0443\u0436\u0435 \u043A\u0430\u043A \u0440\u0443\u043A\u043E\u0439 \u0441\u043D\u044F\u043B\u043E."
+  - language: 4
+    text: "\uACB0\uAD6D \uC800\uB141\uAE4C\uC9C0 \uC628\uAE30\uB3CC \uC606\uC5D0
+      \uC788\uC5C8\uB2E4. \uBC14\uB78C\uC774 \uC7A6\uC544\uB4E4 \uB54C\uCBE4\uC5D0\uB294
+      \uC7A0\uC774 \uB2E4 \uB2EC\uC544\uB0AC\uB2E4."
+--- !u!114 &-6295357396368890432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest_next_waymark
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest_next_waymark
+  translations:
+  - language: 0
+    text: "\u98A8\u9CF4\u308A\u5CA9\u9580\u3067\u67F1\u3092\u8ABF\u3079\u3001\u98A8\u306E\u69D8\u5B50\u3092\u78BA\u304B\u3081\u308B\u3002"
+  - language: 1
+    text: Inspect the pillar at the singing arch to check the wind.
+  - language: 2
+    text: "\u67E5\u770B\u9E23\u98CE\u77F3\u95E8\u7684\u67F1\u5B50\uFF0C\u4E86\u89E3\u98CE\u7684\u52A8\u9759\u3002"
+  - language: 3
+    text: "\u041E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0441\u0442\u043E\u043B\u0431
+      \u043F\u043E\u044E\u0449\u0435\u0439 \u0430\u0440\u043A\u0438 \u0438 \u0443\u0437\u043D\u0430\u0442\u044C,
+      \u043A\u0430\u043A \u0432\u0435\u0434\u0451\u0442 \u0441\u0435\u0431\u044F
+      \u0432\u0435\u0442\u0435\u0440."
+  - language: 4
+    text: "\uBC14\uB78C \uC6B0\uB294 \uBC14\uC704 \uBB38\uC5D0\uC11C \uAE30\uB465\uC744
+      \uC0B4\uD3B4\uBCF4\uACE0 \uBC14\uB78C\uC774 \uC5B4\uB5A4\uC9C0 \uD655\uC778\uD558\uC138\uC694."
+--- !u!114 &-6276567239396623944
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: traveler_offer_after
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_traveler_offer_after
+  translations:
+  - language: 0
+    text: "\u305D\u3063\u3061\u306E\u98A8\u3082\u805E\u3044\u3066\u307F\u305F\u3044\u306A\u3002\u30AA\u30A4\u30E9\u304C\u9078\u3093\u3060\u4ED5\u4E8B\u3092\u624B\u4F1D\u3063\u3066\u3001\u75B2\u308C\u305F\u3089\u3053\u3063\u3061\u3078\u5E30\u308B\u3088\u3002\u305D\u308C\u3067\u3088\u3051\u308C\u3070\u4E00\u7DD2\u306B\u884C\u3053\u3046"
+  - language: 1
+    text: I would like to hear your wind, too. I will choose the work I do and come
+      home when I need a rest. If that works for you, let us go together.
+  - language: 2
+    text: "\u6211\u4E5F\u60F3\u542C\u542C\u4F60\u90A3\u513F\u7684\u98CE\u3002\u6211\u4F1A\u6311\u81EA\u5DF1\u60F3\u505A\u7684\u4E8B\uFF0C\u7D2F\u4E86\u5C31\u56DE\u5BB6\u3002\u8981\u662F\u6CA1\u95EE\u9898\uFF0C\u5C31\u4E00\u8D77\u8D70\u5427\u3002"
+  - language: 3
+    text: "\u0425\u043E\u0447\u0443 \u043F\u043E\u0441\u043B\u0443\u0448\u0430\u0442\u044C
+      \u0438 \u0432\u0430\u0448 \u0432\u0435\u0442\u0435\u0440. \u0421\u0430\u043C
+      \u0432\u044B\u0431\u0435\u0440\u0443, \u0447\u0435\u043C \u043F\u043E\u043C\u043E\u0447\u044C,
+      \u0430 \u0443\u0441\u0442\u0430\u043D\u0443, \u0432\u0435\u0440\u043D\u0443\u0441\u044C
+      \u0434\u043E\u043C\u043E\u0439. \u0415\u0441\u043B\u0438 \u0441\u043E\u0433\u043B\u0430\u0441\u0435\u043D,
+      \u043F\u043E\u0439\u0434\u0451\u043C \u0432\u043C\u0435\u0441\u0442\u0435."
+  - language: 4
+    text: "\uADF8\uACF3 \uBC14\uB78C\uB3C4 \uB4E4\uC5B4 \uBCF4\uACE0 \uC2F6\uC5B4\uC694.
+      \uC81C\uAC00 \uACE0\uB978 \uC77C\uC744 \uB3D5\uACE0 \uD53C\uACE4\uD558\uBA74
+      \uC5EC\uAE30\uB85C \uB3CC\uC544\uC62C \uAC70\uC608\uC694. \uAD1C\uCC2E\uB2E4\uBA74
+      \uD568\uAED8 \uAC00\uC694."
+--- !u!114 &-6066059276269978257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest1_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest1_2
+  translations:
+  - language: 0
+    text: "\u305D\u306E\u7BB1\u3060\u3002\u3042\u3068\u3067\u3069\u3053\u306B\u3042\u3063\u305F\u304B\u805E\u304B\u305B\u3066\u304A\u304F\u308C"
+  - language: 1
+    text: That is the case. Tell me where you found it.
+  - language: 2
+    text: "\u5C31\u662F\u90A3\u4E2A\u7BB1\u5B50\u3002\u544A\u8BC9\u6211\u5728\u54EA\u513F\u627E\u5230\u7684\u5427\u3002"
+  - language: 3
+    text: "\u0412\u043E\u0442 \u043E\u043D, \u043C\u043E\u0439 \u044F\u0449\u0438\u043A.
+      \u0420\u0430\u0441\u0441\u043A\u0430\u0436\u0438, \u0433\u0434\u0435 \u0442\u044B
+      \u0435\u0433\u043E \u043D\u0430\u0448\u0451\u043B."
+  - language: 4
+    text: "\uADF8 \uC0C1\uC790\uAC00 \uB9DE\uC544\uC694. \uC5B4\uB514\uC11C \uCC3E\uC558\uB294\uC9C0
+      \uC774\uC57C\uAE30\uD574 \uC8FC\uC138\uC694."
+--- !u!114 &-5936532741914895629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: SN-15
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 91
+  BuildObjPrefab: {fileID: 4881934267474686376, guid: e8b4e49156cf3c0cf2b786fdbf21b6b8, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 39bf6cead0f2fea486138d6e6a6cc677, type: 3}
+  BuildObjNameText: {fileID: 1127413291745736588}
+  BuildObjDescriptionText: {fileID: -1386277492238090574}
+  Rarity: 2
+  Price: 600
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3
+--- !u!114 &-5828404182469873546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: name_5
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_name_5
+  translations:
+  - language: 0
+    text: "\u65E5\u306A\u305F\u4F11\u307F\u6905\u5B50"
+  - language: 1
+    text: Sunrest Chair
+  - language: 2
+    text: "\u5411\u9633\u4F11\u606F\u6905"
+  - language: 3
+    text: "\u041A\u0440\u0435\u0441\u043B\u043E \u0434\u043B\u044F \u043E\u0442\u0434\u044B\u0445\u0430
+      \u043D\u0430 \u0441\u043E\u043B\u043D\u0446\u0435"
+  - language: 4
+    text: "\uD587\uBCD5 \uD734\uC2DD \uC758\uC790"
+--- !u!114 &-5504360680333473778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest2_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest2_0
+  translations:
+  - language: 0
+    text: "\u5CA9\u9580\u3067\u98A8\u306E\u69D8\u5B50\u3092\u8ABF\u3079\u3066\u304D\u3066\u304F\u308C\u306A\u3044\u304B\u3044\uFF1F
+      \u67F1\u306E\u305D\u3070\u306A\u3089\u3088\u304F\u5206\u304B\u308B\u3088"
+  - language: 1
+    text: Would you check what the wind is doing at the stone arch? The pillar is
+      the best place to tell.
+  - language: 2
+    text: "\u80FD\u53BB\u77F3\u95E8\u770B\u770B\u98CE\u7684\u52A8\u9759\u5417\uFF1F\u5230\u77F3\u67F1\u65C1\u5C31\u77E5\u9053\u4E86\u3002"
+  - language: 3
+    text: "\u041F\u0440\u043E\u0432\u0435\u0440\u0438\u0448\u044C, \u043A\u0430\u043A
+      \u0432\u0435\u0434\u0451\u0442 \u0441\u0435\u0431\u044F \u0432\u0435\u0442\u0435\u0440
+      \u0443 \u043A\u0430\u043C\u0435\u043D\u043D\u043E\u0439 \u0430\u0440\u043A\u0438?
+      \u0423 \u0441\u0442\u043E\u043B\u0431\u0430 \u044D\u0442\u043E \u043B\u0443\u0447\u0448\u0435
+      \u0432\u0441\u0435\u0433\u043E \u0437\u0430\u043C\u0435\u0442\u043D\u043E."
+  - language: 4
+    text: "\uBC14\uC704 \uBB38\uC5D0\uC11C \uBC14\uB78C\uC774 \uC5B4\uB5A4\uC9C0
+      \uC0B4\uD3B4\uBD10 \uC904\uB798\uC694? \uAE30\uB465 \uACC1\uC5D0 \uAC00\uBA74
+      \uC798 \uC54C \uC218 \uC788\uC5B4\uC694."
+--- !u!114 &-5382150531167108227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: deliver_seeds
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_deliver_seeds
+  translations:
+  - language: 0
+    text: "\u6696\u77F3\u3092\u6E21\u3059"
+  - language: 1
+    text: Hand over the warmstone
+  - language: 2
+    text: "\u4EA4\u4ED8\u6696\u77F3"
+  - language: 3
+    text: "\u041F\u0435\u0440\u0435\u0434\u0430\u0442\u044C \u0442\u0451\u043F\u043B\u044B\u0439
+      \u043A\u0430\u043C\u0435\u043D\u044C"
+  - language: 4
+    text: "\uC628\uAE30\uB3CC \uAC74\uB124\uAE30"
+--- !u!114 &-5162245636810265501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_1_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_1_0
+  translations:
+  - language: 0
+    text: "\u5E03\u3092\u539A\u624B\u306B\u66FF\u3048\u305F\u3089\u3001\u80CC\u4E2D\u306E\u9C57\u306E\u9593\u306B\u7CF8\u304C\u6B8B\u3089\u306A\u304F\u306A\u3063\u305F\u3002"
+  - language: 1
+    text: A thicker cloth stopped threads from getting caught between the scales
+      on my back.
+  - language: 2
+    text: "\u6362\u4E86\u539A\u5E03\uFF0C\u80CC\u4E0A\u7684\u9CDE\u7247\u7F1D\u91CC\u5C31\u4E0D\u518D\u6302\u7EBF\u5934\u4E86\u3002"
+  - language: 3
+    text: "\u0421 \u0442\u043E\u043B\u0441\u0442\u043E\u0439 \u0442\u043A\u0430\u043D\u044C\u044E
+      \u043C\u0435\u0436\u0434\u0443 \u0447\u0435\u0448\u0443\u0439\u043A\u0430\u043C\u0438
+      \u043D\u0430 \u0441\u043F\u0438\u043D\u0435 \u0431\u043E\u043B\u044C\u0448\u0435
+      \u043D\u0435 \u043E\u0441\u0442\u0430\u0451\u0442\u0441\u044F \u043D\u0438\u0442\u043E\u043A."
+  - language: 4
+    text: "\uB450\uAEBC\uC6B4 \uCC9C\uC73C\uB85C \uBC14\uAFE8\uB354\uB2C8 \uB4F1
+      \uBE44\uB298 \uC0AC\uC774\uC5D0 \uC2E4\uBC25\uC774 \uB0A8\uC9C0 \uC54A\uC558\uB2E4."
+--- !u!114 &-5148644367100162521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_3
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_3
+  translations:
+  - language: 0
+    text: "\u5BDD\u5834\u6240\u63A2\u3057"
+  - language: 1
+    text: Looking for a nap spot
+  - language: 2
+    text: "\u627E\u5730\u65B9\u6253\u76F9"
+  - language: 3
+    text: "\u0413\u0434\u0435 \u0432\u0437\u0434\u0440\u0435\u043C\u043D\u0443\u0442\u044C"
+  - language: 4
+    text: "\uB0AE\uC7A0 \uC790\uB9AC \uCC3E\uAE30"
+--- !u!114 &-5026530161272793286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: traveler_offer
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_traveler_offer
+  translations:
+  - language: 0
+    text: "\u6751\u9577\u3055\u3093\u3001\u30AA\u30A4\u30E9\u3082\u3088\u305D\u306E\u98A8\u3092\u805E\u3044\u3066\u307F\u305F\u3044\u3093\u3060\u3002\u3088\u3051\u308C\u3070\u3001\u305D\u3063\u3061\u3067\u624B\u4F1D\u3044\u3092\u3055\u305B\u3066\u304F\u308C\u306A\u3044\u304B\u3044\uFF1F"
+  - language: 1
+    text: Chief, I would like to hear the wind somewhere new. Would you let me come
+      and lend a hand?
+  - language: 2
+    text: "\u6751\u957F\uFF0C\u6211\u4E5F\u60F3\u542C\u542C\u522B\u5904\u7684\u98CE\u3002\u65B9\u4FBF\u7684\u8BDD\uFF0C\u80FD\u8BA9\u6211\u53BB\u4F60\u90A3\u513F\u5E2E\u5FD9\u5417\uFF1F"
+  - language: 3
+    text: "\u0421\u0442\u0430\u0440\u043E\u0441\u0442\u0430, \u0445\u043E\u0447\u0443
+      \u043F\u043E\u0441\u043B\u0443\u0448\u0430\u0442\u044C \u0432\u0435\u0442\u0435\u0440
+      \u0432 \u0434\u0440\u0443\u0433\u0438\u0445 \u043A\u0440\u0430\u044F\u0445.
+      \u0412\u043E\u0437\u044C\u043C\u0451\u0448\u044C \u043C\u0435\u043D\u044F \u0441
+      \u0441\u043E\u0431\u043E\u0439, \u0447\u0442\u043E\u0431\u044B \u044F \u043F\u043E\u043C\u043E\u0433?"
+  - language: 4
+    text: "\uCD0C\uC7A5\uB2D8, \uC800\uB3C4 \uB2E4\uB978 \uACF3\uC758 \uBC14\uB78C\uC744
+      \uB4E4\uC5B4 \uBCF4\uACE0 \uC2F6\uC5B4\uC694. \uAD1C\uCC2E\uB2E4\uBA74 \uADF8\uACF3\uC5D0\uC11C
+      \uC77C\uC744 \uB3C4\uC640\uB3C4 \uB420\uAE4C\uC694?"
+--- !u!114 &-5012792752938420390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_4_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_4_0
+  translations:
+  - language: 0
+    text: "\u3046\u3055\u304E\u661F\u4EBA\u306E\u914D\u9054\u5C4B\u304C\u3001\u98A8\u304C\u5F31\u307E\u308B\u306E\u3092\u5F85\u3063\u3066\u304B\u3089\u8377\u7269\u3092\u6301\u3063\u3066\u304D\u305F\u3002\u5305\u307F\u306F\u6FE1\u308C\u3066\u3044\u306A\u304B\u3063\u305F\u3002"
+  - language: 1
+    text: The Rabbit courier waited for the wind to ease before bringing the parcel.
+      The wrapping was dry.
+  - language: 2
+    text: "\u5154\u661F\u5FEB\u9012\u5458\u7B49\u98CE\u5C0F\u4E86\u624D\u628A\u5305\u88F9\u9001\u6765\uFF0C\u5916\u9762\u7684\u5305\u88C5\u4E00\u70B9\u4E5F\u6CA1\u6E7F\u3002"
+  - language: 3
+    text: "\u041A\u0440\u043E\u043B\u0438\u043A-\u043A\u0443\u0440\u044C\u0435\u0440
+      \u0434\u043E\u0436\u0434\u0430\u043B\u0441\u044F, \u043F\u043E\u043A\u0430
+      \u0432\u0435\u0442\u0435\u0440 \u0443\u0442\u0438\u0445\u043D\u0435\u0442,
+      \u0438 \u043F\u0440\u0438\u043D\u0451\u0441 \u043F\u043E\u0441\u044B\u043B\u043A\u0443.
+      \u041E\u0431\u0451\u0440\u0442\u043A\u0430 \u043E\u0441\u0442\u0430\u043B\u0430\u0441\u044C
+      \u0441\u0443\u0445\u043E\u0439."
+  - language: 4
+    text: "\uD1A0\uB07C \uBC30\uB2EC\uC6D0\uC740 \uBC14\uB78C\uC774 \uC7A6\uC544\uB4E0
+      \uB4A4 \uC9D0\uC744 \uAC00\uC838\uC654\uB2E4. \uD3EC\uC7A5\uC740 \uC816\uC9C0
+      \uC54A\uC558\uB2E4."
+--- !u!114 &-4994039182461474241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest1_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest1_0
+  translations:
+  - language: 0
+    text: "\u8A9E\u308A\u5834\u306B\u624B\u5165\u308C\u9053\u5177\u7BB1\u3092\u7F6E\u3044\u3066\u304D\u305F\u3093\u3060\u3002\u898B\u3064\u3051\u305F\u3089\u6301\u3063\u3066\u304D\u3066\u304F\u308C\u306A\u3044\u304B\u3044\uFF1F"
+  - language: 1
+    text: I left my scale care case at the story circle. Would you bring it back
+      if you find it?
+  - language: 2
+    text: "\u6211\u628A\u62A4\u7406\u7BB1\u843D\u5728\u8BB2\u6545\u4E8B\u7684\u5730\u65B9\u4E86\u3002\u627E\u5230\u4E86\u80FD\u5E26\u56DE\u6765\u5417\uFF1F"
+  - language: 3
+    text: "\u042F \u043E\u0441\u0442\u0430\u0432\u0438\u043B \u044F\u0449\u0438\u043A
+      \u0434\u043B\u044F \u0443\u0445\u043E\u0434\u0430 \u0437\u0430 \u0447\u0435\u0448\u0443\u0451\u0439
+      \u0443 \u043C\u0435\u0441\u0442\u0430 \u0434\u043B\u044F \u0440\u0430\u0441\u0441\u043A\u0430\u0437\u043E\u0432.
+      \u041D\u0430\u0439\u0434\u0451\u0448\u044C, \u043F\u0440\u0438\u043D\u0435\u0441\u0438
+      \u0435\u0433\u043E, \u043B\u0430\u0434\u043D\u043E?"
+  - language: 4
+    text: "\uC774\uC57C\uAE30\uD130\uC5D0 \uC190\uC9C8 \uB3C4\uAD6C\uD568\uC744 \uB450\uACE0
+      \uC654\uC5B4\uC694. \uCC3E\uC73C\uBA74 \uAC00\uC838\uB2E4\uC904\uB798\uC694?"
+--- !u!114 &-4953217986202375107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: recruit_occupied
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_recruit_occupied
+  translations:
+  - language: 0
+    text: "\u30B9\u30CD\u30FC\u30B4\u30F3\u306E\u30B9\u30BF\u30C3\u30D5\u304C\u3044\u308B\u9593\u306F\u3001\u8FFD\u52A0\u3067\u52E7\u8A98\u3067\u304D\u307E\u305B\u3093\u3002"
+  - language: 1
+    text: You can recruit when you have no active Snagon staff member.
+  - language: 2
+    text: "\u73B0\u6709\u65AF\u5185\u8D21\u5458\u5DE5\u5728\u804C\u65F6\u65E0\u6CD5\u518D\u6B21\u62DB\u52DF\u3002"
+  - language: 3
+    text: "\u041F\u043E\u043A\u0430 \u0443 \u0432\u0430\u0441 \u0440\u0430\u0431\u043E\u0442\u0430\u0435\u0442
+      \u0421\u043D\u0435\u0439\u0433\u043E\u043D, \u0434\u0440\u0443\u0433\u043E\u0433\u043E
+      \u043D\u0430\u043D\u044F\u0442\u044C \u043D\u0435\u043B\u044C\u0437\u044F."
+  - language: 4
+    text: "\uC2A4\uB098\uACE4 \uC9C1\uC6D0\uC774 \uADFC\uBB34 \uC911\uC5D0\uB294
+      \uCD94\uAC00\uB85C \uC601\uC785\uD560 \uC218 \uC5C6\uC5B4\uC694."
+--- !u!114 &-4784401525545374730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_5_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_5_2
+  translations:
+  - language: 0
+    text: "\u660E\u65E5\u306F\u9053\u5177\u3092\u6301\u305F\u305A\u3001\u805E\u3044\u305F\u9806\u306B\u6B69\u3044\u3066\u307F\u308B\u3002\u663C\u307E\u3067\u306B\u623B\u308C\u305F\u3089\u6696\u77F3\u3092\u6E29\u3081\u3088\u3046\u3002"
+  - language: 1
+    text: Tomorrow I will leave the tools behind and walk it in the order I heard.
+      If I am home by noon, I will warm a stone.
+  - language: 2
+    text: "\u660E\u5929\u4E0D\u5E26\u5DE5\u5177\uFF0C\u7167\u542C\u5230\u7684\u987A\u5E8F\u8D70\u4E00\u904D\u3002\u4E2D\u5348\u524D\u56DE\u5F97\u6765\uFF0C\u5C31\u53BB\u6696\u77F3\u5934\u3002"
+  - language: 3
+    text: "\u0417\u0430\u0432\u0442\u0440\u0430 \u043F\u043E\u0439\u0434\u0443 \u0431\u0435\u0437
+      \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u043E\u0432, \u043F\u043E
+      \u043F\u043E\u0440\u044F\u0434\u043A\u0443, \u043A\u0430\u043A \u0443\u0441\u043B\u044B\u0448\u0430\u043B.
+      \u0412\u0435\u0440\u043D\u0443\u0441\u044C \u043A \u043F\u043E\u043B\u0443\u0434\u043D\u044E,
+      \u0441\u043E\u0433\u0440\u0435\u044E \u043A\u0430\u043C\u0435\u043D\u044C."
+  - language: 4
+    text: "\uB0B4\uC77C\uC740 \uB3C4\uAD6C \uC5C6\uC774 \uB4E4\uC740 \uC21C\uC11C\uB300\uB85C
+      \uAC78\uC5B4 \uBCF8\uB2E4. \uC815\uC624\uAE4C\uC9C0 \uB3CC\uC544\uC624\uBA74
+      \uC628\uAE30\uB3CC\uC744 \uB370\uC6B0\uC790."
+--- !u!114 &-4729843209454091167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: name_3
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_name_3
+  translations:
+  - language: 0
+    text: "\u9C57\u78E8\u304D\u53F0"
+  - language: 1
+    text: Scale Polishing Bench
+  - language: 2
+    text: "\u78E8\u9CDE\u53F0"
+  - language: 3
+    text: "\u0421\u0442\u043E\u043B\u0438\u043A \u0434\u043B\u044F \u043F\u043E\u043B\u0438\u0440\u043E\u0432\u043A\u0438
+      \u0447\u0435\u0448\u0443\u0438"
+  - language: 4
+    text: "\uBE44\uB298 \uB2E6\uB294 \uC791\uC5C5\uB300"
+--- !u!114 &-4571567564639234390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: SN-11
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 87
+  BuildObjPrefab: {fileID: 5100511798085609394, guid: ddb45983bf975afb1571471d880e2291, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 7ec9d84dbb2714cbdcb0f33dd775db07, type: 3}
+  BuildObjNameText: {fileID: 4552915748641665303}
+  BuildObjDescriptionText: {fileID: 125725052985684399}
+  Rarity: 1
+  Price: 180
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3
+--- !u!114 &-4080645227484680344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: SN-08
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 84
+  BuildObjPrefab: {fileID: 4219256216171964256, guid: 8b72267daf938e02105a5d4db760c981, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: a42f8d97612c9d448b8ddd164c086ee4, type: 3}
+  BuildObjNameText: {fileID: 2591778415066816908}
+  BuildObjDescriptionText: {fileID: -7879110132566526097}
+  Rarity: 1
+  Price: 160
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3
+--- !u!114 &-3902392826406547382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_1
+  translations:
+  - language: 0
+    text: "\u80CC\u4E2D\u306E\u624B\u5165\u308C"
+  - language: 1
+    text: Tending my back
+  - language: 2
+    text: "\u80CC\u4E0A\u7684\u9CDE\u7247"
+  - language: 3
+    text: "\u0423\u0445\u043E\u0434 \u0437\u0430 \u0441\u043F\u0438\u043D\u043E\u0439"
+  - language: 4
+    text: "\uB4F1 \uBE44\uB298 \uC190\uC9C8"
+--- !u!114 &-3788828462320601623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_4_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_4_1
+  translations:
+  - language: 0
+    text: "\u304A\u793C\u306B\u796D\u308A\u3078\u6696\u77F3\u3092\u6301\u3063\u3066\u3044\u304F\u3068\u8A00\u3063\u305F\u3089\u3001\u5E30\u308A\u306E\u9053\u3082\u6559\u3048\u3066\u304F\u308C\u305F\u3002"
+  - language: 1
+    text: I offered to bring a warmstone to the festival in return. The courier showed
+      me the way home, too.
+  - language: 2
+    text: "\u6211\u8BF4\u8981\u5E26\u5757\u6696\u77F3\u53BB\u53C2\u52A0\u8282\u5E86\u5F53\u8C22\u793C\uFF0C\u5BF9\u65B9\u8FD8\u544A\u8BC9\u4E86\u6211\u56DE\u6765\u7684\u8DEF\u3002"
+  - language: 3
+    text: "\u042F \u043F\u0440\u0435\u0434\u043B\u043E\u0436\u0438\u043B \u043F\u0440\u0438\u043D\u0435\u0441\u0442\u0438
+      \u043D\u0430 \u043F\u0440\u0430\u0437\u0434\u043D\u0438\u043A \u0442\u0451\u043F\u043B\u044B\u0439
+      \u043A\u0430\u043C\u0435\u043D\u044C \u0432 \u0437\u043D\u0430\u043A \u0431\u043B\u0430\u0433\u043E\u0434\u0430\u0440\u043D\u043E\u0441\u0442\u0438.
+      \u041A\u0443\u0440\u044C\u0435\u0440 \u043F\u043E\u0434\u0441\u043A\u0430\u0437\u0430\u043B
+      \u0438 \u043E\u0431\u0440\u0430\u0442\u043D\u0443\u044E \u0434\u043E\u0440\u043E\u0433\u0443."
+  - language: 4
+    text: "\uB2F5\uB840\uB85C \uCD95\uC81C\uC5D0 \uC628\uAE30\uB3CC\uC744 \uAC00\uC838\uAC00\uACA0\uB2E4\uACE0
+      \uD588\uB354\uB2C8 \uB3CC\uC544\uC624\uB294 \uAE38\uB3C4 \uC54C\uB824 \uC8FC\uC5C8\uB2E4."
+--- !u!114 &-3718362382699947494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: SecretBox
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_SecretBox
+  translations:
+  - language: 0
+    text: "\u5C0F\u7BB1\u3092\u958B\u3051\u308B"
+  - language: 1
+    text: Open the small box
+  - language: 2
+    text: "\u6253\u5F00\u5C0F\u76D2"
+  - language: 3
+    text: "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043A\u043E\u0440\u043E\u0431\u043E\u0447\u043A\u0443"
+  - language: 4
+    text: "\uC791\uC740 \uC0C1\uC790 \uC5F4\uAE30"
+--- !u!114 &-3641272192593819940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: merchant0_after
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_merchant0_after
+  translations:
+  - language: 0
+    text: "\u4ECA\u65E5\u306F\u5BDD\u5E8A\u306E\u5206\u3060\u3051\u6E29\u3081\u308B\u3064\u3082\u308A\u3060\u3063\u305F\u3051\u3069\u3001\u5DE5\u623F\u306B\u3082\u3046\u5C11\u3057\u3044\u308B\u3088\u3002\u51B7\u3048\u305F\u3089\u5BC4\u3063\u3066\u3044\u304D\u306A"
+  - language: 1
+    text: I only meant to warm my bed today, but I will stay at the workshop a little
+      longer. Stop by if you get cold.
+  - language: 2
+    text: "\u4ECA\u5929\u672C\u6765\u53EA\u60F3\u6696\u4E2A\u5E8A\uFF0C\u4E0D\u8FC7\u6211\u6253\u7B97\u5728\u5DE5\u574A\u518D\u5F85\u4E00\u4F1A\u513F\u3002\u51B7\u4E86\u5C31\u8FDB\u6765\u5750\u5750\u3002"
+  - language: 3
+    text: "\u042F \u0441\u043E\u0431\u0438\u0440\u0430\u043B\u0441\u044F \u043F\u0440\u043E\u0433\u0440\u0435\u0442\u044C
+      \u0442\u043E\u043B\u044C\u043A\u043E \u043B\u0435\u0436\u0430\u043D\u043A\u0443,
+      \u043D\u043E \u0435\u0449\u0451 \u043D\u0435\u043C\u043D\u043E\u0433\u043E
+      \u043F\u043E\u0431\u0443\u0434\u0443 \u0432 \u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u043E\u0439.
+      \u0417\u0430\u043C\u0451\u0440\u0437\u043D\u0435\u0448\u044C, \u0437\u0430\u0445\u043E\u0434\u0438."
+  - language: 4
+    text: "\uC624\uB298\uC740 \uC7A0\uC790\uB9AC\uB9CC \uB370\uC6B0\uB824 \uD588\uB294\uB370,
+      \uACF5\uBC29\uC5D0 \uC870\uAE08 \uB354 \uC788\uC73C\uB824\uACE0\uC694. \uCD94\uC6B0\uBA74
+      \uB4E4\uB7EC\uC694."
+--- !u!114 &-3165350061544498623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest_report1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest_report1
+  translations:
+  - language: 0
+    text: "\u9C57\u306E\u624B\u5165\u308C\u5E97\u306E\u5E97\u54E1\u306B\u5831\u544A\u3059\u308B\u3002"
+  - language: 1
+    text: Report to the scale care shopkeeper.
+  - language: 2
+    text: "\u5411\u9CDE\u7247\u62A4\u7406\u5E97\u7684\u5E97\u5458\u62A5\u544A\u3002"
+  - language: 3
+    text: "\u0414\u043E\u043B\u043E\u0436\u0438\u0442\u044C \u0445\u043E\u0437\u044F\u0438\u043D\u0443
+      \u043B\u0430\u0432\u043A\u0438 \u0443\u0445\u043E\u0434\u0430 \u0437\u0430
+      \u0447\u0435\u0448\u0443\u0451\u0439."
+  - language: 4
+    text: "\uBE44\uB298 \uC190\uC9C8\uC810 \uC8FC\uC778\uC5D0\uAC8C \uBCF4\uACE0\uD558\uC138\uC694."
+--- !u!114 &-3152757630238411414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_1_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_1_2
+  translations:
+  - language: 0
+    text: "\u78E8\u3044\u305F\u3042\u3068\u3067\u8868\u3078\u51FA\u305F\u3089\u3001\u98A8\u304C\u5F37\u304B\u3063\u305F\u3002\u5BDD\u308B\u306E\u306F\u5BB6\u306E\u4E2D\u306B\u3057\u305F\u3002"
+  - language: 1
+    text: The wind was strong when I went out after polishing. I took my nap indoors.
+  - language: 2
+    text: "\u78E8\u5B8C\u51FA\u95E8\uFF0C\u53D1\u73B0\u98CE\u592A\u5927\u3002\u5348\u89C9\u8FD8\u662F\u56DE\u5C4B\u7761\u4E86\u3002"
+  - language: 3
+    text: "\u041F\u043E\u0441\u043B\u0435 \u043F\u043E\u043B\u0438\u0440\u043E\u0432\u043A\u0438
+      \u0432\u044B\u0448\u0435\u043B \u043D\u0430\u0440\u0443\u0436\u0443, \u0430
+      \u0442\u0430\u043C \u0441\u0438\u043B\u044C\u043D\u044B\u0439 \u0432\u0435\u0442\u0435\u0440.
+      \u0420\u0435\u0448\u0438\u043B \u0432\u0437\u0434\u0440\u0435\u043C\u043D\u0443\u0442\u044C
+      \u0434\u043E\u043C\u0430."
+  - language: 4
+    text: "\uB2E6\uACE0 \uBC16\uC5D0 \uB098\uAC14\uB354\uB2C8 \uBC14\uB78C\uC774
+      \uC14C\uB2E4. \uB0AE\uC7A0\uC740 \uC9D1 \uC548\uC5D0\uC11C \uC790\uAE30\uB85C
+      \uD588\uB2E4."
+--- !u!114 &-3015543493420369964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_0_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_0_2
+  translations:
+  - language: 0
+    text: "\u6696\u77F3\u306E\u53F3\u306B\u5C0F\u7BB1\u3092\u7F6E\u3044\u305F\u3002\u51B7\u3048\u305F\u65E5\u306B\u5BC4\u3063\u305F\u5BA2\u3078\u306E\u304A\u3059\u305D\u5206\u3051\u3060\u3002"
+  - language: 1
+    text: I left a small box to the right of the warmstone. It is for guests who
+      stop by on a cold day.
+  - language: 2
+    text: "\u6696\u77F3\u53F3\u8FB9\u653E\u4E86\u4E2A\u5C0F\u76D2\uFF0C\u7559\u7ED9\u51B7\u5929\u6765\u4E32\u95E8\u7684\u5BA2\u4EBA\u3002"
+  - language: 3
+    text: "\u0421\u043F\u0440\u0430\u0432\u0430 \u043E\u0442 \u043A\u0430\u043C\u043D\u044F
+      \u043E\u0441\u0442\u0430\u0432\u0438\u043B \u043A\u043E\u0440\u043E\u0431\u043E\u0447\u043A\u0443.
+      \u042D\u0442\u043E \u0433\u043E\u0441\u0442\u0438\u043D\u0435\u0446 \u0434\u043B\u044F
+      \u0442\u0435\u0445, \u043A\u0442\u043E \u0437\u0430\u0433\u043B\u044F\u043D\u0435\u0442
+      \u0432 \u0445\u043E\u043B\u043E\u0434\u043D\u044B\u0439 \u0434\u0435\u043D\u044C."
+  - language: 4
+    text: "\uC628\uAE30\uB3CC \uC624\uB978\uCABD\uC5D0 \uC791\uC740 \uC0C1\uC790\uB97C
+      \uB480\uB2E4. \uCD94\uC6B4 \uB0A0 \uB4E4\uB974\uB294 \uC190\uB2D8\uC5D0\uAC8C
+      \uB098\uB220 \uC904 \uBAAB\uC774\uB2E4."
+--- !u!114 &-2967226272664752822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_1_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_1_1
+  translations:
+  - language: 0
+    text: "\u96A3\u306F\u8584\u3044\u5E03\u306E\u307B\u3046\u304C\u4F7F\u3044\u3084\u3059\u3044\u3068\u8A00\u3046\u3002\u4ECA\u5EA6\u3001\u4E8C\u679A\u6301\u3063\u3066\u3044\u3063\u3066\u8A66\u3057\u5408\u304A\u3046\u3002"
+  - language: 1
+    text: My neighbor prefers a thinner cloth. Next time I will bring both and we
+      can compare.
+  - language: 2
+    text: "\u90BB\u5C45\u8BF4\u8584\u5E03\u66F4\u987A\u624B\u3002\u4E0B\u56DE\u5E26\u4E24\u5757\u8FC7\u53BB\uFF0C\u4E92\u76F8\u8BD5\u8BD5\u3002"
+  - language: 3
+    text: "\u0421\u043E\u0441\u0435\u0434\u0443 \u0443\u0434\u043E\u0431\u043D\u0435\u0435
+      \u0442\u043E\u043D\u043A\u0430\u044F \u0442\u043A\u0430\u043D\u044C. \u0412
+      \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0439 \u0440\u0430\u0437 \u0432\u043E\u0437\u044C\u043C\u0443
+      \u043E\u0431\u0435, \u043F\u043E\u043F\u0440\u043E\u0431\u0443\u0435\u043C
+      \u0434\u0440\u0443\u0433 \u0443 \u0434\u0440\u0443\u0433\u0430."
+  - language: 4
+    text: "\uC606\uC9D1\uC740 \uC587\uC740 \uCC9C\uC774 \uB354 \uC4F0\uAE30 \uC88B\uB2E4\uACE0
+      \uD55C\uB2E4. \uB2E4\uC74C\uC5D0\uB294 \uB450 \uC7A5\uC744 \uAC00\uC838\uAC00
+      \uC11C\uB85C \uC368 \uBD10\uC57C\uACA0\uB2E4."
+--- !u!114 &-2162317145927209813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest_report2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest_report2
+  translations:
+  - language: 0
+    text: "\u98A8\u8AAD\u307F\u9053\u5177\u5E97\u306E\u5E97\u54E1\u306B\u5831\u544A\u3059\u308B\u3002"
+  - language: 1
+    text: Report to the wind shopkeeper.
+  - language: 2
+    text: "\u5411\u89C2\u98CE\u7528\u5177\u5E97\u7684\u5E97\u5458\u62A5\u544A\u3002"
+  - language: 3
+    text: "\u0414\u043E\u043B\u043E\u0436\u0438\u0442\u044C \u0445\u043E\u0437\u044F\u0438\u043D\u0443
+      \u043B\u0430\u0432\u043A\u0438 \u0432\u0435\u0442\u0440\u043E\u0447\u0442\u0435\u0446\u0430."
+  - language: 4
+    text: "\uBC14\uB78C \uC77D\uAE30 \uB3C4\uAD6C\uC810 \uC8FC\uC778\uC5D0\uAC8C
+      \uBCF4\uACE0\uD558\uC138\uC694."
+--- !u!114 &-2112211103958808742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: merchant0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_merchant0
+  translations:
+  - language: 0
+    text: "\u6751\u9577\u3055\u3093\u3001\u624B\u3092\u304B\u3056\u3057\u3066\u307F\u306A\u3002\u77F3\u306E\u7AEF\u307E\u3067\u6E29\u307E\u3063\u305F\u3089\u3001\u904B\u3076\u9803\u5408\u3044\u3060"
+  - language: 1
+    text: Chief, hold your hand over it. Once the edges are warm, it is ready to
+      carry.
+  - language: 2
+    text: "\u6751\u957F\uFF0C\u628A\u624B\u4F38\u8FC7\u6765\u3002\u77F3\u5934\u8FB9\u7F18\u4E5F\u70ED\u4E86\uFF0C\u5C31\u80FD\u642C\u4E86\u3002"
+  - language: 3
+    text: "\u0421\u0442\u0430\u0440\u043E\u0441\u0442\u0430, \u043F\u043E\u0434\u0435\u0440\u0436\u0438
+      \u0440\u0443\u043A\u0443 \u043D\u0430\u0434 \u043A\u0430\u043C\u043D\u0435\u043C.
+      \u041A\u043E\u0433\u0434\u0430 \u043F\u0440\u043E\u0433\u0440\u0435\u044E\u0442\u0441\u044F
+      \u043A\u0440\u0430\u044F, \u0435\u0433\u043E \u043F\u043E\u0440\u0430 \u043D\u0435\u0441\u0442\u0438."
+  - language: 4
+    text: "\uCD0C\uC7A5\uB2D8, \uC190\uC744 \uB300 \uBCF4\uC138\uC694. \uB3CC \uAC00\uC7A5\uC790\uB9AC\uAE4C\uC9C0
+      \uB530\uB73B\uD574\uC9C0\uBA74 \uC62E\uAE38 \uB54C\uC608\uC694."
+--- !u!114 &-1946460837893073660
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: light_waymark
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_light_waymark
+  translations:
+  - language: 0
+    text: "\u5CA9\u9580\u306E\u67F1\u3092\u8ABF\u3079\u308B"
+  - language: 1
+    text: Inspect the arch pillar
+  - language: 2
+    text: "\u67E5\u770B\u77F3\u95E8\u7684\u67F1\u5B50"
+  - language: 3
+    text: "\u041E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0441\u0442\u043E\u043B\u0431
+      \u0430\u0440\u043A\u0438"
+  - language: 4
+    text: "\uBC14\uC704 \uBB38 \uAE30\uB465 \uC0B4\uD3B4\uBCF4\uAE30"
+--- !u!114 &-1746561646744087082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_2_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_2_1
+  translations:
+  - language: 0
+    text: "\u8A9E\u308A\u5834\u3067\u9053\u9806\u3092\u8A71\u3057\u305F\u3089\u3001\u5B50\u3069\u3082\u304C\u5CA9\u9580\u3068\u5CA9\u68DA\u3092\u9006\u306B\u899A\u3048\u3066\u3044\u305F\u3002\u660E\u65E5\u306F\u4E00\u7DD2\u306B\u6B69\u304F\u3002"
+  - language: 1
+    text: At the story circle, a child had the arch and the ledge in the wrong order.
+      Tomorrow we will walk it together.
+  - language: 2
+    text: "\u5728\u8BB2\u6545\u4E8B\u7684\u5730\u65B9\u8BF4\u8D77\u8DEF\u7EBF\uFF0C\u6709\u4E2A\u5B69\u5B50\u628A\u77F3\u95E8\u548C\u5CA9\u53F0\u8BB0\u53CD\u4E86\u3002\u660E\u5929\u4E00\u8D77\u8D70\u4E00\u8D9F\u3002"
+  - language: 3
+    text: "\u041D\u0430 \u043F\u043B\u043E\u0449\u0430\u0434\u043A\u0435 \u0434\u043B\u044F
+      \u0440\u0430\u0441\u0441\u043A\u0430\u0437\u043E\u0432 \u043E\u0434\u0438\u043D
+      \u0440\u0435\u0431\u0451\u043D\u043E\u043A \u043F\u0435\u0440\u0435\u043F\u0443\u0442\u0430\u043B
+      \u0430\u0440\u043A\u0443 \u0441 \u0443\u0441\u0442\u0443\u043F\u043E\u043C.
+      \u0417\u0430\u0432\u0442\u0440\u0430 \u043F\u0440\u043E\u0439\u0434\u0451\u043C
+      \u043F\u0443\u0442\u044C \u0432\u043C\u0435\u0441\u0442\u0435."
+  - language: 4
+    text: "\uC774\uC57C\uAE30\uD130\uC5D0\uC11C \uAE38\uC744 \uC124\uBA85\uD588\uB354\uB2C8
+      \uC544\uC774 \uD558\uB098\uAC00 \uBC14\uC704 \uBB38\uACFC \uBC14\uC704\uD131
+      \uC21C\uC11C\uB97C \uAC70\uAFB8\uB85C \uC678\uC6E0\uB2E4. \uB0B4\uC77C\uC740
+      \uD568\uAED8 \uAC78\uC5B4\uC57C\uACA0\uB2E4."
+--- !u!114 &-1725327673455904884
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: part_found
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_part_found
+  translations:
+  - language: 0
+    text: "\u624B\u5165\u308C\u9053\u5177\u7BB1\u3092\u898B\u3064\u3051\u307E\u3057\u305F\u3002\u9C57\u306E\u624B\u5165\u308C\u5E97\u306B\u623B\u3063\u3066\u5831\u544A\u3057\u3066\u304F\u3060\u3055\u3044\u3002"
+  - language: 1
+    text: Scale care case found. Report back at the scale care shop.
+  - language: 2
+    text: "\u5DF2\u627E\u5230\u62A4\u7406\u7BB1\u3002\u8BF7\u56DE\u9CDE\u7247\u62A4\u7406\u5E97\u62A5\u544A\u3002"
+  - language: 3
+    text: "\u042F\u0449\u0438\u043A \u043D\u0430\u0439\u0434\u0435\u043D. \u0412\u0435\u0440\u043D\u0438\u0441\u044C
+      \u0441 \u043E\u0442\u0447\u0451\u0442\u043E\u043C \u0432 \u043B\u0430\u0432\u043A\u0443
+      \u0443\u0445\u043E\u0434\u0430 \u0437\u0430 \u0447\u0435\u0448\u0443\u0451\u0439."
+  - language: 4
+    text: "\uC190\uC9C8 \uB3C4\uAD6C\uD568\uC744 \uCC3E\uC558\uC2B5\uB2C8\uB2E4.
+      \uBE44\uB298 \uC190\uC9C8\uC810\uC73C\uB85C \uB3CC\uC544\uAC00 \uBCF4\uACE0\uD558\uC138\uC694."
+--- !u!114 &-1670697047491898344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest_next_part
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest_next_part
+  translations:
+  - language: 0
+    text: "\u8A9E\u308A\u5834\u306E\u5165\u53E3\u3067\u624B\u5165\u308C\u9053\u5177\u7BB1\u3092\u63A2\u3059\u3002"
+  - language: 1
+    text: Find the scale care case by the story circle entrance.
+  - language: 2
+    text: "\u5728\u8BB2\u6545\u4E8B\u7684\u5730\u65B9\u5165\u53E3\u5BFB\u627E\u62A4\u7406\u7BB1\u3002"
+  - language: 3
+    text: "\u041D\u0430\u0439\u0442\u0438 \u044F\u0449\u0438\u043A \u0443 \u0432\u0445\u043E\u0434\u0430
+      \u043D\u0430 \u043F\u043B\u043E\u0449\u0430\u0434\u043A\u0443 \u0434\u043B\u044F
+      \u0440\u0430\u0441\u0441\u043A\u0430\u0437\u043E\u0432."
+  - language: 4
+    text: "\uC774\uC57C\uAE30\uD130 \uC785\uAD6C\uC5D0\uC11C \uC190\uC9C8 \uB3C4\uAD6C\uD568\uC744
+      \uCC3E\uC73C\uC138\uC694."
+--- !u!114 &-1646495377868612200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest0_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest0_0
+  translations:
+  - language: 0
+    text: "\u98A8\u8AAD\u307F\u9053\u5177\u5E97\u306E\u5E97\u54E1\u304C\u5BD2\u304C\u3063\u3066\u308B\u305D\u3046\u3060\u3002\u3053\u306E\u6696\u77F3\u3092\u6E21\u3057\u3066\u304F\u308C\u306A\u3044\u304B\u3044\uFF1F"
+  - language: 1
+    text: The wind shopkeeper is getting cold. Could you take this warmstone over?
+  - language: 2
+    text: "\u542C\u8BF4\u89C2\u98CE\u7528\u5177\u5E97\u7684\u5E97\u5458\u51B7\u5F97\u614C\u3002\u80FD\u628A\u8FD9\u5757\u6696\u77F3\u9001\u8FC7\u53BB\u5417\uFF1F"
+  - language: 3
+    text: "\u0425\u043E\u0437\u044F\u0438\u043D \u043B\u0430\u0432\u043A\u0438 \u0432\u0435\u0442\u0440\u043E\u0447\u0442\u0435\u0446\u0430
+      \u0437\u0430\u043C\u0451\u0440\u0437. \u041E\u0442\u043D\u0435\u0441\u0451\u0448\u044C
+      \u0435\u043C\u0443 \u044D\u0442\u043E\u0442 \u0442\u0451\u043F\u043B\u044B\u0439
+      \u043A\u0430\u043C\u0435\u043D\u044C?"
+  - language: 4
+    text: "\uBC14\uB78C \uC77D\uAE30 \uB3C4\uAD6C\uC810 \uC8FC\uC778\uC774 \uCDA5\uB2E4\uB124\uC694.
+      \uC774 \uC628\uAE30\uB3CC\uC744 \uAC00\uC838\uB2E4\uC904\uB798\uC694?"
+--- !u!114 &-1386277492238090574
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: description_8
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_description_8
+  translations:
+  - language: 0
+    text: "\u7A74\u306E\u5411\u304D\u3067\u9CF4\u308A\u65B9\u304C\u5909\u308F\u308B\u77F3\u3002\u9053\u9806\u3092\u8A9E\u308B\u3068\u304D\u3001\u76EE\u5370\u306B\u3059\u308B\u3002"
+  - language: 1
+    text: A pierced stone that sounds different as its opening turns into the wind.
+      It serves as a landmark in spoken directions.
+  - language: 2
+    text: "\u5F00\u5B54\u65B9\u5411\u4E0D\u540C\uFF0C\u77F3\u5934\u7684\u58F0\u97F3\u4E5F\u4F1A\u53D8\u3002\u53E3\u5934\u6307\u8DEF\u65F6\u53EF\u4EE5\u62FF\u5B83\u5F53\u6807\u8BB0\u3002"
+  - language: 3
+    text: "\u041A\u0430\u043C\u0435\u043D\u044C \u0441 \u043E\u0442\u0432\u0435\u0440\u0441\u0442\u0438\u0435\u043C,
+      \u0437\u0432\u0443\u0447\u0430\u043D\u0438\u0435 \u043A\u043E\u0442\u043E\u0440\u043E\u0433\u043E
+      \u0437\u0430\u0432\u0438\u0441\u0438\u0442 \u043E\u0442 \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F
+      \u0432\u0435\u0442\u0440\u0430. \u0415\u0433\u043E \u0443\u043F\u043E\u043C\u0438\u043D\u0430\u044E\u0442
+      \u043A\u0430\u043A \u043E\u0440\u0438\u0435\u043D\u0442\u0438\u0440, \u043E\u0431\u044A\u044F\u0441\u043D\u044F\u044F
+      \u0434\u043E\u0440\u043E\u0433\u0443."
+  - language: 4
+    text: "\uAD6C\uBA4D \uBC29\uD5A5\uC5D0 \uB530\uB77C \uC6B8\uB9BC\uC774 \uB2EC\uB77C\uC9C0\uB294
+      \uB3CC. \uAE38\uC744 \uB9D0\uB85C \uC54C\uB824 \uC904 \uB54C \uD45C\uC9C0\uB85C
+      \uC0BC\uB294\uB2E4."
+--- !u!114 &-1133981240531661206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_2_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_2_2
+  translations:
+  - language: 0
+    text: "\u9053\u306E\u8A71\u3092\u805E\u3044\u3066\u304F\u308C\u305F\u304A\u793C\u306F\u68DA\u306E\u4E0B\u306E\u5C0F\u7BB1\u306B\u5165\u308C\u305F\u3002"
+  - language: 1
+    text: I put a thank-you for listening to the route in the small box under the
+      shelf.
+  - language: 2
+    text: "\u8C22\u8C22\u4F60\u542C\u6211\u8BB2\u8DEF\u3002\u6211\u628A\u8C22\u793C\u653E\u5728\u67B6\u5B50\u4E0B\u7684\u5C0F\u76D2\u91CC\u3002"
+  - language: 3
+    text: "\u0411\u043B\u0430\u0433\u043E\u0434\u0430\u0440\u043D\u043E\u0441\u0442\u044C
+      \u0437\u0430 \u0442\u043E, \u0447\u0442\u043E \u0432\u044B\u0441\u043B\u0443\u0448\u0430\u043B
+      \u043F\u0440\u043E \u0434\u043E\u0440\u043E\u0433\u0443, \u043E\u0441\u0442\u0430\u0432\u0438\u043B
+      \u0432 \u043A\u043E\u0440\u043E\u0431\u043E\u0447\u043A\u0435 \u043F\u043E\u0434
+      \u043F\u043E\u043B\u043A\u043E\u0439."
+  - language: 4
+    text: "\uAE38 \uC774\uC57C\uAE30\uB97C \uB4E4\uC5B4 \uC900 \uB2F5\uB840\uB294
+      \uC120\uBC18 \uC544\uB798 \uC791\uC740 \uC0C1\uC790\uC5D0 \uB123\uC5C8\uB2E4."
+--- !u!114 &-1002467920677432530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_0
+  translations:
+  - language: 0
+    text: "\u6696\u77F3\u756A\u306E\u899A\u3048\u66F8\u304D"
+  - language: 1
+    text: Notes of a warmstone keeper
+  - language: 2
+    text: "\u770B\u7BA1\u6696\u77F3\u7684\u7B14\u8BB0"
+  - language: 3
+    text: "\u0417\u0430\u043F\u0438\u0441\u043A\u0438 \u0445\u0440\u0430\u043D\u0438\u0442\u0435\u043B\u044F
+      \u0442\u0451\u043F\u043B\u044B\u0445 \u043A\u0430\u043C\u043D\u0435\u0439"
+  - language: 4
+    text: "\uC628\uAE30\uB3CC\uC9C0\uAE30\uC758 \uBA54\uBAA8"
+--- !u!114 &-941526675760106712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_0_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_0_1
+  translations:
+  - language: 0
+    text: "\u4F59\u3063\u305F\u4E00\u3064\u306F\u5BDD\u5E8A\u3078\u3002\u660E\u65E5\u306F\u96A3\u306E\u5BB6\u304C\u5148\u306B\u4F7F\u3046\u756A\u3060\u3002"
+  - language: 1
+    text: The spare went to the bed. Tomorrow the house next door gets first use.
+  - language: 2
+    text: "\u5269\u4E0B\u4E00\u5757\u653E\u5230\u5E8A\u8FB9\u3002\u660E\u5929\u8F6E\u5230\u9694\u58C1\u5148\u7528\u3002"
+  - language: 3
+    text: "\u041E\u0441\u0442\u0430\u0432\u0448\u0438\u0439\u0441\u044F \u043A\u0430\u043C\u0435\u043D\u044C
+      \u043F\u043E\u043B\u043E\u0436\u0438\u043B \u043A \u043B\u0435\u0436\u0430\u043D\u043A\u0435.
+      \u0417\u0430\u0432\u0442\u0440\u0430 \u043F\u0435\u0440\u0432\u044B\u043C\u0438
+      \u0438\u043C \u0432\u043E\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u044E\u0442\u0441\u044F
+      \u0441\u043E\u0441\u0435\u0434\u0438."
+  - language: 4
+    text: "\uB0A8\uC740 \uD558\uB098\uB294 \uC7A0\uC790\uB9AC\uC5D0 \uB480\uB2E4.
+      \uB0B4\uC77C\uC740 \uC606\uC9D1\uC774 \uBA3C\uC800 \uC4F8 \uCC28\uB840\uB2E4."
+--- !u!114 &-917665282041454523
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: merchant1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_merchant1
+  translations:
+  - language: 0
+    text: "\u6751\u9577\u3055\u3093\u3001\u30AA\u30A4\u30E9\u306F\u80CC\u4E2D\u3060\u3051\u5FF5\u5165\u308A\u306B\u78E8\u304F\u3093\u3060\u3002\u5E03\u304C\u9C57\u306B\u5F15\u3063\u304B\u304B\u308B\u3068\u3001\u663C\u5BDD\u3069\u3053\u308D\u3058\u3083\u306A\u304F\u3066\u306D"
+  - language: 1
+    text: Chief, I spend extra time on my back. I cannot nap when the cloth catches
+      on a scale.
+  - language: 2
+    text: "\u6751\u957F\uFF0C\u6211\u53EA\u628A\u80CC\u4E0A\u78E8\u5F97\u7279\u522B\u4ED4\u7EC6\u3002\u5E03\u6302\u5728\u9CDE\u7247\u4E0A\uFF0C\u53EF\u5C31\u7761\u4E0D\u4E86\u5348\u89C9\u4E86\u3002"
+  - language: 3
+    text: "\u0421\u0442\u0430\u0440\u043E\u0441\u0442\u0430, \u0441\u043F\u0438\u043D\u0443
+      \u044F \u043F\u043E\u043B\u0438\u0440\u0443\u044E \u043E\u0441\u043E\u0431\u0435\u043D\u043D\u043E
+      \u0442\u0449\u0430\u0442\u0435\u043B\u044C\u043D\u043E. \u0415\u0441\u043B\u0438
+      \u0442\u043A\u0430\u043D\u044C \u0446\u0435\u043F\u043B\u044F\u0435\u0442\u0441\u044F
+      \u0437\u0430 \u0447\u0435\u0448\u0443\u044E, \u043D\u0435 \u0434\u043E \u0441\u043D\u0430."
+  - language: 4
+    text: "\uCD0C\uC7A5\uB2D8, \uC800\uB294 \uB4F1\uB9CC \uC720\uB09C\uD788 \uAF3C\uAF3C\uD788
+      \uB2E6\uC544\uC694. \uCC9C\uC774 \uBE44\uB298\uC5D0 \uAC78\uB9AC\uBA74 \uB0AE\uC7A0\uC744
+      \uC798 \uC218\uAC00 \uC5C6\uAC70\uB4E0\uC694."
+--- !u!114 &-704782736645390422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: merchant1_after
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_merchant1_after
+  translations:
+  - language: 0
+    text: "\u30AA\u30A4\u30E9\u306F\u671D\u306B\u78E8\u3044\u3066\u3001\u663C\u306F\u4F11\u3080\u3053\u3068\u306B\u3057\u305F\u3088\u3002\u5915\u65B9\u306A\u3089\u307E\u305F\u3053\u3053\u306B\u3044\u308B"
+  - language: 1
+    text: I polish in the morning and take noon off now. I will be back here in the
+      evening.
+  - language: 2
+    text: "\u6211\u73B0\u5728\u65E9\u4E0A\u78E8\u9CDE\uFF0C\u4E2D\u5348\u4F11\u606F\u3002\u508D\u665A\u6211\u8FD8\u4F1A\u56DE\u6765\u3002"
+  - language: 3
+    text: "\u0422\u0435\u043F\u0435\u0440\u044C \u044F \u043F\u043E\u043B\u0438\u0440\u0443\u044E
+      \u0447\u0435\u0448\u0443\u044E \u0443\u0442\u0440\u043E\u043C, \u0430 \u0432
+      \u043F\u043E\u043B\u0434\u0435\u043D\u044C \u043E\u0442\u0434\u044B\u0445\u0430\u044E.
+      \u0412\u0435\u0447\u0435\u0440\u043E\u043C \u0441\u043D\u043E\u0432\u0430 \u0431\u0443\u0434\u0443
+      \u0437\u0434\u0435\u0441\u044C."
+  - language: 4
+    text: "\uC774\uC81C \uC544\uCE68\uC5D0\uB294 \uBE44\uB298\uC744 \uB2E6\uACE0
+      \uB0AE\uC5D0\uB294 \uC26C\uAE30\uB85C \uD588\uC5B4\uC694. \uC800\uB141\uC774\uBA74
+      \uB2E4\uC2DC \uC5EC\uAE30 \uC62C \uAC70\uC608\uC694."
+--- !u!114 &-687080929846931711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_0_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_0_0
+  translations:
+  - language: 0
+    text: "\u671D\u306F\u6D1E\u7A9F\u3078\u4E8C\u5F80\u5FA9\u3002\u4ECA\u65E5\u306F\u5C0F\u3055\u3044\u77F3\u306E\u307B\u3046\u304C\u3001\u7E01\u307E\u3067\u65E9\u304F\u6E29\u307E\u3063\u305F\u3002"
+  - language: 1
+    text: Two trips to the cave this morning. The smaller stone warmed all the way
+      to the edge first today.
+  - language: 2
+    text: "\u65E9\u4E0A\u5F80\u6D1E\u91CC\u8DD1\u4E86\u4E24\u8D9F\u3002\u4ECA\u5929\u5C0F\u5757\u77F3\u5934\u5148\u70ED\u5230\u4E86\u8FB9\u7F18\u3002"
+  - language: 3
+    text: "\u0423\u0442\u0440\u043E\u043C \u0434\u0432\u0430\u0436\u0434\u044B \u0441\u0445\u043E\u0434\u0438\u043B
+      \u0432 \u043F\u0435\u0449\u0435\u0440\u0443. \u0421\u0435\u0433\u043E\u0434\u043D\u044F
+      \u043C\u0430\u043B\u0435\u043D\u044C\u043A\u0438\u0439 \u043A\u0430\u043C\u0435\u043D\u044C
+      \u043F\u0435\u0440\u0432\u044B\u043C \u043F\u0440\u043E\u0433\u0440\u0435\u043B\u0441\u044F
+      \u0434\u043E \u043A\u0440\u0430\u0451\u0432."
+  - language: 4
+    text: "\uC544\uCE68\uC5D0 \uB3D9\uAD74\uC744 \uB450 \uBC88 \uB2E4\uB140\uC654\uB2E4.
+      \uC624\uB298\uC740 \uC791\uC740 \uB3CC\uC774 \uAC00\uC7A5\uC790\uB9AC\uAE4C\uC9C0
+      \uBA3C\uC800 \uB370\uC6CC\uC84C\uB2E4."
+--- !u!114 &-595212643517061073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest_state_active
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest_state_active
+  translations:
+  - language: 0
+    text: "\u9032\u884C\u4E2D"
+  - language: 1
+    text: In progress
+  - language: 2
+    text: "\u8FDB\u884C\u4E2D"
+  - language: 3
+    text: "\u0412 \u043F\u0440\u043E\u0446\u0435\u0441\u0441\u0435"
+  - language: 4
+    text: "\uC9C4\uD589 \uC911"
+--- !u!114 &-555021337136930348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: waymark_lit
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_waymark_lit
+  translations:
+  - language: 0
+    text: "\u5CA9\u9580\u306E\u67F1\u306E\u304F\u307C\u307F\u3067\u3001\u98A8\u304C\u4F4E\u304F\u4E8C\u5EA6\u9CF4\u308A\u307E\u3057\u305F\u3002\u98A8\u8AAD\u307F\u9053\u5177\u5E97\u306B\u623B\u3063\u3066\u5831\u544A\u3057\u3066\u304F\u3060\u3055\u3044\u3002"
+  - language: 1
+    text: The wind made two low notes in the hollow of the arch pillar. Report back
+      at the wind shop.
+  - language: 2
+    text: "\u98CE\u4ECE\u77F3\u95E8\u67F1\u5B50\u7684\u51F9\u5904\u4F4E\u4F4E\u5730\u54CD\u4E86\u4E24\u58F0\u3002\u8BF7\u56DE\u89C2\u98CE\u7528\u5177\u5E97\u62A5\u544A\u3002"
+  - language: 3
+    text: "\u0412 \u0443\u0433\u043B\u0443\u0431\u043B\u0435\u043D\u0438\u0438 \u0441\u0442\u043E\u043B\u0431\u0430
+      \u0430\u0440\u043A\u0438 \u0432\u0435\u0442\u0435\u0440 \u0434\u0432\u0430\u0436\u0434\u044B
+      \u043F\u0440\u043E\u0433\u0443\u0434\u0435\u043B \u043D\u0438\u0437\u043A\u0438\u043C
+      \u0442\u043E\u043D\u043E\u043C. \u0412\u0435\u0440\u043D\u0438\u0441\u044C
+      \u0441 \u043E\u0442\u0447\u0451\u0442\u043E\u043C \u0432 \u043B\u0430\u0432\u043A\u0443
+      \u0432\u0435\u0442\u0440\u043E\u0447\u0442\u0435\u0446\u0430."
+  - language: 4
+    text: "\uBC14\uC704 \uBB38 \uAE30\uB465\uC758 \uC6C0\uD479 \uD32C \uACF3\uC5D0\uC11C
+      \uBC14\uB78C\uC774 \uB0AE\uAC8C \uB450 \uBC88 \uC6B8\uB838\uC2B5\uB2C8\uB2E4.
+      \uBC14\uB78C \uC77D\uAE30 \uB3C4\uAD6C\uC810\uC73C\uB85C \uB3CC\uC544\uAC00
+      \uBCF4\uACE0\uD558\uC138\uC694."
+--- !u!114 &-159635152833242987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: name_7
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_name_7
+  translations:
+  - language: 0
+    text: "\u98A8\u9CF4\u308A\u7BA1"
+  - language: 1
+    text: Wind Pipes
+  - language: 2
+    text: "\u9E23\u98CE\u7BA1"
+  - language: 3
+    text: "\u0412\u0435\u0442\u0440\u043E\u0432\u044B\u0435 \u0442\u0440\u0443\u0431\u044B"
+  - language: 4
+    text: "\uBC14\uB78C \uC18C\uB9AC\uAD00"
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b99fd87c999f4ba3872894482e9b46f8, type: 3}
+  m_Name: Activities
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.RabbitHomeworld.RabbitHomeworldContent
+  Products:
+  - {fileID: 3889360246448075261}
+  - {fileID: -4080645227484680344}
+  - {fileID: 2322998042495365176}
+  - {fileID: 7401901171501293881}
+  - {fileID: -4571567564639234390}
+  - {fileID: -8246885404689329812}
+  - {fileID: 8983487577338566641}
+  - {fileID: -7021707302047607460}
+  - {fileID: -5936532741914895629}
+  Rabbit: {fileID: 11400000, guid: d4f34af04c842d444adc770081a7cb96, type: 2}
+  Texts:
+  - Key: rabbit
+    Text: {fileID: 129866693647701563}
+  - Key: shop0
+    Text: {fileID: 7318095676944792716}
+  - Key: shop1
+    Text: {fileID: -6833728930260818395}
+  - Key: shop2
+    Text: {fileID: 5388541085425970440}
+  - Key: merchant0
+    Text: {fileID: -2112211103958808742}
+  - Key: merchant1
+    Text: {fileID: -917665282041454523}
+  - Key: merchant2
+    Text: {fileID: 7386756761428474750}
+  - Key: merchant0_after
+    Text: {fileID: -3641272192593819940}
+  - Key: merchant1_after
+    Text: {fileID: -704782736645390422}
+  - Key: merchant2_after
+    Text: {fileID: 5177715769283592413}
+  - Key: traveler
+    Text: {fileID: 1028398785011896632}
+  - Key: traveler_offer
+    Text: {fileID: -5026530161272793286}
+  - Key: traveler_offer_host
+    Text: {fileID: 3968959821989857787}
+  - Key: traveler_offer_after
+    Text: {fileID: -6276567239396623944}
+  - Key: traveler_offer_host_after
+    Text: {fileID: 4405681502690327896}
+  - Key: quest0_0
+    Text: {fileID: -1646495377868612200}
+  - Key: quest0_1
+    Text: {fileID: 3895564828359651464}
+  - Key: quest0_2
+    Text: {fileID: 8204982379773431219}
+  - Key: quest0_3
+    Text: {fileID: -6650334255648498246}
+  - Key: quest1_0
+    Text: {fileID: -4994039182461474241}
+  - Key: quest1_1
+    Text: {fileID: 5752661504987591}
+  - Key: quest1_2
+    Text: {fileID: -6066059276269978257}
+  - Key: quest1_3
+    Text: {fileID: 2193942326801495991}
+  - Key: quest2_0
+    Text: {fileID: -5504360680333473778}
+  - Key: quest2_1
+    Text: {fileID: 236519599378651050}
+  - Key: quest2_2
+    Text: {fileID: 4952441725878656864}
+  - Key: quest2_3
+    Text: {fileID: 6676827818350127351}
+  - Key: deliver_seeds
+    Text: {fileID: -5382150531167108227}
+  - Key: find_part
+    Text: {fileID: 256068932220617069}
+  - Key: light_waymark
+    Text: {fileID: -1946460837893073660}
+  - Key: seeds_delivered
+    Text: {fileID: 1811330111200690721}
+  - Key: part_found
+    Text: {fileID: -1725327673455904884}
+  - Key: waymark_lit
+    Text: {fileID: -555021337136930348}
+  - Key: quest_next_seeds
+    Text: {fileID: 9064574788596044538}
+  - Key: quest_next_part
+    Text: {fileID: -1670697047491898344}
+  - Key: quest_next_waymark
+    Text: {fileID: -6295357396368890432}
+  - Key: quest_report0
+    Text: {fileID: 6447732835518818761}
+  - Key: quest_report1
+    Text: {fileID: -3165350061544498623}
+  - Key: quest_report2
+    Text: {fileID: -2162317145927209813}
+  - Key: quest_state_active
+    Text: {fileID: -595212643517061073}
+  - Key: quest_state_report
+    Text: {fileID: 1955158098666163905}
+  - Key: SecretBox
+    Text: {fileID: -3718362382699947494}
+  - Key: name_0
+    Text: {fileID: -7073358067258788631}
+  - Key: description_0
+    Text: {fileID: 8758545914225007756}
+  - Key: name_1
+    Text: {fileID: 2591778415066816908}
+  - Key: description_1
+    Text: {fileID: -7879110132566526097}
+  - Key: name_2
+    Text: {fileID: 2008441978650166021}
+  - Key: description_2
+    Text: {fileID: 294114283781990281}
+  - Key: name_3
+    Text: {fileID: -4729843209454091167}
+  - Key: description_3
+    Text: {fileID: -7283976482444175769}
+  - Key: name_4
+    Text: {fileID: 4552915748641665303}
+  - Key: description_4
+    Text: {fileID: 125725052985684399}
+  - Key: name_5
+    Text: {fileID: -5828404182469873546}
+  - Key: description_5
+    Text: {fileID: 218338844654534213}
+  - Key: name_6
+    Text: {fileID: 6535847324905878734}
+  - Key: description_6
+    Text: {fileID: 3992471685295179897}
+  - Key: name_7
+    Text: {fileID: -159635152833242987}
+  - Key: description_7
+    Text: {fileID: -8067713249797870455}
+  - Key: name_8
+    Text: {fileID: 1127413291745736588}
+  - Key: description_8
+    Text: {fileID: -1386277492238090574}
+  - Key: diary_0
+    Text: {fileID: -1002467920677432530}
+  - Key: diary_0_0
+    Text: {fileID: -687080929846931711}
+  - Key: diary_0_1
+    Text: {fileID: -941526675760106712}
+  - Key: diary_0_2
+    Text: {fileID: -3015543493420369964}
+  - Key: diary_1
+    Text: {fileID: -3902392826406547382}
+  - Key: diary_1_0
+    Text: {fileID: -5162245636810265501}
+  - Key: diary_1_1
+    Text: {fileID: -2967226272664752822}
+  - Key: diary_1_2
+    Text: {fileID: -3152757630238411414}
+  - Key: diary_2
+    Text: {fileID: 1448884977714651239}
+  - Key: diary_2_0
+    Text: {fileID: 8131478150930508994}
+  - Key: diary_2_1
+    Text: {fileID: -1746561646744087082}
+  - Key: diary_2_2
+    Text: {fileID: -1133981240531661206}
+  - Key: diary_3
+    Text: {fileID: -5148644367100162521}
+  - Key: diary_3_0
+    Text: {fileID: -7219441721271562213}
+  - Key: diary_3_1
+    Text: {fileID: 8768551822430535701}
+  - Key: diary_3_2
+    Text: {fileID: -6308527342836538463}
+  - Key: diary_4
+    Text: {fileID: 6198734123834050514}
+  - Key: diary_4_0
+    Text: {fileID: -5012792752938420390}
+  - Key: diary_4_1
+    Text: {fileID: -3788828462320601623}
+  - Key: diary_4_2
+    Text: {fileID: -6538916150906341270}
+  - Key: diary_5
+    Text: {fileID: 1389456322765150555}
+  - Key: diary_5_0
+    Text: {fileID: 6443405683227568343}
+  - Key: diary_5_1
+    Text: {fileID: 1614131107763338850}
+  - Key: diary_5_2
+    Text: {fileID: -4784401525545374730}
+  - Key: quest_locked
+    Text: {fileID: 803631137267627717}
+  - Key: recruit_occupied
+    Text: {fileID: -4953217986202375107}
+--- !u!114 &5752661504987591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest1_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest1_1
+  translations:
+  - language: 0
+    text: "\u8A9E\u308A\u5834\u306E\u5165\u53E3\u3092\u63A2\u3057\u3066\u307F\u3066\u3002\u6D45\u3044\u7BB1\u306B\u53D6\u3063\u624B\u304C\u4ED8\u3044\u3066\u308B\u3088"
+  - language: 1
+    text: Look near the entrance to the story circle. It is a shallow box with a
+      handle.
+  - language: 2
+    text: "\u53BB\u8BB2\u6545\u4E8B\u7684\u5730\u65B9\u5165\u53E3\u627E\u627E\u3002\u90A3\u662F\u4E2A\u5E26\u63D0\u624B\u7684\u6D45\u7BB1\u5B50\u3002"
+  - language: 3
+    text: "\u041F\u043E\u0438\u0449\u0438 \u0443 \u0432\u0445\u043E\u0434\u0430 \u043D\u0430
+      \u043F\u043B\u043E\u0449\u0430\u0434\u043A\u0443 \u0434\u043B\u044F \u0440\u0430\u0441\u0441\u043A\u0430\u0437\u043E\u0432.
+      \u042D\u0442\u043E \u043D\u0435\u0433\u043B\u0443\u0431\u043E\u043A\u0438\u0439
+      \u044F\u0449\u0438\u043A \u0441 \u0440\u0443\u0447\u043A\u043E\u0439."
+  - language: 4
+    text: "\uC774\uC57C\uAE30\uD130 \uC785\uAD6C\uB97C \uCC3E\uC544\uBD10\uC694.
+      \uC190\uC7A1\uC774\uAC00 \uB2EC\uB9B0 \uC595\uC740 \uC0C1\uC790\uC608\uC694."
+--- !u!114 &125725052985684399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: description_4
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_description_4
+  translations:
+  - language: 0
+    text: "\u78E8\u304D\u5E03\u3068\u5C0F\u9053\u5177\u3092\u5206\u3051\u3066\u3057\u307E\u3046\u6D45\u3044\u7BB1\u3002\u53D6\u3063\u624B\u3092\u6301\u3066\u3070\u305D\u306E\u307E\u307E\u5916\u306B\u6301\u3061\u51FA\u305B\u308B\u3002"
+  - language: 1
+    text: A shallow case with separate spaces for polishing cloths and small tools.
+      It has a handle for carrying outside.
+  - language: 2
+    text: "\u5206\u5F00\u653E\u64E6\u5E03\u548C\u5C0F\u5DE5\u5177\u7684\u6D45\u7BB1\u5B50\uFF0C\u63D0\u7740\u628A\u624B\u5C31\u80FD\u5E26\u51FA\u95E8\u3002"
+  - language: 3
+    text: "\u041D\u0435\u0433\u043B\u0443\u0431\u043E\u043A\u0438\u0439 \u044F\u0449\u0438\u043A
+      \u0441 \u043E\u0442\u0434\u0435\u043B\u0435\u043D\u0438\u044F\u043C\u0438 \u0434\u043B\u044F
+      \u0442\u043A\u0430\u043D\u0438 \u0438 \u043C\u0435\u043B\u043A\u0438\u0445
+      \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442\u043E\u0432. \u0417\u0430
+      \u0440\u0443\u0447\u043A\u0443 \u0435\u0433\u043E \u0443\u0434\u043E\u0431\u043D\u043E
+      \u043D\u0435\u0441\u0442\u0438 \u043D\u0430 \u0443\u043B\u0438\u0446\u0443."
+  - language: 4
+    text: "\uB2E6\uB294 \uCC9C\uACFC \uC791\uC740 \uB3C4\uAD6C\uB97C \uB098\uB220
+      \uB2F4\uB294 \uC595\uC740 \uC0C1\uC790. \uC190\uC7A1\uC774\uB97C \uC7A1\uACE0
+      \uBC16\uC73C\uB85C \uB4E4\uACE0 \uB098\uAC08 \uC218 \uC788\uB2E4."
+--- !u!114 &129866693647701563
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: rabbit
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_rabbit
+  translations:
+  - language: 0
+    text: "\u30B9\u30CD\u30FC\u30B4\u30F3\u306E\u60D1\u661F"
+  - language: 1
+    text: Snagon planet
+  - language: 2
+    text: "Snagon \u661F\u7403"
+  - language: 3
+    text: "\u041F\u043B\u0430\u043D\u0435\u0442\u0430 Snagon"
+  - language: 4
+    text: "\uC2A4\uB098\uACE4 \uD589\uC131"
+--- !u!114 &218338844654534213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: description_5
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_description_5
+  translations:
+  - language: 0
+    text: "\u80CC\u3092\u9810\u3051\u3066\u9C57\u3092\u4E7E\u304B\u305B\u308B\u6905\u5B50\u3002\u65E5\u306A\u305F\u304C\u79FB\u3063\u305F\u3089\u3001\u6905\u5B50\u3082\u4E00\u7DD2\u306B\u79FB\u3059\u3002"
+  - language: 1
+    text: A chair with a backrest for drying your scales. Move it along as the patch
+      of sunlight shifts.
+  - language: 2
+    text: "\u53EF\u4EE5\u9760\u7740\u667E\u5E72\u9CDE\u7247\u7684\u6905\u5B50\u3002\u9633\u5149\u632A\u4E86\u5730\u65B9\uFF0C\u5C31\u628A\u6905\u5B50\u4E5F\u632A\u8FC7\u53BB\u3002"
+  - language: 3
+    text: "\u041A\u0440\u0435\u0441\u043B\u043E \u0441\u043E \u0441\u043F\u0438\u043D\u043A\u043E\u0439,
+      \u0432 \u043A\u043E\u0442\u043E\u0440\u043E\u043C \u0443\u0434\u043E\u0431\u043D\u043E
+      \u0441\u0443\u0448\u0438\u0442\u044C \u0447\u0435\u0448\u0443\u044E. \u0415\u0433\u043E
+      \u043F\u0435\u0440\u0435\u0441\u0442\u0430\u0432\u043B\u044F\u044E\u0442 \u0432\u0441\u043B\u0435\u0434
+      \u0437\u0430 \u0441\u043E\u043B\u043D\u0446\u0435\u043C."
+  - language: 4
+    text: "\uB4F1\uC744 \uAE30\uB300\uACE0 \uBE44\uB298\uC744 \uB9D0\uB9AC\uB294
+      \uC758\uC790. \uD587\uBCD5\uC774 \uC62E\uACA8 \uAC00\uBA74 \uC758\uC790\uB3C4
+      \uD568\uAED8 \uC62E\uAE34\uB2E4."
+--- !u!114 &236519599378651050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest2_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest2_1
+  translations:
+  - language: 0
+    text: "\u98A8\u9CF4\u308A\u5CA9\u9580\u307E\u3067\u884C\u3063\u305F\u3089\u3001\u67F1\u306E\u305D\u3070\u3067\u98A8\u306E\u69D8\u5B50\u3092\u8ABF\u3079\u3066\u304A\u304F\u308C"
+  - language: 1
+    text: When you reach the singing arch, check the wind by the pillar.
+  - language: 2
+    text: "\u5230\u4E86\u9E23\u98CE\u77F3\u95E8\uFF0C\u5C31\u5728\u67F1\u5B50\u65C1\u770B\u770B\u98CE\u7684\u52A8\u9759\u5427\u3002"
+  - language: 3
+    text: "\u0423 \u043F\u043E\u044E\u0449\u0435\u0439 \u0430\u0440\u043A\u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u044C,
+      \u043A\u0430\u043A \u0432\u0435\u0434\u0451\u0442 \u0441\u0435\u0431\u044F
+      \u0432\u0435\u0442\u0435\u0440 \u0432\u043E\u0437\u043B\u0435 \u0441\u0442\u043E\u043B\u0431\u0430."
+  - language: 4
+    text: "\uBC14\uB78C \uC6B0\uB294 \uBC14\uC704 \uBB38\uC5D0 \uB3C4\uCC29\uD558\uBA74
+      \uAE30\uB465 \uACC1\uC5D0\uC11C \uBC14\uB78C\uC774 \uC5B4\uB5A4\uC9C0 \uC0B4\uD3B4\uBD10\uC694."
+--- !u!114 &256068932220617069
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: find_part
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_find_part
+  translations:
+  - language: 0
+    text: "\u624B\u5165\u308C\u9053\u5177\u7BB1\u3092\u62FE\u3046"
+  - language: 1
+    text: Pick up the scale care case
+  - language: 2
+    text: "\u62FE\u8D77\u62A4\u7406\u7BB1"
+  - language: 3
+    text: "\u041F\u043E\u0434\u043D\u044F\u0442\u044C \u044F\u0449\u0438\u043A \u0434\u043B\u044F
+      \u0443\u0445\u043E\u0434\u0430"
+  - language: 4
+    text: "\uC190\uC9C8 \uB3C4\uAD6C\uD568 \uC90D\uAE30"
+--- !u!114 &294114283781990281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: description_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_description_2
+  translations:
+  - language: 0
+    text: "\u77F3\u3092\u53D7\u3051\u308B\u5E95\u3068\u539A\u3044\u6301\u3061\u624B\u304C\u4ED8\u3044\u305F\u7C60\u3002\u5DE5\u623F\u304B\u3089\u96C6\u4F1A\u5834\u6240\u307E\u3067\u6696\u77F3\u3092\u904B\u3076\u3002"
+  - language: 1
+    text: A basket with a stone cradle and a thick handle. Used to carry warmstones
+      from the workshop to gatherings.
+  - language: 2
+    text: "\u5E26\u77F3\u6258\u548C\u7C97\u63D0\u624B\u7684\u7BEE\u5B50\uFF0C\u7528\u6765\u628A\u6696\u77F3\u4ECE\u5DE5\u574A\u9001\u5230\u805A\u4F1A\u5904\u3002"
+  - language: 3
+    text: "\u041A\u043E\u0440\u0437\u0438\u043D\u0430 \u0441 \u043E\u043F\u043E\u0440\u043E\u0439
+      \u0434\u043B\u044F \u043A\u0430\u043C\u043D\u044F \u0438 \u0442\u043E\u043B\u0441\u0442\u043E\u0439
+      \u0440\u0443\u0447\u043A\u043E\u0439. \u0412 \u043D\u0435\u0439 \u043D\u043E\u0441\u044F\u0442
+      \u0442\u0451\u043F\u043B\u044B\u0435 \u043A\u0430\u043C\u043D\u0438 \u0438\u0437
+      \u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u043E\u0439 \u043A \u043C\u0435\u0441\u0442\u0443
+      \u0432\u0441\u0442\u0440\u0435\u0447."
+  - language: 4
+    text: "\uB3CC \uBC1B\uCE68\uACFC \uB450\uAEBC\uC6B4 \uC190\uC7A1\uC774\uAC00
+      \uB2EC\uB9B0 \uBC14\uAD6C\uB2C8. \uACF5\uBC29\uC5D0\uC11C \uBAA8\uC784\uD130\uAE4C\uC9C0
+      \uC628\uAE30\uB3CC\uC744 \uB098\uB978\uB2E4."
+--- !u!114 &803631137267627717
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest_locked
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest_locked
+  translations:
+  - language: 0
+    text: "\u5831\u544A\u3067\u89E3\u7981"
+  - language: 1
+    text: After report
+  - language: 2
+    text: "\u62A5\u544A\u540E\u89E3\u9501"
+  - language: 3
+    text: "\u041F\u043E\u0441\u043B\u0435 \u043E\u0442\u0447\u0451\u0442\u0430"
+  - language: 4
+    text: "\uBCF4\uACE0 \uD6C4 \uD574\uAE08"
+--- !u!114 &1028398785011896632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: traveler
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_traveler
+  translations:
+  - language: 0
+    text: "\u65C5\u652F\u5EA6\u4E2D\u306E\u30B9\u30CD\u30FC\u30B4\u30F3"
+  - language: 1
+    text: Snagon getting ready to travel
+  - language: 2
+    text: "\u6B63\u5728\u51C6\u5907\u51FA\u95E8\u7684Snagon"
+  - language: 3
+    text: "Snagon, \u0441\u043E\u0431\u0440\u0430\u0432\u0448\u0438\u0439\u0441\u044F
+      \u0432 \u0434\u043E\u0440\u043E\u0433\u0443"
+  - language: 4
+    text: "\uC5EC\uD589\uC744 \uC900\uBE44\uD558\uB294 \uC2A4\uB098\uACE4"
+--- !u!114 &1127413291745736588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: name_8
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_name_8
+  translations:
+  - language: 0
+    text: "\u9053\u6848\u5185\u306E\u9CF4\u77F3"
+  - language: 1
+    text: Guide Stone
+  - language: 2
+    text: "\u5F15\u8DEF\u9E23\u77F3"
+  - language: 3
+    text: "\u041F\u0443\u0442\u0435\u0432\u043E\u0439 \u0437\u0432\u0443\u0447\u0430\u0449\u0438\u0439
+      \u043A\u0430\u043C\u0435\u043D\u044C"
+  - language: 4
+    text: "\uAE38\uC7A1\uC774 \uC18C\uB9AC\uB3CC"
+--- !u!114 &1389456322765150555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_5
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_5
+  translations:
+  - language: 0
+    text: "\u8A9E\u308A\u5834\u306E\u5E30\u308A"
+  - language: 1
+    text: Walking home after stories
+  - language: 2
+    text: "\u4ECE\u8BB2\u6545\u4E8B\u7684\u5730\u65B9\u56DE\u5BB6"
+  - language: 3
+    text: "\u0412\u043E\u0437\u0432\u0440\u0430\u0449\u0435\u043D\u0438\u0435 \u043F\u043E\u0441\u043B\u0435
+      \u0440\u0430\u0441\u0441\u043A\u0430\u0437\u043E\u0432"
+  - language: 4
+    text: "\uC774\uC57C\uAE30\uD130\uC5D0\uC11C \uB3CC\uC544\uC624\uB294 \uAE38"
+--- !u!114 &1448884977714651239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_2
+  translations:
+  - language: 0
+    text: "\u5CA9\u9580\u3092\u901A\u308B\u9053"
+  - language: 1
+    text: The route through the arch
+  - language: 2
+    text: "\u7A7F\u8FC7\u77F3\u95E8\u7684\u8DEF"
+  - language: 3
+    text: "\u0414\u043E\u0440\u043E\u0433\u0430 \u0447\u0435\u0440\u0435\u0437 \u0430\u0440\u043A\u0443"
+  - language: 4
+    text: "\uBC14\uC704 \uBB38\uC744 \uC9C0\uB098\uB294 \uAE38"
+--- !u!114 &1614131107763338850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_5_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_5_1
+  translations:
+  - language: 0
+    text: "\u5E30\u308A\u969B\u3001\u65C5\u4EBA\u304C\u4E00\u4EBA\u3067\u540C\u3058\u8A71\u3092\u53E3\u306B\u3057\u3066\u3044\u305F\u3002\u5CA9\u306E\u3068\u3053\u308D\u3060\u3051\u3001\u4E00\u7DD2\u306B\u8A00\u3044\u76F4\u3057\u305F\u3002"
+  - language: 1
+    text: As I left, a traveler was reciting the route alone. We repeated the part
+      about the rock together.
+  - language: 2
+    text: "\u4E34\u8D70\u65F6\uFF0C\u6709\u4E2A\u65C5\u4EBA\u5728\u72EC\u81EA\u590D\u8FF0\u8DEF\u7EBF\u3002\u8BB2\u5230\u5CA9\u77F3\u90A3\u4E00\u6BB5\uFF0C\u6211\u4EEC\u4E00\u8D77\u91CD\u65B0\u8BF4\u4E86\u4E00\u904D\u3002"
+  - language: 3
+    text: "\u0423\u0445\u043E\u0434\u044F, \u0443\u0441\u043B\u044B\u0448\u0430\u043B,
+      \u043A\u0430\u043A \u043F\u0443\u0442\u043D\u0438\u043A \u043F\u043E\u0432\u0442\u043E\u0440\u044F\u0435\u0442
+      \u0434\u043E\u0440\u043E\u0433\u0443 \u043F\u0440\u043E \u0441\u0435\u0431\u044F.
+      \u041C\u0435\u0441\u0442\u043E \u043F\u0440\u043E \u0441\u043A\u0430\u043B\u0443
+      \u043C\u044B \u043F\u0440\u043E\u0433\u043E\u0432\u043E\u0440\u0438\u043B\u0438
+      \u0432\u043C\u0435\u0441\u0442\u0435."
+  - language: 4
+    text: "\uB3CC\uC544\uAC08 \uB54C \uC5EC\uD589\uC790 \uD558\uB098\uAC00 \uD63C\uC790
+      \uAE38 \uC774\uC57C\uAE30\uB97C \uB418\uB1CC\uACE0 \uC788\uC5C8\uB2E4. \uBC14\uC704
+      \uBD80\uBD84\uB9CC \uD568\uAED8 \uB2E4\uC2DC \uB9D0\uD588\uB2E4."
+--- !u!114 &1811330111200690721
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: seeds_delivered
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_seeds_delivered
+  translations:
+  - language: 0
+    text: "\u6696\u77F3\u3092\u6E21\u3057\u307E\u3057\u305F\u3002\u6696\u77F3\u5DE5\u623F\u306B\u623B\u3063\u3066\u5831\u544A\u3057\u3066\u304F\u3060\u3055\u3044\u3002"
+  - language: 1
+    text: Warmstone delivered. Report back at the workshop.
+  - language: 2
+    text: "\u6696\u77F3\u5DF2\u9001\u8FBE\u3002\u8BF7\u56DE\u6696\u77F3\u5DE5\u574A\u62A5\u544A\u3002"
+  - language: 3
+    text: "\u0422\u0451\u043F\u043B\u044B\u0439 \u043A\u0430\u043C\u0435\u043D\u044C
+      \u043F\u0435\u0440\u0435\u0434\u0430\u043D. \u0412\u0435\u0440\u043D\u0438\u0441\u044C
+      \u0432 \u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0443\u044E \u0438
+      \u0434\u043E\u043B\u043E\u0436\u0438."
+  - language: 4
+    text: "\uC628\uAE30\uB3CC\uC744 \uAC74\uB138\uC2B5\uB2C8\uB2E4. \uC628\uAE30\uB3CC
+      \uACF5\uBC29\uC73C\uB85C \uB3CC\uC544\uAC00 \uBCF4\uACE0\uD558\uC138\uC694."
+--- !u!114 &1955158098666163905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest_state_report
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest_state_report
+  translations:
+  - language: 0
+    text: "\u5831\u544A\u5F85\u3061"
+  - language: 1
+    text: Ready to report
+  - language: 2
+    text: "\u5F85\u62A5\u544A"
+  - language: 3
+    text: "\u041C\u043E\u0436\u043D\u043E \u0434\u043E\u043B\u043E\u0436\u0438\u0442\u044C"
+  - language: 4
+    text: "\uBCF4\uACE0 \uB300\uAE30"
+--- !u!114 &2008441978650166021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: name_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_name_2
+  translations:
+  - language: 0
+    text: "\u6696\u77F3\u904B\u3073\u7C60"
+  - language: 1
+    text: Warmstone Basket
+  - language: 2
+    text: "\u6696\u77F3\u63D0\u7BEE"
+  - language: 3
+    text: "\u041A\u043E\u0440\u0437\u0438\u043D\u0430 \u0434\u043B\u044F \u0442\u0451\u043F\u043B\u044B\u0445
+      \u043A\u0430\u043C\u043D\u0435\u0439"
+  - language: 4
+    text: "\uC628\uAE30\uB3CC \uC6B4\uBC18 \uBC14\uAD6C\uB2C8"
+--- !u!114 &2193942326801495991
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest1_3
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest1_3
+  translations:
+  - language: 0
+    text: "\u52A9\u304B\u3063\u305F\u3088\u3002\u78E8\u3044\u305F\u9C57\u304C\u4E7E\u304F\u307E\u3067\u5EA7\u308C\u308B\u6905\u5B50\u3082\u3001\u3088\u304B\u3063\u305F\u3089\u898B\u3066\u3044\u304D\u306A"
+  - language: 1
+    text: That helped. Have a look at the chair if you want somewhere to sit while
+      your scales dry.
+  - language: 2
+    text: "\u5E2E\u5927\u5FD9\u4E86\u3002\u7B49\u9CDE\u7247\u667E\u5E72\u65F6\u53EF\u4EE5\u5750\u5750\u90A3\u628A\u6905\u5B50\uFF0C\u6709\u7A7A\u770B\u770B\u3002"
+  - language: 3
+    text: "\u0412\u044B\u0440\u0443\u0447\u0438\u043B. \u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0438
+      \u043D\u0430 \u043A\u0440\u0435\u0441\u043B\u043E: \u0432 \u043D\u0451\u043C
+      \u0443\u0434\u043E\u0431\u043D\u043E \u0441\u0438\u0434\u0435\u0442\u044C,
+      \u043F\u043E\u043A\u0430 \u0447\u0435\u0448\u0443\u044F \u0441\u043E\u0445\u043D\u0435\u0442."
+  - language: 4
+    text: "\uB355\uBD84\uC5D0 \uC0B4\uC558\uC5B4\uC694. \uBE44\uB298\uC774 \uB9C8\uB97C
+      \uB54C\uAE4C\uC9C0 \uC549\uB294 \uC758\uC790\uB3C4 \uBCF4\uACE0 \uAC00\uC694."
+--- !u!114 &2322998042495365176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: SN-09
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 85
+  BuildObjPrefab: {fileID: 2483856369043570337, guid: b931324c61042e983e677d7110041b5f, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 09dc12af0f53958043d5b499b1b5c9bd, type: 3}
+  BuildObjNameText: {fileID: 2008441978650166021}
+  BuildObjDescriptionText: {fileID: 294114283781990281}
+  Rarity: 2
+  Price: 420
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3
+--- !u!114 &2591778415066816908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: name_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_name_1
+  translations:
+  - language: 0
+    text: "\u4FDD\u6E29\u77F3\u9262"
+  - language: 1
+    text: Heat-retaining Stone Bowl
+  - language: 2
+    text: "\u4FDD\u6E29\u77F3\u94B5"
+  - language: 3
+    text: "\u041A\u0430\u043C\u0435\u043D\u043D\u0430\u044F \u0447\u0430\u0448\u0430
+      \u0434\u043B\u044F \u0442\u0435\u043F\u043B\u0430"
+  - language: 4
+    text: "\uBCF4\uC628 \uB3CC\uADF8\uB987"
+--- !u!114 &3889360246448075261
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: SN-07
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 83
+  BuildObjPrefab: {fileID: 178720263695764994, guid: 688e0604a1d4eac85e6c07488e386c8e, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 620ad58591ff6aba0327492220b5fd72, type: 3}
+  BuildObjNameText: {fileID: -7073358067258788631}
+  BuildObjDescriptionText: {fileID: 8758545914225007756}
+  Rarity: 1
+  Price: 240
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3
+--- !u!114 &3895564828359651464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest0_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest0_1
+  translations:
+  - language: 0
+    text: "\u6696\u77F3\u306F\u9810\u3051\u305F\u3088\u3002\u98A8\u8AAD\u307F\u9053\u5177\u5E97\u306E\u5E97\u54E1\u306B\u6E21\u3057\u3066\u304A\u304F\u308C"
+  - language: 1
+    text: You have the warmstone. Hand it to the wind shopkeeper.
+  - language: 2
+    text: "\u6696\u77F3\u4EA4\u7ED9\u4F60\u4E86\uFF0C\u8BF7\u9001\u7ED9\u89C2\u98CE\u7528\u5177\u5E97\u7684\u5E97\u5458\u3002"
+  - language: 3
+    text: "\u041A\u0430\u043C\u0435\u043D\u044C \u0443 \u0442\u0435\u0431\u044F.
+      \u041F\u0435\u0440\u0435\u0434\u0430\u0439 \u0435\u0433\u043E \u0445\u043E\u0437\u044F\u0438\u043D\u0443
+      \u043B\u0430\u0432\u043A\u0438 \u0432\u0435\u0442\u0440\u043E\u0447\u0442\u0435\u0446\u0430."
+  - language: 4
+    text: "\uC628\uAE30\uB3CC\uC740 \uB9E1\uACBC\uC5B4\uC694. \uBC14\uB78C \uC77D\uAE30
+      \uB3C4\uAD6C\uC810 \uC8FC\uC778\uC5D0\uAC8C \uAC74\uB124\uC8FC\uC138\uC694."
+--- !u!114 &3968959821989857787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: traveler_offer_host
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_traveler_offer_host
+  translations:
+  - language: 0
+    text: "\u6751\u9577\u3055\u3093\u3001\u3053\u3053\u306E\u6848\u5185\u304C\u6E08\u3093\u3060\u3089\u3001\u30DB\u30B9\u30C8\u306E\u60D1\u661F\u306B\u3082\u884C\u3063\u3066\u307F\u305F\u3044\u306A\u3002\u30AA\u30A4\u30E9\u304C\u624B\u4F1D\u3048\u308B\u3053\u3068\u3001\u4F1D\u3048\u3066\u304F\u308C\u308B\u304B\u3044\uFF1F"
+  - language: 1
+    text: Chief, when we finish here, I would like to visit the host planet. Could
+      you tell them I would be glad to help?
+  - language: 2
+    text: "\u6751\u957F\uFF0C\u7B49\u8FD9\u8FB9\u5FD9\u5B8C\uFF0C\u6211\u60F3\u53BB\u623F\u4E3B\u7684\u661F\u7403\u770B\u770B\u3002\u80FD\u5E2E\u6211\u8F6C\u544A\u4E00\u58F0\uFF0C\u8BF4\u6211\u613F\u610F\u5E2E\u5FD9\u5417\uFF1F"
+  - language: 3
+    text: "\u0421\u0442\u0430\u0440\u043E\u0441\u0442\u0430, \u043A\u043E\u0433\u0434\u0430
+      \u0437\u0430\u043A\u043E\u043D\u0447\u0438\u043C \u0437\u0434\u0435\u0441\u044C,
+      \u044F \u0445\u043E\u0442\u0435\u043B \u0431\u044B \u043F\u043E\u0431\u044B\u0432\u0430\u0442\u044C
+      \u043D\u0430 \u043F\u043B\u0430\u043D\u0435\u0442\u0435 \u0445\u043E\u0437\u044F\u0438\u043D\u0430.
+      \u041F\u0435\u0440\u0435\u0434\u0430\u0448\u044C, \u0447\u0442\u043E \u044F
+      \u0433\u043E\u0442\u043E\u0432 \u043F\u043E\u043C\u043E\u0447\u044C?"
+  - language: 4
+    text: "\uCD0C\uC7A5\uB2D8, \uC5EC\uAE30 \uC77C\uC774 \uB05D\uB098\uBA74 \uD638\uC2A4\uD2B8\uC758
+      \uD589\uC131\uC5D0\uB3C4 \uAC00 \uBCF4\uACE0 \uC2F6\uC5B4\uC694. \uC81C\uAC00
+      \uB3C4\uC6B8 \uC218 \uC788\uB2E4\uACE0 \uC804\uD574 \uC904\uB798\uC694?"
+--- !u!114 &3992471685295179897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: description_6
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_description_6
+  translations:
+  - language: 0
+    text: "\u9053\u306B\u51FA\u308B\u524D\u306B\u98A8\u5411\u304D\u3092\u78BA\u304B\u3081\u308B\u7FBD\u6839\u3002\u652F\u67F1\u304C\u9AD8\u304F\u3001\u96E2\u308C\u305F\u3068\u3053\u308D\u304B\u3089\u3082\u898B\u3084\u3059\u3044\u3002"
+  - language: 1
+    text: A vane for checking the wind before heading out. Its tall post keeps it
+      visible from a distance.
+  - language: 2
+    text: "\u51FA\u95E8\u524D\u7528\u6765\u8FA8\u98CE\u5411\u7684\u7FFC\u677F\u3002\u652F\u67F1\u9AD8\uFF0C\u79BB\u8FDC\u4E5F\u80FD\u770B\u6E05\u3002"
+  - language: 3
+    text: "\u0424\u043B\u044E\u0433\u0435\u0440, \u043F\u043E \u043A\u043E\u0442\u043E\u0440\u043E\u043C\u0443
+      \u043F\u0435\u0440\u0435\u0434 \u0432\u044B\u0445\u043E\u0434\u043E\u043C \u0441\u0432\u0435\u0440\u044F\u044E\u0442
+      \u0432\u0435\u0442\u0435\u0440. \u041D\u0430 \u0432\u044B\u0441\u043E\u043A\u043E\u0439
+      \u0441\u0442\u043E\u0439\u043A\u0435 \u043E\u043D \u0432\u0438\u0434\u0435\u043D
+      \u0438\u0437\u0434\u0430\u043B\u0435\u043A\u0430."
+  - language: 4
+    text: "\uAE38\uC744 \uB098\uC11C\uAE30 \uC804\uC5D0 \uD48D\uD5A5\uC744 \uBCF4\uB294
+      \uB0A0\uAC1C. \uAE30\uB465\uC774 \uB192\uC544\uC11C \uBA40\uB9AC\uC11C\uB3C4
+      \uC798 \uBCF4\uC778\uB2E4."
+--- !u!114 &4405681502690327896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: traveler_offer_host_after
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_traveler_offer_host_after
+  translations:
+  - language: 0
+    text: "\u30DB\u30B9\u30C8\u306E\u60D1\u661F\u306B\u3082\u884C\u3063\u3066\u307F\u305F\u3044\u3093\u3060\u3002\u30AA\u30A4\u30E9\u304C\u9078\u3093\u3060\u4ED5\u4E8B\u3092\u624B\u4F1D\u3063\u3066\u3001\u3072\u3068\u4F11\u307F\u3057\u305F\u304F\u306A\u3063\u305F\u3089\u6545\u90F7\u306B\u5E30\u308B\u3002\u305D\u3046\u4F1D\u3048\u3066\u304F\u308C\u308B\u304B\u3044\uFF1F"
+  - language: 1
+    text: I would like to visit the host planet. I will choose how to help and come
+      home when I want to rest. Could you tell them that?
+  - language: 2
+    text: "\u6211\u4E5F\u60F3\u53BB\u623F\u4E3B\u7684\u661F\u7403\u3002\u6211\u4F1A\u81EA\u5DF1\u6311\u6D3B\u513F\u505A\uFF0C\u60F3\u4F11\u606F\u65F6\u5C31\u56DE\u5BB6\u3002\u80FD\u8FD9\u6837\u8F6C\u544A\u5417\uFF1F"
+  - language: 3
+    text: "\u0425\u043E\u0447\u0443 \u043F\u043E\u0431\u044B\u0432\u0430\u0442\u044C
+      \u043D\u0430 \u043F\u043B\u0430\u043D\u0435\u0442\u0435 \u0445\u043E\u0437\u044F\u0438\u043D\u0430.
+      \u0421\u0430\u043C \u0432\u044B\u0431\u0435\u0440\u0443, \u0447\u0435\u043C
+      \u043F\u043E\u043C\u043E\u0447\u044C, \u0438 \u0432\u0435\u0440\u043D\u0443\u0441\u044C
+      \u0434\u043E\u043C\u043E\u0439, \u043A\u043E\u0433\u0434\u0430 \u0437\u0430\u0445\u043E\u0447\u0443
+      \u043E\u0442\u0434\u043E\u0445\u043D\u0443\u0442\u044C. \u041F\u0435\u0440\u0435\u0434\u0430\u0448\u044C?"
+  - language: 4
+    text: "\uD638\uC2A4\uD2B8\uC758 \uD589\uC131\uC5D0\uB3C4 \uAC00 \uBCF4\uACE0
+      \uC2F6\uC5B4\uC694. \uC81C\uAC00 \uACE0\uB978 \uC77C\uC744 \uB3D5\uACE0 \uC26C\uACE0
+      \uC2F6\uC5B4\uC9C0\uBA74 \uACE0\uD5A5\uC73C\uB85C \uB3CC\uC544\uC62C \uAC70\uC608\uC694.
+      \uADF8\uB807\uAC8C \uC804\uD574 \uC904\uB798\uC694?"
+--- !u!114 &4552915748641665303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: name_4
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_name_4
+  translations:
+  - language: 0
+    text: "\u624B\u5165\u308C\u9053\u5177\u7BB1"
+  - language: 1
+    text: Scale Care Case
+  - language: 2
+    text: "\u9CDE\u7247\u62A4\u7406\u7BB1"
+  - language: 3
+    text: "\u042F\u0449\u0438\u043A \u0434\u043B\u044F \u0443\u0445\u043E\u0434\u0430
+      \u0437\u0430 \u0447\u0435\u0448\u0443\u0451\u0439"
+  - language: 4
+    text: "\uBE44\uB298 \uC190\uC9C8 \uB3C4\uAD6C\uD568"
+--- !u!114 &4952441725878656864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest2_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest2_2
+  translations:
+  - language: 0
+    text: "\u3069\u3093\u306A\u97F3\u3060\u3063\u305F\uFF1F \u805E\u3044\u305F\u3053\u3068\u3092\u305D\u306E\u307E\u307E\u6559\u3048\u3066\u304A\u304F\u308C"
+  - language: 1
+    text: What did it sound like? Just tell me what you heard.
+  - language: 2
+    text: "\u662F\u4EC0\u4E48\u58F0\u97F3\uFF1F\u7167\u4F60\u542C\u5230\u7684\u544A\u8BC9\u6211\u5C31\u597D\u3002"
+  - language: 3
+    text: "\u0427\u0442\u043E \u0431\u044B\u043B\u043E \u0441\u043B\u044B\u0448\u043D\u043E?
+      \u041F\u0440\u043E\u0441\u0442\u043E \u0440\u0430\u0441\u0441\u043A\u0430\u0436\u0438,
+      \u043A\u0430\u043A \u0437\u0432\u0443\u0447\u0430\u043B \u0432\u0435\u0442\u0435\u0440."
+  - language: 4
+    text: "\uBB34\uC2A8 \uC18C\uB9AC\uC600\uC5B4\uC694? \uB4E4\uC740 \uADF8\uB300\uB85C
+      \uC54C\uB824 \uC8FC\uC138\uC694."
+--- !u!114 &5177715769283592413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: merchant2_after
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_merchant2_after
+  translations:
+  - language: 0
+    text: "\u3046\u3055\u304E\u661F\u4EBA\u306E\u914D\u9054\u5C4B\u306B\u3001\u6B21\u306F\u30AA\u30A4\u30E9\u304C\u9053\u3092\u805E\u304D\u306B\u884C\u304F\u3088\u3002\u98A8\u306E\u5F31\u3044\u65E5\u306B\u51FA\u3088\u3046\u3068\u601D\u3063\u3066\u308B"
+  - language: 1
+    text: Next time I will ask the Rabbit courier to show me the way. I think I will
+      go on a calm day.
+  - language: 2
+    text: "\u4E0B\u6B21\u6211\u8981\u53BB\u5411\u5154\u661F\u5FEB\u9012\u5458\u95EE\u8DEF\u3002\u6211\u6253\u7B97\u6311\u4E2A\u98CE\u5C0F\u7684\u65E5\u5B50\u51FA\u53D1\u3002"
+  - language: 3
+    text: "\u0412 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0439 \u0440\u0430\u0437
+      \u0441\u0430\u043C \u043F\u043E\u043F\u0440\u043E\u0448\u0443 \u043A\u0440\u043E\u043B\u0438\u043A\u0430-\u043A\u0443\u0440\u044C\u0435\u0440\u0430
+      \u043F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u0434\u043E\u0440\u043E\u0433\u0443.
+      \u0412\u044B\u0439\u0434\u0443, \u043A\u043E\u0433\u0434\u0430 \u0432\u0435\u0442\u0435\u0440
+      \u0443\u0442\u0438\u0445\u043D\u0435\u0442."
+  - language: 4
+    text: "\uB2E4\uC74C\uC5D0\uB294 \uC81C\uAC00 \uD1A0\uB07C \uBC30\uB2EC\uC6D0\uD55C\uD14C
+      \uAE38\uC744 \uBB3C\uC73C\uB7EC \uAC08 \uAC70\uC608\uC694. \uBC14\uB78C\uC774
+      \uC57D\uD55C \uB0A0 \uB5A0\uB098\uB824\uACE0\uC694."
+--- !u!114 &5388541085425970440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: shop2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_shop2
+  translations:
+  - language: 0
+    text: "\u98A8\u8AAD\u307F\u9053\u5177\u5E97"
+  - language: 1
+    text: Wind Reading Shop
+  - language: 2
+    text: "\u89C2\u98CE\u7528\u5177\u5E97"
+  - language: 3
+    text: "\u041B\u0430\u0432\u043A\u0430 \u0432\u0435\u0442\u0440\u043E\u0447\u0442\u0435\u0446\u0430"
+  - language: 4
+    text: "\uBC14\uB78C \uC77D\uAE30 \uB3C4\uAD6C\uC810"
+--- !u!114 &6198734123834050514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_4
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_4
+  translations:
+  - language: 0
+    text: "\u98A8\u539F\u304B\u3089\u306E\u8377\u7269"
+  - language: 1
+    text: A parcel from the windy plains
+  - language: 2
+    text: "\u98CE\u539F\u6765\u7684\u5305\u88F9"
+  - language: 3
+    text: "\u041F\u043E\u0441\u044B\u043B\u043A\u0430 \u0441 \u0432\u0435\u0442\u0440\u0435\u043D\u044B\u0445
+      \u0440\u0430\u0432\u043D\u0438\u043D"
+  - language: 4
+    text: "\uBC14\uB78C \uD3C9\uC6D0\uC5D0\uC11C \uC628 \uC9D0"
+--- !u!114 &6443405683227568343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_5_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_5_0
+  translations:
+  - language: 0
+    text: "\u540C\u3058\u9053\u306E\u8A71\u3092\u4E09\u5EA6\u805E\u3044\u305F\u3002\u4E09\u5EA6\u76EE\u3067\u3084\u3063\u3068\u3001\u66F2\u304C\u308B\u306E\u304C\u5CA9\u306E\u624B\u524D\u3060\u3068\u5206\u304B\u3063\u305F\u3002"
+  - language: 1
+    text: I heard the same route three times. On the third telling I finally realized
+      the turn came before the rock.
+  - language: 2
+    text: "\u540C\u4E00\u6761\u8DEF\u542C\u4E86\u4E09\u904D\u3002\u7B2C\u4E09\u904D\u624D\u660E\u767D\u8981\u5728\u5CA9\u77F3\u524D\u9762\u62D0\u5F2F\u3002"
+  - language: 3
+    text: "\u0422\u0440\u0438\u0436\u0434\u044B \u0441\u043B\u0443\u0448\u0430\u043B
+      \u043F\u0440\u043E \u043E\u0434\u043D\u0443 \u0434\u043E\u0440\u043E\u0433\u0443.
+      \u0422\u043E\u043B\u044C\u043A\u043E \u043D\u0430 \u0442\u0440\u0435\u0442\u0438\u0439
+      \u0440\u0430\u0437 \u043F\u043E\u043D\u044F\u043B, \u0447\u0442\u043E \u0441\u0432\u043E\u0440\u0430\u0447\u0438\u0432\u0430\u0442\u044C
+      \u043D\u0443\u0436\u043D\u043E \u043F\u0435\u0440\u0435\u0434 \u0441\u043A\u0430\u043B\u043E\u0439."
+  - language: 4
+    text: "\uAC19\uC740 \uAE38 \uC774\uC57C\uAE30\uB97C \uC138 \uBC88 \uB4E4\uC5C8\uB2E4.
+      \uC138 \uBC88\uC9F8\uC5D0\uC57C \uBC14\uC704 \uC55E\uC5D0\uC11C \uB3CC\uC544\uC57C
+      \uD55C\uB2E4\uB294 \uAC78 \uC54C\uC558\uB2E4."
+--- !u!114 &6447732835518818761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest_report0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest_report0
+  translations:
+  - language: 0
+    text: "\u6696\u77F3\u5DE5\u623F\u306E\u5E97\u54E1\u306B\u5831\u544A\u3059\u308B\u3002"
+  - language: 1
+    text: Report to the warmstone workshop keeper.
+  - language: 2
+    text: "\u5411\u6696\u77F3\u5DE5\u574A\u7684\u5E97\u5458\u62A5\u544A\u3002"
+  - language: 3
+    text: "\u0414\u043E\u043B\u043E\u0436\u0438\u0442\u044C \u0445\u043E\u0437\u044F\u0438\u043D\u0443
+      \u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u043E\u0439 \u0442\u0451\u043F\u043B\u044B\u0445
+      \u043A\u0430\u043C\u043D\u0435\u0439."
+  - language: 4
+    text: "\uC628\uAE30\uB3CC \uACF5\uBC29 \uC8FC\uC778\uC5D0\uAC8C \uBCF4\uACE0\uD558\uC138\uC694."
+--- !u!114 &6535847324905878734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: name_6
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_name_6
+  translations:
+  - language: 0
+    text: "\u98A8\u8AAD\u307F\u7FBD\u6839"
+  - language: 1
+    text: Wind Vane
+  - language: 2
+    text: "\u89C2\u98CE\u7FFC"
+  - language: 3
+    text: "\u0424\u043B\u044E\u0433\u0435\u0440"
+  - language: 4
+    text: "\uD48D\uD5A5 \uB0A0\uAC1C"
+--- !u!114 &6676827818350127351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest2_3
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest2_3
+  translations:
+  - language: 0
+    text: "\u305D\u306E\u97F3\u306A\u3089\u5CA9\u68DA\u306E\u5411\u3053\u3046\u307E\u3067\u98A8\u304C\u901A\u3063\u3066\u308B\u306D\u3002\u9053\u6848\u5185\u306E\u9CF4\u77F3\u3082\u7528\u610F\u3057\u3066\u3042\u308B\u3088"
+  - language: 1
+    text: That sound means the wind is reaching past the ledge. I have a guide stone
+      ready for you, too.
+  - language: 2
+    text: "\u8FD9\u79CD\u58F0\u97F3\u8BF4\u660E\u98CE\u5439\u8FC7\u4E86\u5CA9\u53F0\u3002\u6211\u4E5F\u51C6\u5907\u4E86\u5F15\u8DEF\u9E23\u77F3\u3002"
+  - language: 3
+    text: "\u041F\u043E \u0442\u0430\u043A\u043E\u043C\u0443 \u0437\u0432\u0443\u043A\u0443
+      \u044F\u0441\u043D\u043E, \u0447\u0442\u043E \u0432\u0435\u0442\u0435\u0440
+      \u0434\u043E\u0448\u0451\u043B \u0437\u0430 \u0443\u0441\u0442\u0443\u043F.
+      \u042F \u0438 \u043F\u0443\u0442\u0435\u0432\u043E\u0439 \u043A\u0430\u043C\u0435\u043D\u044C
+      \u043F\u0440\u0438\u0433\u043E\u0442\u043E\u0432\u0438\u043B."
+  - language: 4
+    text: "\uADF8 \uC18C\uB9AC\uB77C\uBA74 \uBC14\uC704\uD131 \uB108\uBA38\uB85C
+      \uBC14\uB78C\uC774 \uC9C0\uB098\uAC00\uACE0 \uC788\uACA0\uB124\uC694. \uAE38\uC7A1\uC774
+      \uC18C\uB9AC\uB3CC\uB3C4 \uC900\uBE44\uD574 \uB480\uC5B4\uC694."
+--- !u!114 &7318095676944792716
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: shop0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_shop0
+  translations:
+  - language: 0
+    text: "\u6696\u77F3\u5DE5\u623F"
+  - language: 1
+    text: Warmstone Workshop
+  - language: 2
+    text: "\u6696\u77F3\u5DE5\u574A"
+  - language: 3
+    text: "\u041C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0430\u044F \u0442\u0451\u043F\u043B\u044B\u0445
+      \u043A\u0430\u043C\u043D\u0435\u0439"
+  - language: 4
+    text: "\uC628\uAE30\uB3CC \uACF5\uBC29"
+--- !u!114 &7386756761428474750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: merchant2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_merchant2
+  translations:
+  - language: 0
+    text: "\u6751\u9577\u3055\u3093\u3001\u98A8\u306E\u97F3\u304C\u4F4E\u304F\u306A\u3063\u305F\u3089\u3001\u5CA9\u306E\u9670\u3067\u5C11\u3057\u5F85\u3063\u3066\u307F\u306A\u3002\u30AA\u30A4\u30E9\u306F\u305D\u308C\u3067\u4F55\u5EA6\u3082\u8377\u7269\u3092\u6FE1\u3089\u3055\u305A\u306B\u6E08\u3093\u3060\u3088"
+  - language: 1
+    text: Chief, when the wind drops to a low note, wait behind a rock. That has
+      kept my bundles dry more than once.
+  - language: 2
+    text: "\u6751\u957F\uFF0C\u98CE\u58F0\u53D8\u4F4E\u65F6\uFF0C\u5C31\u5230\u5CA9\u77F3\u80CC\u540E\u7B49\u4E00\u4F1A\u513F\u3002\u6211\u8FD9\u6837\u8EB2\u8FC7\u597D\u51E0\u573A\u96E8\uFF0C\u884C\u674E\u4E5F\u6CA1\u6DCB\u6E7F\u3002"
+  - language: 3
+    text: "\u0421\u0442\u0430\u0440\u043E\u0441\u0442\u0430, \u043A\u043E\u0433\u0434\u0430
+      \u0432\u0435\u0442\u0435\u0440 \u0437\u0430\u0433\u0443\u0434\u0438\u0442 \u043D\u0438\u0437\u043A\u043E,
+      \u043F\u0435\u0440\u0435\u0436\u0434\u0438 \u0437\u0430 \u0441\u043A\u0430\u043B\u043E\u0439.
+      \u042F \u0442\u0430\u043A \u043D\u0435 \u0440\u0430\u0437 \u0441\u043F\u0430\u0441\u0430\u043B
+      \u043F\u043E\u043A\u043B\u0430\u0436\u0443 \u043E\u0442 \u0434\u043E\u0436\u0434\u044F."
+  - language: 4
+    text: "\uCD0C\uC7A5\uB2D8, \uBC14\uB78C \uC18C\uB9AC\uAC00 \uB0AE\uC544\uC9C0\uBA74
+      \uBC14\uC704 \uB4A4\uC5D0\uC11C \uC7A0\uAE50 \uAE30\uB2E4\uB824 \uBCF4\uC138\uC694.
+      \uB355\uBD84\uC5D0 \uC9D0\uC774 \uC816\uC9C0 \uC54A\uC740 \uC801\uC774 \uC5EC\uB7EC
+      \uBC88\uC774\uC5D0\uC694."
+--- !u!114 &7401901171501293881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: SN-10
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 86
+  BuildObjPrefab: {fileID: 5111523801214865222, guid: 72cdcf31c23542d4711bce8bb36cc797, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: cc1d89673a0d3e83c52321d6158c8e0a, type: 3}
+  BuildObjNameText: {fileID: -4729843209454091167}
+  BuildObjDescriptionText: {fileID: -7283976482444175769}
+  Rarity: 1
+  Price: 240
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3
+--- !u!114 &8131478150930508994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_2_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_2_0
+  translations:
+  - language: 0
+    text: "\u5CA9\u9580\u3067\u306F\u97F3\u304C\u4F4E\u304F\u3001\u5CA9\u68DA\u306B\u51FA\u308B\u3068\u6E7F\u3063\u305F\u5302\u3044\u304C\u3057\u305F\u3002\u4ECA\u65E5\u306F\u5CE0\u3092\u56DE\u3089\u305A\u5E30\u3063\u305F\u3002"
+  - language: 1
+    text: The arch sounded low and the ledge smelled damp. I came home without going
+      around the pass today.
+  - language: 2
+    text: "\u77F3\u95E8\u91CC\u58F0\u97F3\u4F4E\u6C89\uFF0C\u8D70\u5230\u5CA9\u53F0\u95FB\u5230\u4E86\u6F6E\u6C14\u3002\u4ECA\u5929\u6CA1\u7ED5\u5C71\u53E3\uFF0C\u76F4\u63A5\u56DE\u5BB6\u4E86\u3002"
+  - language: 3
+    text: "\u0423 \u0430\u0440\u043A\u0438 \u0437\u0432\u0443\u043A \u0431\u044B\u043B
+      \u043D\u0438\u0437\u043A\u0438\u0439, \u0430 \u043D\u0430 \u0443\u0441\u0442\u0443\u043F\u0435
+      \u043F\u0430\u0445\u043B\u043E \u0441\u044B\u0440\u043E\u0441\u0442\u044C\u044E.
+      \u0421\u0435\u0433\u043E\u0434\u043D\u044F \u0432\u0435\u0440\u043D\u0443\u043B\u0441\u044F,
+      \u043D\u0435 \u043E\u0431\u0445\u043E\u0434\u044F \u043F\u0435\u0440\u0435\u0432\u0430\u043B."
+  - language: 4
+    text: "\uBC14\uC704 \uBB38\uC5D0\uC11C\uB294 \uC18C\uB9AC\uAC00 \uB0AE\uC558\uACE0
+      \uBC14\uC704\uD131\uC5D0 \uB098\uC624\uB2C8 \uC2B5\uD55C \uB0C4\uC0C8\uAC00
+      \uB0AC\uB2E4. \uC624\uB298\uC740 \uACE0\uAC1C\uB97C \uB3CC\uC544\uAC00\uC9C0
+      \uC54A\uACE0 \uC9D1\uC5D0 \uC654\uB2E4."
+--- !u!114 &8204982379773431219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest0_2
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest0_2
+  translations:
+  - language: 0
+    text: "\u6E21\u3057\u3066\u304F\u308C\u305F\u3093\u3060\u306D\u3002\u3072\u3068\u8A00\u3001\u5831\u544A\u3092\u805E\u304B\u305B\u3066\u304A\u304F\u308C"
+  - language: 1
+    text: You got it there. Tell me how it went.
+  - language: 2
+    text: "\u9001\u5230\u4E86\u554A\u3002\u6765\u8DDF\u6211\u8BF4\u8BF4\u5427\u3002"
+  - language: 3
+    text: "\u0414\u043E\u0441\u0442\u0430\u0432\u0438\u043B, \u0437\u043D\u0430\u0447\u0438\u0442.
+      \u0420\u0430\u0441\u0441\u043A\u0430\u0436\u0438, \u043A\u0430\u043A \u0432\u0441\u0451
+      \u043F\u0440\u043E\u0448\u043B\u043E."
+  - language: 4
+    text: "\uC804\uD574 \uC92C\uAD70\uC694. \uC5B4\uB5BB\uAC8C \uB410\uB294\uC9C0
+      \uC774\uC57C\uAE30\uD574 \uC8FC\uC138\uC694."
+--- !u!114 &8758545914225007756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: description_0
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_description_0
+  translations:
+  - language: 0
+    text: "\u3078\u3053\u307F\u306B\u6696\u77F3\u3092\u7F6E\u304F\u4F4E\u3044\u5BDD\u5E8A\u3002\u98A8\u306E\u5F31\u3044\u5834\u6240\u3078\u904B\u3093\u3067\u663C\u5BDD\u306B\u4F7F\u3046\u3002"
+  - language: 1
+    text: A low bed with a hollow for a warmstone. Move it out of the wind for a
+      nap.
+  - language: 2
+    text: "\u5E26\u6696\u77F3\u51F9\u69FD\u7684\u77EE\u5E8A\u3002\u642C\u5230\u80CC\u98CE\u5904\u5C31\u80FD\u5C0F\u7761\u3002"
+  - language: 3
+    text: "\u041D\u0438\u0437\u043A\u0430\u044F \u043B\u0435\u0436\u0430\u043D\u043A\u0430
+      \u0441 \u0432\u044B\u0435\u043C\u043A\u043E\u0439 \u0434\u043B\u044F \u0442\u0451\u043F\u043B\u043E\u0433\u043E
+      \u043A\u0430\u043C\u043D\u044F. \u0415\u0451 \u043F\u0435\u0440\u0435\u043D\u043E\u0441\u044F\u0442
+      \u0432 \u0437\u0430\u0442\u0438\u0448\u044C\u0435 \u0434\u043B\u044F \u0434\u043D\u0435\u0432\u043D\u043E\u0433\u043E
+      \u0441\u043D\u0430."
+  - language: 4
+    text: "\uC628\uAE30\uB3CC\uC744 \uB193\uB294 \uD648\uC774 \uC788\uB294 \uB0AE\uC740
+      \uC7A0\uC790\uB9AC. \uBC14\uB78C\uC774 \uC57D\uD55C \uACF3\uC73C\uB85C \uC62E\uACA8
+      \uB0AE\uC7A0\uC744 \uC794\uB2E4."
+--- !u!114 &8768551822430535701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: diary_3_1
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_diary_3_1
+  translations:
+  - language: 0
+    text: "\u6905\u5B50\u3092\u52D5\u304B\u3059\u97F3\u3067\u96A3\u304C\u76EE\u3092\u899A\u307E\u3057\u305F\u3002\u6B21\u306F\u6577\u7269\u3054\u3068\u5F15\u304F\u3053\u3068\u306B\u3059\u308B\u3002"
+  - language: 1
+    text: Moving the chair woke my neighbor. Next time I will pull it along with
+      the mat underneath.
+  - language: 2
+    text: "\u632A\u6905\u5B50\u7684\u58F0\u97F3\u5435\u9192\u4E86\u90BB\u5C45\u3002\u4E0B\u6B21\u8FDE\u5E95\u4E0B\u7684\u57AB\u5B50\u4E00\u8D77\u62D6\u3002"
+  - language: 3
+    text: "\u0428\u0443\u043C \u043E\u0442 \u043A\u0440\u0435\u0441\u043B\u0430 \u0440\u0430\u0437\u0431\u0443\u0434\u0438\u043B
+      \u0441\u043E\u0441\u0435\u0434\u0430. \u0412 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0439
+      \u0440\u0430\u0437 \u043F\u043E\u0442\u044F\u043D\u0443 \u0435\u0433\u043E
+      \u0432\u043C\u0435\u0441\u0442\u0435 \u0441 \u043A\u043E\u0432\u0440\u0438\u043A\u043E\u043C."
+  - language: 4
+    text: "\uC758\uC790\uB97C \uC62E\uAE30\uB294 \uC18C\uB9AC\uC5D0 \uC606\uC9D1\uC774
+      \uAE7C\uB2E4. \uB2E4\uC74C\uC5D0\uB294 \uAE54\uAC1C\uC9F8\uB85C \uB04C\uC5B4\uC57C\uACA0\uB2E4."
+--- !u!114 &8983487577338566641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: SN-13
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 89
+  BuildObjPrefab: {fileID: 26551876014375050, guid: f111a6951a11ff6ec60dd715bc3119ff, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: 6d3acecf2d1ebe397a2751296f56e697, type: 3}
+  BuildObjNameText: {fileID: 6535847324905878734}
+  BuildObjDescriptionText: {fileID: 3992471685295179897}
+  Rarity: 1
+  Price: 320
+  PlaceArea: 0
+  GreenPointCategory: 0
+  GreenPointOverride: -1
+  ExcludeFromShop: 1
+  MinStock: 1
+  MaxStock: 3
+--- !u!114 &9064574788596044538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: quest_next_seeds
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: snagon_visit_quest_next_seeds
+  translations:
+  - language: 0
+    text: "\u98A8\u8AAD\u307F\u9053\u5177\u5E97\u306E\u5E97\u54E1\u306B\u6696\u77F3\u3092\u6E21\u3059\u3002"
+  - language: 1
+    text: Deliver the warmstone to the wind shopkeeper.
+  - language: 2
+    text: "\u628A\u6696\u77F3\u4EA4\u7ED9\u89C2\u98CE\u7528\u5177\u5E97\u7684\u5E97\u5458\u3002"
+  - language: 3
+    text: "\u041F\u0435\u0440\u0435\u0434\u0430\u0442\u044C \u0442\u0451\u043F\u043B\u044B\u0439
+      \u043A\u0430\u043C\u0435\u043D\u044C \u0445\u043E\u0437\u044F\u0438\u043D\u0443
+      \u043B\u0430\u0432\u043A\u0438 \u0432\u0435\u0442\u0440\u043E\u0447\u0442\u0435\u0446\u0430."
+  - language: 4
+    text: "\uBC14\uB78C \uC77D\uAE30 \uB3C4\uAD6C\uC810 \uC8FC\uC778\uC5D0\uAC8C
+      \uC628\uAE30\uB3CC\uC744 \uAC74\uB124\uC138\uC694."

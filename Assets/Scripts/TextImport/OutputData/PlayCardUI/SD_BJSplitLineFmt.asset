@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: SD_BJSplitLineFmt
+  m_EditorClassIdentifier: Assembly-CSharp::TextImport.TextDataSO
+  key: SD_BJSplitLineFmt
+  translations:
+  - language: 0
+    text: "\u30CF\u30F3\u30C9 {0}: {1}"
+  - language: 1
+    text: 'Hand {0}: {1}'
+  - language: 2
+    text: "\u624B\u724C{0}\uFF1A{1\uFF5D"
+  - language: 3
+    text: "\u0420\u0443\u043A\u0430 {0}: {1}"
+  - language: 4
+    text: "\uC190 {0}: {1}"

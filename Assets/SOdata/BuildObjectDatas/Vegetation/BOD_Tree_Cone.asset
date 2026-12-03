@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 353e2222a2f86c34da7b1c1fda59cef9, type: 3}
+  m_Name: BOD_Tree_Cone
+  m_EditorClassIdentifier: SpaceCasino.Runtime::BuildObjectData
+  DataIndex: 28
+  BuildObjPrefab: {fileID: 2238120937966519382, guid: 058ac8cf703cb464385de29b06e96142, type: 3}
+  BuildObjIcon: {fileID: 21300000, guid: dc3c3d14269ef804395365f455429aaf, type: 3}
+  BuildObjNameText: {fileID: 11400000, guid: 4ee92c06e6fc3fe48abd28fcf28622e5, type: 2}
+  BuildObjDescriptionText: {fileID: 11400000, guid: 1517e232b4f17f04a8f1c0550856fe4e, type: 2}
+  Rarity: 2
+  Price: 80
+  BuildPoint: 2
+  GreenPointCategory: 1
+  GreenPointOverride: -1
+  MinStock: 1
+  MaxStock: 2

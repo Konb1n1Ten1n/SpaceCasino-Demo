@@ -1,0 +1,43 @@
+Key,JP,Last_JP,EN,CN,RU,KO,Context,Lock
+Common_Move_Label,移動,移動,Move,移动,Перемещение,이동,操作説明やボタンに表示される「移動」という単語。動詞として訳す。,FALSE
+Common_Menu_Label,メニュー,メニュー,Menu,菜单,Меню,메뉴,キー割り当て画面に表示される「メニュー」ボタンのラベル。,FALSE
+Common_Cursor_Label,カーソル,カーソル,Cursor,光标,Курсор,커서,キー割り当て画面に表示される「カーソル」操作のラベル。,FALSE
+Setting_Tab_Gamepad_Name,ゲームパッド,ゲームパッド,Gamepad,手柄,Геймпад,게임패드,設定画面のキー割り当てタブ。ゲームパッド(コントローラー)入力のカテゴリ名。,FALSE
+Setting_Tab_KBM_Name,キーボードマウス,キーボードマウス,Keyboard and Mouse,键盘鼠标,Клавиатура и мышь,키보드 마우스,設定画面のキー割り当てタブ。キーボード&マウス入力のカテゴリ名。,FALSE
+Setting_Tab_Common_Name,共通,共通,Common,通用,Общие,공통,設定画面のキー割り当てタブ。デバイス共通の操作のカテゴリ名。,FALSE
+ManualSave_Button_Name,手動セーブ,手動セーブ,Manual Save,手动保存,Сохранение вручную,수동 저장,プレイヤーが任意のタイミングでセーブを実行するボタンのラベル。,FALSE
+BuildMenu_Collect_Name,回収,回収,Recycle,回收,Утилизация,수거,設置済みの建築オブジェクトを回収(撤去して収納)するボタンのラベル。,FALSE
+BuildMenu_Delete_Name,破壊,破壊,Destroy,破坏,Уничтожить,파괴,設置済みの建築オブジェクトを破壊(削除)するボタンのラベル。,FALSE
+PlanetMove_MovingText,移動中...,移動中...,Traveling,正在移动中,Перемещение,이동 중,惑星間を移動している間に表示されるローディング画面のテキスト。,FALSE
+Setting_Tab_Control_Name,操作設定,操作設定,Controls,操作设置,Управление,조작 설정,設定画面のタブ名。キー割り当て(操作設定)のカテゴリ名。,FALSE
+Control_MoveForward_Name,前へ移動,前へ移動,Move Forward,向前移动,Движение вперёд,앞으로 이동,操作設定の項目名。前進キーの割り当て。,FALSE
+Control_MoveBackward_Name,後ろへ移動,後ろへ移動,Move Backward,向后移动,Движение назад,뒤로 이동,操作設定の項目名。後退キーの割り当て。,FALSE
+Control_MoveRight_Name,右へ移動,右へ移動,Move Right,向右移动,Движение вправо,오른쪽으로 이동,操作設定の項目名。右移動キーの割り当て。,FALSE
+Control_MoveLeft_Name,左へ移動,左へ移動,Move Left,向左移动,Движение влево,왼쪽으로 이동,操作設定の項目名。左移動キーの割り当て。,FALSE
+Control_Dash_Name,ダッシュ,ダッシュ,Dash,冲刺,Ускорение,대시,操作設定の項目名。ダッシュキーの割り当て。,FALSE
+Control_ZoomIn_Name,ズームイン,ズームイン,Zoom In,放大,Приближение,줌 인,操作設定の項目名。カメラズームイン。,FALSE
+Control_ZoomOut_Name,ズームアウト,ズームアウト,Zoom Out,缩小,Отдаление,줌 아웃,操作設定の項目名。カメラズームアウト。,FALSE
+Control_Interact_Name,インタラクト,インタラクト,Interact,互动,Взаимодействие,상호작용,操作設定の項目名。インタラクトキーの割り当て。,FALSE
+Control_Cancel_Name,キャンセル,キャンセル,Cancel,取消,Отмена,취소,操作設定の項目名。キャンセルキーの割り当て。,FALSE
+Control_ToggleUI_Name,UI表示切り替え,UI表示切り替え,Toggle UI,切换UI显示,Показать/скрыть интерфейс,UI 표시 전환,操作設定の項目名。UI表示ON/OFF。,FALSE
+Control_ScreenShot_Name,スクリーンショット,スクリーンショット,Screenshot,截图,Скриншот,스크린샷,操作設定の項目名。スクリーンショット撮影。,FALSE
+Control_BuildRightRot_Name,建築：右回転,建築：右回転,Build: Rotate Right,建造：向右旋转,Строительство: поворот вправо,건축: 오른쪽 회전,操作設定の項目名。建築モード中のオブジェクト右回転。,FALSE
+Control_BuildLeftRot_Name,建築：左回転,建築：左回転,Build: Rotate Left,建造：向左旋转,Строительство: поворот влево,건축: 왼쪽 회전,操作設定の項目名。建築モード中のオブジェクト左回転。,FALSE
+Control_BuildAnchorSnap_Name,建築：アンカースナップ,建築：アンカースナップ,Build: Anchor Snap,建造：锚点吸附,Строительство: привязка к якорю,건축: 앵커 스냅,操作設定の項目名。建築モード中のスナップ切替。,FALSE
+Control_ContextMenu_Name,コンテキストメニュー,コンテキストメニュー,Context Menu,上下文菜单,Контекстное меню,컨텍스트 메뉴,操作設定の項目名。コンテキストメニューを開く。,FALSE
+Control_ItemSliderNext_Name,アイテムスライダー 右移動,アイテムスライダー 右移動,Item Slider: Next,物品栏：右移,Слайдер предметов: вправо,아이템 슬라이더 오른쪽 이동,操作設定の項目名。アイテムスライダーの選択を右へ。,FALSE
+Control_ItemSliderPrevious_Name,アイテムスライダー 左移動,アイテムスライダー 左移動,Item Slider: Previous,物品栏：左移,Слайдер предметов: влево,아이템 슬라이더 왼쪽 이동,操作設定の項目名。アイテムスライダーの選択を左へ。,FALSE
+Control_ItemSliderUse_Name,アイテムスライダー 使用,アイテムスライダー 使用,Item Slider: Use,物品栏：使用,Слайдер предметов: использовать,아이템 슬라이더 사용,操作設定の項目名。選択中アイテムの使用。,FALSE
+Control_ItemSliderBulkUse_Name,アイテムスライダー 連続使用,アイテムスライダー 連続使用,Item Slider: Bulk Use,物品栏：连续使用,Слайдер предметов: многократное использование,아이템 슬라이더 연속 사용,操作設定の項目名。選択中アイテムの連続使用。,FALSE
+Control_DisplayCursor_Name,カーソル表示,カーソル表示,Show Cursor,显示光标,Показать курсор,커서 표시,操作設定の項目名(キーボードマウス)。カーソル表示切替。,FALSE
+Control_DisplayRingMenu_Name,リングメニュー表示,リングメニュー表示,Show Ring Menu,显示环形菜单,Показать кольцевое меню,링 메뉴 표시,操作設定の項目名(ゲームパッド)。リングメニュー表示。,FALSE
+Control_GameplayMenu_Name,ゲーム内メニュー,ゲーム内メニュー,Game Menu,游戏菜单,Игровое меню,게임 메뉴,操作設定。Tabで開くショップなどのゲーム内メニュー。,TRUE
+Control_SystemMenu_Name,システムメニュー,システムメニュー,System Menu,系统菜单,Системное меню,시스템 메뉴,操作設定。ESCまたはパッドで開く設定などのメニュー。,TRUE
+GameMenu_Resume_Name,ゲームに戻る,ゲームに戻る,Resume Game,返回游戏,Вернуться в игру,게임으로 돌아가기,システムメニューの再開ボタン。,TRUE
+GameMenu_System_Title,システム,システム,SYSTEM,系统,СИСТЕМА,시스템,小型システムメニューの見出し。,TRUE
+Guide_ShowMenu,ゲーム内メニュー,ゲーム内メニュー,Game menu,游戏菜单,Игровое меню,게임 메뉴,操作ガイドのTabキー説明。,TRUE
+Guide_ShowSystemMenu,システムメニュー,システムメニュー,System menu,系统菜单,Системное меню,시스템 메뉴,操作ガイドのゲームパッドStartまたはBの説明。,TRUE
+Guide_CameraLook,視点操作に戻る,視点操作に戻る,Resume camera control,恢复视角控制,Вернуться к управлению камерой,시점 조작으로 돌아가기,カーソル表示中にカメラ操作を再開する案内。,TRUE
+Control_BuildCameraCtrl_Name,建築：カメラ回転,建築：カメラ回転,Build: Camera Rotate,建造：旋转相机,Строительство: вращение камеры,건축: 카메라 회전,操作設定の項目名(ゲームパッド)。建築モード中のカメラ回転。,FALSE
+Setting_Reset_Name,リセット,リセット,Reset,重置,Сброс,리셋,設定画面のキーバインドを初期状態に戻すボタン。,FALSE
+Setting_GamepadSensitivity_Name,パッド感度,パッド感度,Gamepad Sensitivity,手柄灵敏度,Чувствительность геймпада,패드 감도,カメラ設定の項目。ゲームパッドの視点感度。,FALSE

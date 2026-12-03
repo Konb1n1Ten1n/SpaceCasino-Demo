@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: Rabbit_quest_next_waymark
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: Rabbit_quest_next_waymark
+  translations:
+  - language: 0
+    text: "\u4E18\u306E\u9053\u3057\u308B\u3079\u706F\u3092\u8ABF\u3079\u3066\u70B9\u3051\u308B"
+  - language: 1
+    text: Inspect and light the waymark on the hill
+  - language: 2
+    text: "\u8C03\u67E5\u5E76\u70B9\u4EAE\u5C71\u4E18\u4E0A\u7684\u8DEF\u6807\u706F"
+  - language: 3
+    text: "\u041E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0438 \u0437\u0430\u0436\u0435\u0447\u044C
+      \u0444\u043E\u043D\u0430\u0440\u044C-\u0443\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u044C
+      \u043D\u0430 \u0445\u043E\u043B\u043C\u0435"
+  - language: 4
+    text: "\uC5B8\uB355\uC758 \uAE38\uC7A1\uC774 \uB4F1\uBD88\uC744 \uC870\uC0AC\uD574
+      \uCF1C\uAE30"

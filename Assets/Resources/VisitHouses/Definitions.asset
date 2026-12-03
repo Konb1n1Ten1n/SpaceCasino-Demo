@@ -1,0 +1,231 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76cd0ff009b119c43ac1caa05caf4232, type: 3}
+  m_Name: Definitions
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.VisitHouses.VisitHouseCatalog
+  Houses:
+  - Key: rabbit-visit-VillageHouse_0
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_0
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: 0
+    InteriorPrefab: {fileID: 4739675934281826838, guid: a1375e3d7f2fb033649fa0fb9fbfb41d, type: 3}
+    Slot: {x: 0, y: -1024, z: 0}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_1
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_1
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: 1
+    InteriorPrefab: {fileID: 5256200987617821887, guid: e2c7d12685f8f9959307eb4e2eb0edd1, type: 3}
+    Slot: {x: 24, y: -1024, z: 0}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_2
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_2
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: 2
+    InteriorPrefab: {fileID: 1936307988398990500, guid: c75f3189e24bdfc78c3abe17d4a58b55, type: 3}
+    Slot: {x: 48, y: -1024, z: 0}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_3
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_3
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: 3
+    InteriorPrefab: {fileID: 725085576675658798, guid: 172a94c6071b46af3239e3de040cff58, type: 3}
+    Slot: {x: 72, y: -1024, z: 0}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_4
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_4
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: 4
+    InteriorPrefab: {fileID: 5369793062050238020, guid: 5576f2fb92c39ae1dc5cffada7f32a6e, type: 3}
+    Slot: {x: 96, y: -1024, z: 0}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_5
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_5
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: 5
+    InteriorPrefab: {fileID: 1371320576212695623, guid: 4b3c77ccdeb85af7c0e81c3da781e756, type: 3}
+    Slot: {x: 120, y: -1024, z: 0}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_0_0
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_0_0
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 8512448725514424646, guid: cdf1e3c8f862f7e3f5380296cdbba2c3, type: 3}
+    Slot: {x: 0, y: -1024, z: 24}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_0_1
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_0_1
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 5816193887352273483, guid: 9a47446761888520658a06da17953110, type: 3}
+    Slot: {x: 24, y: -1024, z: 24}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_0_2
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_0_2
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 2236048706701251950, guid: 48e2660d10f6c6b1e34554752911c696, type: 3}
+    Slot: {x: 48, y: -1024, z: 24}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_0_3
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_0_3
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 4005415257917649682, guid: f1b6e9352c413b84c39794cca9a8beda, type: 3}
+    Slot: {x: 72, y: -1024, z: 24}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_0_4
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_0_4
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 7207945121705943268, guid: b241f48b5fa9e47bc19cef15dac27ca2, type: 3}
+    Slot: {x: 96, y: -1024, z: 24}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_0_5
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_0_5
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 8040857662007137663, guid: 813c860cdafa351906885c82129b53f6, type: 3}
+    Slot: {x: 120, y: -1024, z: 24}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_1_0
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_1_0
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 6379970263810515100, guid: b4f90ea6297b213e561dd817aad29cc5, type: 3}
+    Slot: {x: 0, y: -1024, z: 48}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_1_1
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_1_1
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 549996744461414029, guid: 76772f93a8fd870889ac287b08aa0e62, type: 3}
+    Slot: {x: 24, y: -1024, z: 48}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_1_2
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_1_2
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 8720270109527048685, guid: 3e422f2d4c958b5e7f35fb813e0ffb73, type: 3}
+    Slot: {x: 48, y: -1024, z: 48}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_1_3
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_1_3
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 4978426361892867264, guid: 9a982dce2a511bc28df353323c51eaa8, type: 3}
+    Slot: {x: 72, y: -1024, z: 48}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_1_4
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_1_4
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 7605945733233349160, guid: ac1c6106ba9473877a787eeea69c404b, type: 3}
+    Slot: {x: 96, y: -1024, z: 48}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: rabbit-visit-VillageHouse_Added_1_5
+    Planet: 3
+    ExteriorAnchorName: VillageHouse_Added_1_5
+    EntranceLocalPosition: {x: 0, y: 0.15, z: -1.67}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 4050560906965968654, guid: 84335e46bd78304cd8ed8b8c6847626f, type: 3}
+    Slot: {x: 120, y: -1024, z: 48}
+    FloorSize: {x: 4.95, y: 4.875}
+  - Key: snagon-shelter-0
+    Planet: 4
+    ExteriorAnchorName: ShelterHouse_0
+    EntranceLocalPosition: {x: 0, y: 0.12, z: -1.98}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 5747730404681751479, guid: 7c4248538eaab9000ff59f6cbb2ee5e0, type: 3}
+    Slot: {x: 0, y: -1024, z: 72}
+    FloorSize: {x: 6.45, y: 5.67}
+  - Key: snagon-shelter-1
+    Planet: 4
+    ExteriorAnchorName: ShelterHouse_1
+    EntranceLocalPosition: {x: 0, y: 0.12, z: -1.98}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 2484296546458487272, guid: 860835c71fe248209544e26b7ce58f0b, type: 3}
+    Slot: {x: 24, y: -1024, z: 72}
+    FloorSize: {x: 6.45, y: 5.67}
+  - Key: snagon-shelter-2
+    Planet: 4
+    ExteriorAnchorName: ShelterHouse_2
+    EntranceLocalPosition: {x: 0, y: 0.12, z: -1.98}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 6883847624881438612, guid: 538ab33968103119b31d46990292247a, type: 3}
+    Slot: {x: 48, y: -1024, z: 72}
+    FloorSize: {x: 6.45, y: 5.67}
+  - Key: snagon-shelter-3
+    Planet: 4
+    ExteriorAnchorName: ShelterHouse_3
+    EntranceLocalPosition: {x: 0, y: 0.12, z: -1.98}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 7103183030594134395, guid: dd483f56f840fb94f54d0298d9b3b356, type: 3}
+    Slot: {x: 72, y: -1024, z: 72}
+    FloorSize: {x: 6.45, y: 5.67}
+  - Key: snagon-shelter-4
+    Planet: 4
+    ExteriorAnchorName: ShelterHouse_4
+    EntranceLocalPosition: {x: 0, y: 0.12, z: -1.98}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 5703949480288798794, guid: 618db01af67d6f5725a33392b14c5aa4, type: 3}
+    Slot: {x: 96, y: -1024, z: 72}
+    FloorSize: {x: 6.45, y: 5.67}
+  - Key: snagon-shelter-5
+    Planet: 4
+    ExteriorAnchorName: ShelterHouse_5
+    EntranceLocalPosition: {x: 0, y: 0.12, z: -1.98}
+    ReturnLocalOffset: {x: 0, y: -0.15, z: -1.6}
+    ExplorationId: -1
+    InteriorPrefab: {fileID: 3570385475199738934, guid: a2d39a665b392164dc95639a77334774, type: 3}
+    Slot: {x: 120, y: -1024, z: 72}
+    FloorSize: {x: 6.45, y: 5.67}

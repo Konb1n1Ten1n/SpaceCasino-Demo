@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e84b4cd268878d629e9a5ffe48d780fe, type: 3}
+  m_Name: Content
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.RabbitHomeworld.RabbitHouseContent
+  Houses:
+  - Id: 0
+    Title: {fileID: 11400000, guid: 24025c3fba7a8344caf5660751e85c16, type: 2}
+    DiaryPages:
+    - {fileID: 11400000, guid: e1f357c16b7845f4fa3730a8132aba8a, type: 2}
+    - {fileID: 11400000, guid: 2a2dc1a6a0c7a964d9033c21bd07fc9c, type: 2}
+    - {fileID: 11400000, guid: d76b4d14b41bedd4bb3e1dd25fc3b57f, type: 2}
+  - Id: 1
+    Title: {fileID: 11400000, guid: 84b79e9ce5b8367488320ef7a720d122, type: 2}
+    DiaryPages:
+    - {fileID: 11400000, guid: a784c635488e4dd44aa7db7e977666ba, type: 2}
+    - {fileID: 11400000, guid: 6ad1c894df7de8644aec636e7d60d11a, type: 2}
+    - {fileID: 11400000, guid: fd03297ac6b073c4ebacfe79394e923d, type: 2}
+  - Id: 2
+    Title: {fileID: 11400000, guid: 96ce5c647abe9e94b9e6ee8db6c4ffe9, type: 2}
+    DiaryPages:
+    - {fileID: 11400000, guid: 1254fdc9e795e724596b4af14fa95ba3, type: 2}
+    - {fileID: 11400000, guid: 1a017a148802ff84f8efced3fbffed52, type: 2}
+    - {fileID: 11400000, guid: b64fc68a9e4723b4f8af0cb1bf0cfa9c, type: 2}
+  - Id: 3
+    Title: {fileID: 11400000, guid: 7c7efb00cf106214290f4c15a3266267, type: 2}
+    DiaryPages:
+    - {fileID: 11400000, guid: 003dffa4b285e8642911e6f11bd28895, type: 2}
+    - {fileID: 11400000, guid: 1ad3325e429a1fe449080b0be5360d73, type: 2}
+    - {fileID: 11400000, guid: 54eb18feedb6a0e47a7ac0e8f26e1ab0, type: 2}
+  - Id: 4
+    Title: {fileID: 11400000, guid: fc383e3f828894643be868882f2c24d8, type: 2}
+    DiaryPages:
+    - {fileID: 11400000, guid: 6f07ac1eb22737e419a0d56799add9bd, type: 2}
+    - {fileID: 11400000, guid: d1a757bd001707b41b2ef0cda6be9d24, type: 2}
+    - {fileID: 11400000, guid: 4a58043d46bba4d4195f67acc20b231d, type: 2}
+  - Id: 5
+    Title: {fileID: 11400000, guid: fa71f7f6ba53c8c4eb1ffda3e60a2781, type: 2}
+    DiaryPages:
+    - {fileID: 11400000, guid: 0e6fe78be01cb194babda040bb7372cd, type: 2}
+    - {fileID: 11400000, guid: 6d63c1395d83da241bba951341b1e5e2, type: 2}
+    - {fileID: 11400000, guid: d356009b448a0c4448f4ac7b5d94a318, type: 2}
+  Labels:
+  - Key: Diary
+    Text: {fileID: 11400000, guid: 992fe317a38df6743b370863291c896c, type: 2}
+  - Key: Chips
+    Text: {fileID: 11400000, guid: 73bb98cb42ee2074ba4f6eb53a9c305d, type: 2}
+  - Key: SecretChips
+    Text: {fileID: 11400000, guid: bd3fbe75657dd7b4ab8a547f22fd7316, type: 2}
+  - Key: Lamp
+    Text: {fileID: 11400000, guid: bea06b8411893b143ba1291d3ea33f41, type: 2}
+  - Key: radio
+    Text: {fileID: 11400000, guid: 8de4fdf7ed7d3ee4699b6cf5af24752d, type: 2}
+  - Key: radio_credit
+    Text: {fileID: 11400000, guid: 879dfd3380e125742a02fc060fe286e4, type: 2}
+  - Key: station_-1
+    Text: {fileID: 11400000, guid: 4d1ec08e40c984f4eb5b053d09d50000, type: 2}
+  - Key: station_0
+    Text: {fileID: 11400000, guid: 0da45007974375546a0434a03f8dd368, type: 2}
+  - Key: station_1
+    Text: {fileID: 11400000, guid: cf5f0f32c5409c74c996ff2f65f76d1a, type: 2}
+  - Key: station_2
+    Text: {fileID: 11400000, guid: b7ad0ab13f983484c983b9aeddfb5856, type: 2}
+  - Key: Lid
+    Text: {fileID: 11400000, guid: 81ecf41d40569424c919f8c964210003, type: 2}
+  - Key: SecretBox
+    Text: {fileID: 11400000, guid: e021db222fac90249a41599da1f39ea1, type: 2}
+  - Key: drawer_0
+    Text: {fileID: 11400000, guid: 04aa265878cfd2241bec3d99bfc2921c, type: 2}
+  - Key: drawer_1
+    Text: {fileID: 11400000, guid: 49ac0da08131b354ca0dd558186ae0ec, type: 2}
+  - Key: drawer_2
+    Text: {fileID: 11400000, guid: a503090da77e2d74ea133a507dea4582, type: 2}
+  - Key: previous
+    Text: {fileID: 11400000, guid: 657f4fa964e6f10468d44a8e1ca36bda, type: 2}
+  - Key: next
+    Text: {fileID: 11400000, guid: 68ac77fd4e987c84d811bacaf1399bcc, type: 2}
+  - Key: notice
+    Text: {fileID: 11400000, guid: baa0b94803e73ca4eb3fbc47160981f7, type: 2}
+  - Key: unavailable
+    Text: {fileID: 11400000, guid: 3d85de3cc151ee4468f048cfdfd9659b, type: 2}

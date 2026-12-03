@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e84b4cd268878d629e9a5ffe48d780fe, type: 3}
+  m_Name: HouseContent
+  m_EditorClassIdentifier: SpaceCasino.Runtime::SpaceCasino.RabbitHomeworld.RabbitHouseContent
+  Houses:
+  - Id: 6
+    Title: {fileID: -1002467920677432530, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    DiaryPages:
+    - {fileID: -687080929846931711, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -941526675760106712, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -3015543493420369964, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+  - Id: 7
+    Title: {fileID: -3902392826406547382, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    DiaryPages:
+    - {fileID: -5162245636810265501, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -2967226272664752822, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -3152757630238411414, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+  - Id: 8
+    Title: {fileID: 1448884977714651239, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    DiaryPages:
+    - {fileID: 8131478150930508994, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -1746561646744087082, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -1133981240531661206, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+  - Id: 9
+    Title: {fileID: -5148644367100162521, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    DiaryPages:
+    - {fileID: -7219441721271562213, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: 8768551822430535701, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -6308527342836538463, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+  - Id: 10
+    Title: {fileID: 6198734123834050514, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    DiaryPages:
+    - {fileID: -5012792752938420390, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -3788828462320601623, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -6538916150906341270, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+  - Id: 11
+    Title: {fileID: 1389456322765150555, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    DiaryPages:
+    - {fileID: 6443405683227568343, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: 1614131107763338850, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+    - {fileID: -4784401525545374730, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}
+  Labels:
+  - Key: Diary
+    Text: {fileID: 11400000, guid: 992fe317a38df6743b370863291c896c, type: 2}
+  - Key: Chips
+    Text: {fileID: 11400000, guid: 73bb98cb42ee2074ba4f6eb53a9c305d, type: 2}
+  - Key: SecretChips
+    Text: {fileID: 11400000, guid: bd3fbe75657dd7b4ab8a547f22fd7316, type: 2}
+  - Key: Lamp
+    Text: {fileID: 11400000, guid: bea06b8411893b143ba1291d3ea33f41, type: 2}
+  - Key: radio
+    Text: {fileID: 11400000, guid: 8de4fdf7ed7d3ee4699b6cf5af24752d, type: 2}
+  - Key: radio_credit
+    Text: {fileID: 11400000, guid: 879dfd3380e125742a02fc060fe286e4, type: 2}
+  - Key: station_-1
+    Text: {fileID: 11400000, guid: 4d1ec08e40c984f4eb5b053d09d50000, type: 2}
+  - Key: station_0
+    Text: {fileID: 11400000, guid: 0da45007974375546a0434a03f8dd368, type: 2}
+  - Key: station_1
+    Text: {fileID: 11400000, guid: cf5f0f32c5409c74c996ff2f65f76d1a, type: 2}
+  - Key: station_2
+    Text: {fileID: 11400000, guid: b7ad0ab13f983484c983b9aeddfb5856, type: 2}
+  - Key: Lid
+    Text: {fileID: 11400000, guid: 81ecf41d40569424c919f8c964210003, type: 2}
+  - Key: drawer_0
+    Text: {fileID: 11400000, guid: 04aa265878cfd2241bec3d99bfc2921c, type: 2}
+  - Key: drawer_1
+    Text: {fileID: 11400000, guid: 49ac0da08131b354ca0dd558186ae0ec, type: 2}
+  - Key: drawer_2
+    Text: {fileID: 11400000, guid: a503090da77e2d74ea133a507dea4582, type: 2}
+  - Key: previous
+    Text: {fileID: 11400000, guid: 657f4fa964e6f10468d44a8e1ca36bda, type: 2}
+  - Key: next
+    Text: {fileID: 11400000, guid: 68ac77fd4e987c84d811bacaf1399bcc, type: 2}
+  - Key: notice
+    Text: {fileID: 11400000, guid: baa0b94803e73ca4eb3fbc47160981f7, type: 2}
+  - Key: unavailable
+    Text: {fileID: 11400000, guid: 3d85de3cc151ee4468f048cfdfd9659b, type: 2}
+  - Key: SecretBox
+    Text: {fileID: -3718362382699947494, guid: 8bce429a00bddf7458cc8b4130abe14b, type: 2}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd00706b9658554d8931da0f26f012c, type: 3}
+  m_Name: BuildObj_BSS_MoonShellWorkshop_Description
+  m_EditorClassIdentifier: SpaceCasino.Runtime::TextImport.TextDataSO
+  key: BuildObj_BSS_MoonShellWorkshop_Description
+  translations:
+  - language: 0
+    text: "\u3072\u3073\u5272\u308C\u305F\u6708\u306E\u6BBB\u3092\u5C4B\u6839\u306B\u8F09\u305B\u305F\u5DE5\u623F\u3002"
+  - language: 1
+    text: A workshop roofed with a cracked shell of the moon.
+  - language: 2
+    text: "\u4EE5\u5F00\u88C2\u7684\u6708\u58F3\u4F5C\u4E3A\u5C4B\u9876\u7684\u5DE5\u574A\u3002"
+  - language: 3
+    text: "\u041C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0430\u044F \u0441 \u0442\u0440\u0435\u0441\u043D\u0443\u0432\u0448\u0435\u0439
+      \u043B\u0443\u043D\u043D\u043E\u0439 \u043E\u0431\u043E\u043B\u043E\u0447\u043A\u043E\u0439
+      \u043D\u0430 \u043A\u0440\u044B\u0448\u0435."
+  - language: 4
+    text: "\uAE08\uC774 \uAC04 \uB2EC\uAECD\uC9C8\uC744 \uC9C0\uBD95\uC5D0 \uC5B9\uC740
+      \uACF5\uBC29."
